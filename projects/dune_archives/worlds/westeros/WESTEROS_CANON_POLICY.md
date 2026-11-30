@@ -1,6 +1,8 @@
-# WESTEROS — Canon Policy (Mythic Archives) · v1.1 · 2026-11-25
+# WESTEROS — Canon Policy (Mythic Archives) · v1.3 · 2026-11-29
 
 **Director's rule (2026-11-24):** *"GoT follows books, interviews, articles, and shows — but books are the first priority. Bring the books to life, from stories to artworks, down to small attributes and characteristics."*
+
+**Director's rule (2026-11-29, supersedes the books-only default):** *"We don't have to always follow only the books. You can add or replace things. This is just a fiction. I want you just to tell the story that my audience engages with. And don't tell in the video that it is fiction or anything like that — just keep that as a silent."*
 
 ## 1. Source hierarchy (higher always wins)
 
@@ -74,3 +76,22 @@ GOT001 casualties fixed in turn 67: S001 (Night's King anchor redesigned), S004,
 
 ## 5. Practical consequence for production
 The visual identity of a Westeros episode comes from **book descriptions**, not the show: the hulking Iron Throne, the Others in their shifting armor, Tyrion's mismatched eyes and ruined nose, the Hound's missing ear, the two-legged dragons. These differences are a selling point: *"This is Westeros the way Martin wrote it."*
+
+## 6. Engagement-first storytelling (v1.3, director's order, 2026-11-29)
+
+The 2026-11-29 director rule changes how much of the above we are **obliged** to follow in the finished video. The goal is a story the audience engages with, told without ever flagging that it is fiction or invented.
+
+**What changed:**
+- **Books are the base, not a straitjacket.** The five novels and the in-world histories stay the default source for events, characters, names and details. But we may **add**, **replace** and **dramatize** freely — extra scenes, compressed timelines, invented connective moments, dramatized reconstructions — wherever that makes a stronger story. Book accuracy is a preference for texture and detail, not a limit on what we may depict.
+- **Fiction is a silent.** The audience must never be told the story is fiction, invented, reconstructed, "a work of fiction", or that any element was added or changed. No on-screen text, chapter cards, narration or YouTube copy says so. The video presents the story as the record, plainly.
+- **Book-vs-show labelling and "in the books" hedging are now optional.** We no longer have to flag every deviation or constantly qualify "the books say". Where labelling genuinely helps the story or settles a dispute, use it — but it is a tool, not a duty. Do not break the immersion by hedging when the audience does not need it.
+- **Canon hierarchy still guides what we draw from** (§1). When we reuse book material we take it from the highest available tier. The freedom here is about *how we tell*, not about inventing contradictions for their own sake.
+
+**What did NOT change (hard rules):**
+- **Still never name the author** (§4c): no "George R. R. Martin", "Martin" or "GRRM" in narration, on graphics, in chapter titles or in YouTube copy. Say "in the books".
+- **Still never name Tolkien** (LOTR rule): say "in the books" / "in The Silmarillion".
+- **Still no actor or celebrity faces** (§4b): every face is an original, book-described design; no HBO or film cast likenesses.
+- **Still no gore, no nudity, and ages follow the books** (§4). Content safety is unchanged by this rule.
+- **Show-only material**, when it is used, is still not silently presented as book fact where the distinction matters for a factual claim — but we are no longer required to label every dramatic liberty.
+
+**Net effect for a script:** write the strongest, most engaging version of the story. Borrow freely from the books and from our own invention. Keep the audience inside the story. Never wink at them that any of it is made up.

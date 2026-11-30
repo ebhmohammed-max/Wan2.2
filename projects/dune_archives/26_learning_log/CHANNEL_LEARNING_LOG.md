@@ -240,3 +240,11 @@
 - GOT002 S145: Others drift to the HBO wrinkled-corpse look when shown dissolving; fix with "smooth flawless milk-white skin like polished bone, NOT wrinkled, NOT skeletal, NO plate armour".
 
 - 2026-11-28 · GOT003 review: user corrected TTS pronunciation — Vhagar = "Vay-gar", Harrenhal = "Harren Hall". Keep book spelling in script/captions; respell only the TTS input (worlds/westeros/WESTEROS_TTS_PRONUNCIATION.md).
+
+## Engagement-first storytelling (2026-11-29)
+- **Director rule:** "We don't have to always follow only the books. You can add or replace things. This is just a fiction. I want you just to tell the story that my audience engages with. And don't tell in the video that it is fiction or anything like that — just keep that as a silent."
+- **Books are the base, not a straitjacket.** We may add, replace and dramatize freely (extra scenes, compressed timelines, invented connective moments) wherever it makes a stronger story. Book accuracy guides texture and detail, not what we may depict.
+- **Fiction stays a silent.** Never tell the audience the story is fiction, invented or reconstructed — in narration, graphics, chapter cards or YouTube copy. Present the story plainly.
+- **Labelling is now optional.** Book-vs-show labelling and "in the books" hedging are tools, not duties; drop them when they break immersion. Use them only where they genuinely help the story or settle a dispute.
+- **Hard rules unchanged:** still no author naming (say "in the books"), no Tolkien naming, no actor/celebrity faces, no gore/nudity, ages follow the books. Codified as canon policy v1.3 §6.
+- **Writing implication:** write the strongest, most engaging version and keep the audience inside the story. Do not wink that any of it is made up.
