@@ -19,7 +19,8 @@
    "refs": [
     "B001S009"
    ],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE082",
@@ -36,7 +37,8 @@
    "refs": [
     "B001S001"
    ],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE083",
@@ -51,7 +53,8 @@
    "refs": [
     "B001S009"
    ],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE084",
