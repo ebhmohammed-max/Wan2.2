@@ -1,0 +1,13 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+c01.mp3 215 words 21.1 s
+c02.mp3 243 words 21.9 s
+c03.mp3 143 words 13.7 s
+c04.mp3 240 words 21.2 s
+c05.mp3 225 words 21.1 s
+c06.mp3 252 words 21.8 s
+c07.mp3 234 words 18.9 s
+c08.mp3 237 words 22.8 s
+c09.mp3 247 words 21.7 s
+c10.mp3 267 words 23.3 s
+c11.mp3 257 words 22.6 s
+c12.mp3 104 words 9.6 s
