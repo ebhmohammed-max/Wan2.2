@@ -59,9 +59,13 @@ def decode(path):
 def quietest(x, a, b, win=0.02):
     """Clip time of the quietest 20 ms window in [a, b]."""
     i0, i1 = int(a * SR), int(b * SR)
+    i0 = max(0, i0)
+    i1 = min(len(x), i1)
     if i1 - i0 < int(win * SR) * 2:
         return (a + b) / 2
     seg = x[i0:i1] ** 2
+    if len(seg) < int(win * SR):
+        return (a + b) / 2
     k = int(win * SR)
     c = np.convolve(seg, np.ones(k, np.float32), 'valid') if len(seg) < 400000 else None
     if c is None:
@@ -195,6 +199,12 @@ def build(wav_out=None):
 
     # ---- programme layout
     order = [s[0] for s in D.SECTIONS]
+    def _ch(sid):
+        return sid[:-1] if len(sid) > 1 else sid
+    def first_of(c):
+        return next((s for s in order if _ch(s) == c), None)
+    def last_of(c):
+        return next((s for s in reversed(order) if _ch(s) == c), None)
     t = LEAD
     sec_info, prog_words, chunks = {}, [], []
     ident = None
@@ -203,9 +213,9 @@ def build(wav_out=None):
         gap_start = t
         if sec[2]:
             t += CH_GAP
-        elif sid == 'CA':
+        elif sid == first_of('CA'):
             t += 1.0
-        elif sid == 'CB':
+        elif sid == first_of('CB'):
             t += 1.2
         audio, tl = seg_audio[sid]
         chunks.append((t, audio))
@@ -216,10 +226,10 @@ def build(wav_out=None):
         last_word_end = prog_words[-1]['e']
         sec_info[sid] = dict(gap_start=round(gap_start, 3), start=round(start, 3), end=round(t, 3),
                              last_word_end=round(last_word_end, 3), num=sec[2], name=sec[1])
-        if sid == 'H':
+        if sid == last_of('H'):
             ident = (round(last_word_end + IDENT_DELAY, 3), round(last_word_end + IDENT_DELAY + IDENT_DUR, 3))
             t = ident[1]
-        if sid == 'CA':
+        if sid == last_of('CA'):
             t += 0.6
     total = round(prog_words[-1]['e'] + D.END_HOLD, 3)
 

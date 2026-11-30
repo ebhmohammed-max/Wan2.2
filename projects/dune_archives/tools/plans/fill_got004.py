@@ -34,7 +34,7 @@ GFX = {
     ('CB', 1): [('Tell us', END, {'kicker': 'WATCH NEXT', 'title': 'THE NIGHT\'S WATCH',
                                   'brand': 'A MYTHIC ARCHIVES PRODUCTION',
                                   'sub': 'Sworn brothers of the Wall  ·  coming to the archive',
-                                  'q': 'WHAT DO THE OTHERS WANT?', 'q_at': 'Mindless monsters',
+                                  'q': 'WHAT DO THE OTHERS WANT?', 'q_at': 'what you think',
                                   'comment_at': 'comments', 'like_at': 'like', 'sub_at': 'subscribe'}, 0)],
     # ---- lower-thirds and cards (book-first)
     ('P', 0): [('The Wall', PL, {'place': 'THE WALL', 'sub': '300 miles long  ·  700 feet high  ·  ice'}, 3.6)],
