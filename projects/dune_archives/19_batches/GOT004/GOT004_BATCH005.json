@@ -2,7 +2,7 @@
  "episode": "GOT004",
  "batch": "BATCH005",
  "max_batch_size": 10,
- "status": "PLANNED",
+ "status": "PASS",
  "style": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band.",
  "palette": "cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees.",
  "images": [
@@ -17,7 +17,8 @@
    "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. the last hero, a lone determined man setting out on the hardest journey ever told, a rugged invented original face, furs and cloak, snow and black forest, resolute. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: medium shot, 50mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
    "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
    "refs": [],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE042",
@@ -30,7 +31,8 @@
    "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. a lone man trudging through a vast frozen wilderness, the hardest journey ever told, snow, black trees, a dying world, cold and lonely. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: epic wide shot, low horizon, 24mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
    "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
    "refs": [],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE043",
@@ -43,7 +45,8 @@
    "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. a lone man in a frozen wasteland, his friends and his horse and his dog lying fallen beside him in the snow, the last hero's journey, cold and sorrowful, NO gore. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: establishing shot, 35mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
    "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
    "refs": [],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE044",
@@ -56,7 +59,8 @@
    "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. a blade of dragonsteel, the magic steel of the old days, glowing faintly with an otherworldly cold light, lying on snow, macro, NO people, mysterious. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: macro insert, 100mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
    "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
    "refs": [],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE045",
@@ -69,7 +73,8 @@
    "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. black-cloaked brothers of the Night Watch standing on top of the colossal Wall of ice, a long line of small figures against the towering ice, snow, cold grey day. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: epic wide shot, low horizon, 24mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
    "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
    "refs": [],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE046",
@@ -82,7 +87,8 @@
    "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. a sworn brother of the Night Watch in black wool and fur, hand on a sword hilt, reciting the oath, an invented original face, snow on the Wall, solemn, a duty turned ritual. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: medium shot, 50mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
    "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
    "refs": [],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE047",
@@ -95,7 +101,8 @@
    "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. an old weathered brother of the Watch looking vaguely into the distance, a hollow empty expression, an invented original face, black wool and fur, the forgotten duty. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: portrait close-up, 85mm lens, shallow depth of field. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
    "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
    "refs": [],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE048",
@@ -108,7 +115,8 @@
    "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. the ranks of the Night Watch filled with thieves, exiles, broken men and bastards, a ragged group of men in black cloaks, an invented original faces, snow, grim. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: medium shot, 50mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
    "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
    "refs": [],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE049",
@@ -121,7 +129,8 @@
    "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. men in a southern tavern snarling a curse over a roll of dice, a candlelit table, laughing, a curse turned into a joke, warm dim interior, NO arches NO columns. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: establishing shot, 35mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
    "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
    "refs": [],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   },
   {
    "scene_id": "GOT004_SCENE050",
@@ -134,7 +143,8 @@
    "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. young lords in a warm hall laughing at a story, a story that does not hurt anyone, an invented original faces, candlelight, dismissive amusement. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: medium shot, 50mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
    "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
    "refs": [],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   }
  ]
 }
