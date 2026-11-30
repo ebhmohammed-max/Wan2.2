@@ -1,1 +1,1 @@
-align 1 2026-11-29T00:00:00Z GOT004 VO recorded (12 clips, voice-14)
+align 3 2026-11-23T00:00:00Z re-recorded c13 (VId-VIj orphaned subsections); corrected non-overlapping clips (dropped c09 alternate take)

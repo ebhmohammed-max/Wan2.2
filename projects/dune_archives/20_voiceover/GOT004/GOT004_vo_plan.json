@@ -113,18 +113,13 @@
    ]
   ],
   [
-   "c09",
-   [
-    "IVi",
-    "IVj",
-    "Va",
-    "Vb"
-   ]
-  ],
-  [
    "c10",
    [
+    "Ve",
+    "Vf",
+    "Vg",
     "Vh",
+    "Vi",
     "Vj",
     "VIa",
     "VIb",
@@ -150,6 +145,18 @@
     "CBa",
     "CBb"
    ]
+  ],
+  [
+   "c13",
+   [
+    "VId",
+    "VIe",
+    "VIf",
+    "VIg",
+    "VIh",
+    "VIi",
+    "VIj"
+   ]
   ]
  ],
  "subsections": {
@@ -157,7 +164,7 @@
    "Beyond the Wall, in a forest of black trees and falling snow, a young knight draws his sword against something that should not exist."
   ],
   "Hb": [
-   "It is tall and thin, pale as milk. Its armor changes color with every step \u2014 white as snow, then black as shadow. Its sword is a sliver of blue crystal, so thin it almost vanishes when turned edge-on."
+   "It is tall and thin, pale as milk. Its armor changes color with every step — white as snow, then black as shadow. Its sword is a sliver of blue crystal, so thin it almost vanishes when turned edge-on."
   ],
   "Hc": [
    "When the knight's steel meets that crystal, his sword shatters like glass."
@@ -178,13 +185,13 @@
    "But the story was never a story. It was a warning. A door that was shut, and latched, and left unguarded for so long that everyone forgot it was a door at all."
   ],
   "Hi": [
-   "This is the record of the Others \u2014 the dead who walk, the cold at the edge of the world, and the war that has not yet come."
+   "This is the record of the Others — the dead who walk, the cold at the edge of the world, and the war that has not yet come."
   ],
   "Pa": [
    "The Wall is not a wall you can climb. It is a wall of ice, raised by the old powers, three hundred miles long and seven hundred feet high, so tall that the men who stand on its top look down on the tops of the trees."
   ],
   "Pb": [
-   "Behind it lies the North. And beyond the North \u2014 past the ruined castles, past the riverlands, past the haunted forest where the trees do not grow straight and the snow falls even in summer \u2014 lies the country the old tales call the land of the Others."
+   "Behind it lies the North. And beyond the North — past the ruined castles, past the riverlands, past the haunted forest where the trees do not grow straight and the snow falls even in summer — lies the country the old tales call the land of the Others."
   ],
   "Pc": [
    "It is here, in that forest, that the story begins."
@@ -211,7 +218,7 @@
    "One of them steps forward and speaks to Ser Waymar in a language no man knows. Its voice is like the cracking of ice on a winter lake."
   ],
   "Pk": [
-   "Waymar is young, and brave, and a lord of the North. He draws his steel and fights. It is a duel, and for a moment it is almost a fair one \u2014 a knight with a good sword against one creature with a blade of crystal."
+   "Waymar is young, and brave, and a lord of the North. He draws his steel and fights. It is a duel, and for a moment it is almost a fair one — a knight with a good sword against one creature with a blade of crystal."
   ],
   "Pl": [
    "Then his sword breaks apart in his hands, shattering like glass against the crystal edge."
@@ -238,13 +245,13 @@
    "\"They were cold things, dead things,\" she says, her voice lowered, \"that hated iron and fire and the touch of the sun, and every creature with hot blood in its veins.\""
   ],
   "Ie": [
-   "They rode pale dead horses, hooves that made no sound on the snow. Behind them came hosts of the slain \u2014 men who had died in the cold, and walked again, leading their killers south. And the swords of living men could not stop them."
+   "They rode pale dead horses, hooves that made no sound on the snow. Behind them came hosts of the slain — men who had died in the cold, and walked again, leading their killers south. And the swords of living men could not stop them."
   ],
   "If": [
    "The whole North nearly fell. The free folk were driven into the forests. The lords of the old days threw down their halls one by one, and the light went out of the world."
   ],
   "Ig": [
-   "Then one man \u2014 the last hero \u2014 set out to end it. He went to find the children of the forest, the small, secret people who had been there before men, and to learn their ancient magic, the magic that could break a winter that had lasted a generation."
+   "Then one man — the last hero — set out to end it. He went to find the children of the forest, the small, secret people who had been there before men, and to learn their ancient magic, the magic that could break a winter that had lasted a generation."
   ],
   "Ih": [
    "It was the hardest journey ever told."
@@ -283,10 +290,10 @@
    "Far beyond the Wall, in the frozen wood, a wildling named Craster keeps many wives and many daughters, but no sons. When a son is born, Craster carries him into the woods alone, at night, and comes back alone, and says nothing."
   ],
   "IIi": [
-   "The Watch shelters under his roof through the hard winters, and does not ask why. The brothers do not want to know. Because knowing what waits beyond the treeline means admitting that the Wall was built for something real \u2014 something that did not simply ride away and vanish into a tale."
+   "The Watch shelters under his roof through the hard winters, and does not ask why. The brothers do not want to know. Because knowing what waits beyond the treeline means admitting that the Wall was built for something real — something that did not simply ride away and vanish into a tale."
   ],
   "CAa": [
-   "Before the dead walk into Castle Black: if you want the story of Westeros told the way it was written \u2014 the people, the places, and the small details that make a world feel real \u2014 subscribe to the Mythic Archives. The archive is always open."
+   "Before the dead walk into Castle Black: if you want the story of Westeros told the way it was written — the people, the places, and the small details that make a world feel real — subscribe to the Mythic Archives. The archive is always open."
   ],
   "CAb": [
    "Now, the dead walk."
@@ -331,10 +338,10 @@
    "The Watch decides to go north, to find the Others, to find Benjen, and to find out what is happening beyond the treeline."
   ],
   "IVb": [
-   "Lord Commander Mormont leads three hundred brothers into the wild \u2014 the greatest ranging in a century. They push deep into the haunted forest, through the snow and the black trees, until they come to an ancient ring fort of earth and stone, older than any man living, and older than the stories that tell of it. The brothers call it the Fist of the First Men."
+   "Lord Commander Mormont leads three hundred brothers into the wild — the greatest ranging in a century. They push deep into the haunted forest, through the snow and the black trees, until they come to an ancient ring fort of earth and stone, older than any man living, and older than the stories that tell of it. The brothers call it the Fist of the First Men."
   ],
   "IVc": [
-   "There, Jon finds a buried cache of black dragonglass, wrapped in an old ranger's cloak, hidden in the ground for reasons no one can say. He gives a dagger of it to his friend Samwell Tarly \u2014 the most frightened brother at the Wall, a fat, gentle boy who has never won a fight in his life, and who should not have been on the Wall at all."
+   "There, Jon finds a buried cache of black dragonglass, wrapped in an old ranger's cloak, hidden in the ground for reasons no one can say. He gives a dagger of it to his friend Samwell Tarly — the most frightened brother at the Wall, a fat, gentle boy who has never won a fight in his life, and who should not have been on the Wall at all."
   ],
   "IVd": [
    "Then the snow begins to fall. And it does not stop."
@@ -355,13 +362,13 @@
    "Three long blasts mean the Others."
   ],
   "IVj": [
-   "Out of the storm, the dead climb the hill. They come on without shouting, without hurry. Fire holds them back for a while \u2014 the flames bite at them, and they fall back, and come on again. Not long enough. The brothers break and run, and the cold follows them south through the trees, and the horn does not sound again."
+   "Out of the storm, the dead climb the hill. They come on without shouting, without hurry. Fire holds them back for a while — the flames bite at them, and they fall back, and come on again. Not long enough. The brothers break and run, and the cold follows them south through the trees, and the horn does not sound again."
   ],
   "Va": [
    "About fifty brothers escape through the haunted forest, a ragged line of men stumbling south through the snow. Sam is too exhausted to walk, so a huge, gentle ranger named Small Paul hoists him onto his back and carries him, slogging through the drifts, and does not put him down."
   ],
   "Vb": [
-   "Then the cold arrives \u2014 not the cold of the winter, but a cold that settles in the bones and stops the heart."
+   "Then the cold arrives — not the cold of the winter, but a cold that settles in the bones and stops the heart."
   ],
   "Vc": [
    "An Other rides out of the trees, on a dead horse. It strikes down Small Paul with a single blow of its crystal sword, and comes on, riding through the snow toward the boy on the ground."
@@ -385,31 +392,31 @@
    "\"It was the dragonglass that slew it. Not me. The dragonglass.\""
   ],
   "Vj": [
-   "But the men who were there do not forget it. A frightened boy, a black dagger, and a dead thing that should not have died \u2014 and did. The lesson travels back to the Wall faster than the survivors: fire holds them, steel does not, and dragonglass kills them."
+   "But the men who were there do not forget it. A frightened boy, a black dagger, and a dead thing that should not have died — and did. The lesson travels back to the Wall faster than the survivors: fire holds them, steel does not, and dragonglass kills them."
   ],
   "VIa": [
    "So what, exactly, are the Others?"
   ],
   "VIb": [
-   "They are not the shambling, mindless things the tales make them out to be. They are tall and gaunt and pale, with smooth, flawless skin like polished bone, not the rot of a corpse but the cold of something that was never warm. Their armor shifts color as they move \u2014 white as snow, then black as shadow, then a blue so deep it seems to drink the light. Their swords are blue crystal, so thin they vanish when turned edge-on."
+   "They are not the shambling, mindless things the tales make them out to be. They are tall and gaunt and pale, with smooth, flawless skin like polished bone, not the rot of a corpse but the cold of something that was never warm. Their armor shifts color as they move — white as snow, then black as shadow, then a blue so deep it seems to drink the light. Their swords are blue crystal, so thin they vanish when turned edge-on."
   ],
   "VIc": [
    "They ride dead horses, whose hooves make no sound. They speak, in a language no man knows, in a voice like ice cracking on a winter lake. And they laugh."
   ],
   "VId": [
-   "They are not dead. The old descriptions are careful about this. They are strange and beautiful, made of ice \u2014 a different sort of life. Inhuman, elegant, dangerous. Not a horde of walking corpses. A people. An ancient, patient, terrible people."
+   "They are not dead. The old descriptions are careful about this. They are strange and beautiful, made of ice — a different sort of life. Inhuman, elegant, dangerous. Not a horde of walking corpses. A people. An ancient, patient, terrible people."
   ],
   "VIe": [
    "And they are not mindless. They choose. They duel a man before they kill him. They speak. They ride, and they hunt, and they know the forest as only the free folk know it, and better. The dead that follow them are tools, and the Others are the hand that wields them."
   ],
   "VIf": [
-   "They hate fire. Fire dismays them, drives them back. Dragonglass \u2014 obsidian, the black volcanic glass of the old lands \u2014 destroys them outright, dissolving them back into mist. The ancient tales speak of dragonsteel, the magic steel of the old Valyrian lords, and of whether it too can kill one. The Watch would very much like to know the answer to that."
+   "They hate fire. Fire dismays them, drives them back. Dragonglass — obsidian, the black volcanic glass of the old lands — destroys them outright, dissolving them back into mist. The ancient tales speak of dragonsteel, the magic steel of the old Valyrian lords, and of whether it too can kill one. The Watch would very much like to know the answer to that."
   ],
   "VIg": [
    "And here is the part the tales never quite say."
   ],
   "VIh": [
-   "No one in the realm knows where the Others came from. No one knows what they want. They came once, in the Long Night, and they were turned back \u2014 or perhaps they simply went away, and the Wall was raised behind them, and the snow covered their tracks."
+   "No one in the realm knows where the Others came from. No one knows what they want. They came once, in the Long Night, and they were turned back — or perhaps they simply went away, and the Wall was raised behind them, and the snow covered their tracks."
   ],
   "VIi": [
    "For eight thousand years there has been no word from beyond the Wall, and no one has thought to ask one."
@@ -421,7 +428,7 @@
    "In the last book, Jon Snow is Lord Commander of the Night's Watch. And against the will of his own brothers, against the oath and the older men who say the Wall is not the place for politics, he lets thousands of wildlings through the gates."
   ],
   "VIIb": [
-   "It is a hard, desperate, hated choice. Because every living person left out beyond the Wall is one more soldier for the dead \u2014 one more pair of hands for the cold to turn."
+   "It is a hard, desperate, hated choice. Because every living person left out beyond the Wall is one more soldier for the dead — one more pair of hands for the cold to turn."
   ],
   "VIIc": [
    "Far to the east, on the coast at Hardhome, desperate letters reach Castle Black. The wildlings there are not fighting the cold, and not fighting the Watch. They are running from it. Dead things in the woods. Dead things in the water. The words come out in a hurried, terrible hand, and they do not make sense, and then they make the only kind of sense there is."
@@ -442,7 +449,7 @@
    "The Others are still out there, in the black forest and the falling snow, exactly where they have always been. Watching the Wall. Waiting for the moment the cold comes again."
   ],
   "CBa": [
-   "So \u2014 what do the Others want? Mindless monsters bringing an endless winter? Or an ancient people, older than the Wall, with reasons of their own, who have simply been patient?"
+   "So — what do the Others want? Mindless monsters bringing an endless winter? Or an ancient people, older than the Wall, with reasons of their own, who have simply been patient?"
   ],
   "CBb": [
    "Tell us what you think in the comments. If this record stayed with you, give the video a like, and subscribe to the Mythic Archives. Next, we climb the Wall, to the sworn brothers of the Night's Watch. The archive is always open."
