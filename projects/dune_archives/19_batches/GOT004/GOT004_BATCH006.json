@@ -161,7 +161,8 @@
    "refs": [
     "B001S002"
    ],
-   "qc": "PENDING"
+   "qc": "PASS",
+   "status": "PASS"
   }
  ]
 }
