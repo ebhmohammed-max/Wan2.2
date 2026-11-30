@@ -31,6 +31,11 @@ PROMPTS = {  # proper-noun hints per episode (EP env var; default DUN003 = PROMP
                "Lucerys, Arrax, Meleys, Sunfyre, Nettles, Tumbleton, Daeron, Baelor, Blackfyre, Bittersteel, Bloodraven, Brynden, "
                "Maekar, Summerhall, Rhaegar, Aerys, Rhaella, Duskendale, Lyanna, Daenerys, Drogon, Rhaegal, Viserion, Gyldayn, "
                "maester, septon, Westeros, Mythic Archives."),
+    'GOT004': ("Others, White Walker, Night's Watch, Nights Watch, Wall, Waymar Royce, Waymar, Gared, Will, "
+               "Winterfell, Old Nan, Nan, Stark, Benjen, Jon Snow, Ghost, direwolf, Mormont, Longclaw, Samwell Tarly, "
+               "Sam, Small Paul, Craster, Fist of the First Men, dragonglass, obsidian, dragonsteel, Valyrian steel, "
+               "Hardhome, Castle Black, Long Night, last hero, children of the forest, weirwood, Coldhands, wight, "
+               "Westeros, winter is coming, Mythic Archives."),
 }
 PROMPT = PROMPTS.get(os.environ.get('EP', 'DUN003').upper(), PROMPT)
 
