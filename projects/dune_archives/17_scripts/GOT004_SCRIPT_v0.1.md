@@ -1,6 +1,6 @@
 # GOT004 SCRIPT v0.1: The Others
 
-Status: **v0.1 DRAFT — awaiting director approval before VO.** Topic chosen to follow the GOT003 end card (which promised THE OTHERS). Duration **20+ minutes** (the director skipped the duration question on "move on to the next"; this uses the recommended 20+ default and can be trimmed or expanded on request).
+Status: **v0.1 DRAFT — topic CHOSEN by the director (2026-11-29): THE OTHERS.** Script drafted to the 20+ min default; awaiting the director's approval of the text before VO. Topic follows the GOT003 end card (which promised THE OTHERS). Duration **20+ minutes**.
 
 **Topic:** **The Others** — the dead who walk, the cold at the edge of the world, and the war that has not yet come.
 **Duration:** **20+ minutes.** About **2,950 spoken words** — about **20 min** of narration at GOT002's measured 149 wpm, and **21–22 min** of programme once chapter cards and the map/mockup holds are added. Can trim to ~18 min or expand to ~25 min on request.
