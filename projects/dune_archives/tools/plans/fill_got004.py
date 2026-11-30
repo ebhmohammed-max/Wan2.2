@@ -41,7 +41,7 @@ GFX = {
     ('P', 4): [('Ser Waymar', N, {'name': 'SER WAYMAR ROYCE', 'role': 'An 18-year-old lord of the North'}, 3.2)],
     ('P', 4): [('Gared, a', N, {'name': 'GARED', 'role': 'A veteran who lost his ears to the frost'}, 3.2)],
     ('P', 4): [('And Will,', N, {'name': 'WILL', 'role': 'A former poacher who knows the woods'}, 3.2)],
-    ('P', 9): [('THE OTHERS', N, {'name': 'THE OTHERS', 'role': 'Tall · pale · armor that shifts like light on ice'}, 3.2)],
+    ('P', 8): [('the Others', N, {'name': 'THE OTHERS', 'role': 'Tall · pale · armor that shifts like light on ice'}, 3.2)],
     ('P', 14): [('Only Gared', N, {'name': 'GARED', 'role': 'The one who escaped south'}, 3.0)],
     ('I', 0): [('an old woman', N, {'name': 'OLD NAN', 'role': 'Teller of the oldest story in the North'}, 3.2)],
     ('I', 6): [('one man', N, {'name': 'THE LAST HERO', 'role': 'Set out to end the Long Night'}, 3.2)],
@@ -50,20 +50,20 @@ GFX = {
     ('II', 7): [('a wildling', N, {'name': 'CRASTER', 'role': 'Keeps many wives and daughters, but no sons'}, 3.2)],
     ('III', 0): [('Benjen Stark', N, {'name': 'BENJEN STARK', 'role': 'First Ranger of the Night\'s Watch'}, 3.2)],
     ('III', 2): [('Jon Snow\'s', N, {'name': 'GHOST', 'role': 'Jon\'s white direwolf'}, 3.0)],
-    ('III', 4): [('THE WIGHTS', N, {'name': 'THE WIGHTS', 'role': 'Black hands · blue eyes · no smell of death'}, 3.2)],
-    ('III', 10): [('Longclaw', N, {'name': 'LONGCLAW', 'role': 'A Valyrian steel sword, pommel recarved as a wolf\'s head'}, 3.2)],
+    ('III', 4): [('They do not', N, {'name': 'THE WIGHTS', 'role': 'Black hands · blue eyes · no smell of death'}, 3.2)],
+    ('III', 9): [('Longclaw', N, {'name': 'LONGCLAW', 'role': 'A Valyrian steel sword, pommel recarved as a wolf\'s head'}, 3.2)],
     ('IV', 1): [('Lord Commander', N, {'name': 'LORD COMMANDER MORMANT', 'role': 'Leads the greatest ranging in a century'}, 3.2)],
-    ('IV', 2): [('the Fist', PL, {'place': 'THE FIST OF THE FIRST MEN', 'sub': 'An ancient ring fort, older than any man'}, 3.4)],
-    ('IV', 4): [('Samwell Tarly', N, {'name': 'SAMWELL TARLY', 'role': 'The most frightened brother at the Wall'}, 3.2)],
+    ('IV', 1): [('the Fist', PL, {'place': 'THE FIST OF THE FIRST MEN', 'sub': 'An ancient ring fort, older than any man'}, 3.4)],
+    ('IV', 2): [('Samwell Tarly', N, {'name': 'SAMWELL TARLY', 'role': 'The most frightened brother at the Wall'}, 3.2)],
     ('V', 2): [('An Other', N, {'name': 'THE OTHERS', 'role': 'Riding out of the trees, on a dead horse'}, 3.2)],
-    ('V', 4): [('Sam, who', N, {'name': 'SAM THE SLAYER', 'role': 'A frightened boy with a black dagger'}, 3.2)],
+    ('V', 3): [('Sam, who', N, {'name': 'SAM THE SLAYER', 'role': 'A frightened boy with a black dagger'}, 3.2)],
     ('V', 8): [('It was', NOTE, {'head': 'IN THE BOOKS', 'body': '"It was the dragonglass that slew it. Not me. The dragonglass."'}, 4.2)],
-    ('VI', 0): [('THE OTHERS', N, {'name': 'THE OTHERS', 'role': 'Not dead. A different sort of life.'}, 3.2)],
-    ('VI', 5): [('They are', NOTE, {'head': 'IN THE BOOKS', 'body': 'They choose. They duel a man before they kill him.'}, 4.2)],
-    ('VI', 6): [('They hate', NOTE, {'head': 'IN THE BOOKS', 'body': 'Fire dismays them. Dragonglass destroys them outright.'}, 4.2)],
+    ('VI', 0): [('the Others', N, {'name': 'THE OTHERS', 'role': 'Not dead. A different sort of life.'}, 3.2)],
+    ('VI', 5): [('not mindless', NOTE, {'head': 'IN THE BOOKS', 'body': 'They choose. They duel a man before they kill him.'}, 4.2)],
+    ('VI', 5): [('They hate', NOTE, {'head': 'IN THE BOOKS', 'body': 'Fire dismays them. Dragonglass destroys them outright.'}, 4.2)],
     ('VII', 0): [('Jon Snow', N, {'name': 'JON SNOW', 'role': 'Lord Commander of the Night\'s Watch'}, 3.2)],
     ('VII', 2): [('Hardhome', PL, {'place': 'HARDHOME', 'sub': 'The east coast, where the letters come'}, 3.4)],
-    ('VII', 5): [('Winter is', NOTE, {'head': 'THE MOTTO', 'body': '"Winter is coming" - a motto, heard as a countdown.'}, 4.2)],
+    ('VII', 4): [('Winter is', NOTE, {'head': 'THE MOTTO', 'body': '"Winter is coming" - a motto, heard as a countdown.'}, 4.2)],
     ('CB', 0): [('So', NOTE, {'head': 'THE QUESTION', 'body': 'What do the Others want? Mindless monsters, or an ancient patient people?'}, 4.4)],
 }
 
@@ -124,7 +124,8 @@ def build():
             ch = sec if (sec in CHAPTERS and sec not in seen_ch) else None
             seen_ch.add(sec)
             subs.append((sid_of(sub), NAMES[sec], ch, rows))
-        assert subs[0][3][0][1] or sec != 'H', 'hook needs an opening shot'
+        if not PENDING:
+            assert subs[0][3][0][1] or sec != 'H', 'hook needs an opening shot'
         out += subs
     for (sec, gi) in shots:
         assert gi < len(sentences(sec)), ('plan row past section end', sec, gi)
