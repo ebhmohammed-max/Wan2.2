@@ -4,3 +4,7 @@
 19_batches/GOT003/*.png
 19_batches/GOT003/maps/*.mp4
 19_batches/GOT004/maps/*.mp4
+
+# map QC contact sheets (scratch)
+19_batches/GOT004/maps_qc/
+19_batches/GOT003/maps_qc/
