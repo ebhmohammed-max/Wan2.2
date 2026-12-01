@@ -321,7 +321,7 @@ SECTIONS = [
 # ---- end SECTIONS (everything above this line from "SECTIONS = [" is generated)
 
 CLIPS = [('c01', ['Ha', 'Hb', 'Hc', 'Hd', 'He', 'Hf', 'Hg', 'Hh', 'Hi', 'Pa']), ('c02', ['Pb', 'Pc', 'Pd', 'Pe', 'Pf', 'Pg', 'Ph', 'Pi', 'Pj', 'Pk', 'Pl']),
-         ('c03', ['Pm', 'Pn', 'Po', 'Ia', 'Ib', 'Ic', 'Id', 'Ie', 'If']), ('c04', ['Ig', 'Ih', 'Ii', 'Ij', 'Ik', 'IIa', 'IIb', 'IIc']),
+         ('c03', ['Pm', 'Pn', 'Po', 'Ia', 'Ib', 'Ic', 'Id', 'Ie', 'If']), ('c04', ['Ig', 'Ih', 'Ii', 'Ij', 'IIa', 'IIb', 'IIc']),
          ('c05', ['IId', 'IIe', 'IIf', 'IIg', 'IIh', 'IIi']), ('c06', ['CAa', 'CAb', 'IIIa', 'IIIb', 'IIIc', 'IIId', 'IIIe', 'IIIf', 'IIIg', 'IIIh', 'IIIi']),
          ('c07', ['IIIj', 'IIIk', 'IIIl', 'IVa', 'IVb', 'IVc', 'IVd', 'IVe', 'IVf', 'IVg']), ('c08', ['IVh', 'IVi', 'IVj', 'Va', 'Vb', 'Vc', 'Vd']),
          ('c10', ['Ve', 'Vf', 'Vg', 'Vh', 'Vi', 'Vj', 'VIa', 'VIb', 'VIc']), ('c11', ['VIIa', 'VIIb', 'VIIc', 'VIId', 'VIIe', 'VIIf', 'VIIg']),
