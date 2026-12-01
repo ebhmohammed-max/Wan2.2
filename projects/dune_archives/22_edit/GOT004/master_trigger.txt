@@ -1,1 +1,1 @@
-master 2 2026-12-01T05:22:25Z map renderer skips K01; re-recorded VO voice-16, timeline 21:05
+master 3 2026-12-01T08:58:09Z rebuild: voice-17 VO complete, aligned words.json, 197-cut timeline, regenerated maps+sigils, SFX+drift+enhanced title
