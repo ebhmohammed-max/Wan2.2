@@ -808,6 +808,18 @@
 ],
 "sid": "Ha",
 "anchor": "draws his",
+"t1": 8.13
+},
+{
+"t0": 8.13,
+"key": "B002S011",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Ha",
+"anchor": "should not",
 "t1": 9.56
 },
 {
@@ -1016,6 +1028,18 @@
 },
 {
 "t0": 95.61,
+"key": "B001S007",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Pa",
+"anchor": "The Wall",
+"t1": 103.03
+},
+{
+"t0": 103.03,
 "key": "MAP:M01",
 "recipe": "PUSH_IN",
 "focus": [
@@ -1023,7 +1047,7 @@
 0.5
 ],
 "sid": "Pa",
-"anchor": "The Wall",
+"anchor": "three hundred",
 "t1": 104.61
 },
 {
@@ -1060,6 +1084,18 @@
 ],
 "sid": "Pb",
 "anchor": "and the",
+"t1": 128.26
+},
+{
+"t0": 128.26,
+"key": "B002S020",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Pb",
+"anchor": "land of",
 "t1": 129.87
 },
 {
@@ -1220,6 +1256,18 @@
 },
 {
 "t0": 185.367,
+"key": "B003S027",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Pi",
+"anchor": "trunks, the",
+"t1": 186.017
+},
+{
+"t0": 186.017,
 "key": "B003S028",
 "recipe": "PAN_LR",
 "focus": [
@@ -1384,10 +1432,10 @@
 ],
 "sid": "Ia",
 "anchor": "Far to",
-"t1": 260.373
+"t1": 261.573
 },
 {
-"t0": 260.373,
+"t0": 261.573,
 "key": "MAP:K03",
 "recipe": "PUSH_IN",
 "focus": [
@@ -1395,7 +1443,7 @@
 0.5
 ],
 "sid": "Ia",
-"anchor": "Far to",
+"anchor": "Winterfell",
 "t1": 264.593
 },
 {
@@ -1408,12 +1456,12 @@
 ],
 "sid": "Ia",
 "anchor": "the Stark",
-"t1": 267.82
+"t1": 267.783
 },
 {
-"t0": 267.82,
-"key": "MAP:M02",
-"recipe": "PUSH_IN",
+"t0": 267.783,
+"key": "B004S036",
+"recipe": "PULL_OUT",
 "focus": [
 0.5,
 0.5
@@ -1432,6 +1480,18 @@
 ],
 "sid": "Ib",
 "anchor": "across them.",
+"t1": 286.98
+},
+{
+"t0": 286.98,
+"key": "MAP:M02",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Ib",
+"anchor": "year after",
 "t1": 293.039
 },
 {
@@ -1504,6 +1564,18 @@
 ],
 "sid": "Ie",
 "anchor": "cold, and",
+"t1": 327.583
+},
+{
+"t0": 327.583,
+"key": "B004S039",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Ie",
+"anchor": "could not",
 "t1": 328.805
 },
 {
@@ -1568,6 +1640,18 @@
 },
 {
 "t0": 381.764,
+"key": "B005S042",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Ih",
+"anchor": "snapped. And",
+"t1": 382.414
+},
+{
+"t0": 382.414,
 "key": "B005S043",
 "recipe": "PAN_LR",
 "focus": [
@@ -1600,6 +1684,18 @@
 ],
 "sid": "Ii",
 "anchor": "of the",
+"t1": 407.814
+},
+{
+"t0": 407.814,
+"key": "B005S044",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Ii",
+"anchor": "beyond imagining",
 "t1": 411.244
 },
 {
@@ -1636,10 +1732,10 @@
 ],
 "sid": "IIa",
 "anchor": "For eight",
-"t1": 419.814
+"t1": 425.914
 },
 {
-"t0": 419.814,
+"t0": 425.914,
 "key": "MAP:M01",
 "recipe": "PUSH_IN",
 "focus": [
@@ -1647,19 +1743,7 @@
 0.5
 ],
 "sid": "IIa",
-"anchor": "For eight",
-"t1": 425.494
-},
-{
-"t0": 425.494,
-"key": "B005S045",
-"recipe": "PAN_LR",
-"focus": [
-0.5,
-0.5
-],
-"sid": "IIa",
-"anchor": "sworn to",
+"anchor": "the shield",
 "t1": 428.824
 },
 {
@@ -1720,6 +1804,18 @@
 ],
 "sid": "IId",
 "anchor": "It hunts",
+"t1": 446.331
+},
+{
+"t0": 446.331,
+"key": "MAP:K06",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IId",
+"anchor": "the Gift",
 "t1": 457.971
 },
 {
@@ -1840,6 +1936,18 @@
 ],
 "sid": "IIi",
 "anchor": "The Watch",
+"t1": 520.1
+},
+{
+"t0": 520.1,
+"key": "MAP:K04",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IIi",
+"anchor": "treeline",
 "t1": 521.36
 },
 {
@@ -1876,6 +1984,18 @@
 ],
 "sid": "CAa",
 "anchor": "small details",
+"t1": 538.89
+},
+{
+"t0": 538.89,
+"key": "B001S009",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "CAa",
+"anchor": "make a world",
 "t1": 547.32
 },
 {
@@ -1912,6 +2032,18 @@
 ],
 "sid": "IIIa",
 "anchor": "a small",
+"t1": 561.49
+},
+{
+"t0": 561.49,
+"key": "B006S055",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IIIa",
+"anchor": "come back",
 "t1": 562.58
 },
 {
@@ -1960,11 +2092,11 @@
 ],
 "sid": "IIIc",
 "anchor": "They have",
-"t1": 587.635
+"t1": 587.58
 },
 {
-"t0": 587.635,
-"key": "MAP:K05",
+"t0": 587.58,
+"key": "B006S058",
 "recipe": "PUSH_IN",
 "focus": [
 0.5,
@@ -1984,6 +2116,18 @@
 ],
 "sid": "IIId",
 "anchor": "the Lord",
+"t1": 592.735
+},
+{
+"t0": 592.735,
+"key": "MAP:K05",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IIId",
+"anchor": "through the night",
 "t1": 594.245
 },
 {
@@ -2188,6 +2332,18 @@
 ],
 "sid": "IVa",
 "anchor": "and to",
+"t1": 683.955
+},
+{
+"t0": 683.955,
+"key": "B007S066",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IVa",
+"anchor": "beyond the",
 "t1": 685.585
 },
 {
@@ -2212,11 +2368,23 @@
 ],
 "sid": "IVb",
 "anchor": "earth and",
-"t1": 711.195
+"t1": 701.405
 },
 {
-"t0": 711.195,
-"key": "MAP:M03",
+"t0": 701.405,
+"key": "B007S067",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IVb",
+"anchor": "older than",
+"t1": 711.135
+},
+{
+"t0": 711.135,
+"key": "B007S068",
 "recipe": "PUSH_IN",
 "focus": [
 0.5,
@@ -2224,6 +2392,18 @@
 ],
 "sid": "IVc",
 "anchor": "There, Jon",
+"t1": 723.955
+},
+{
+"t0": 723.955,
+"key": "MAP:M03",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IVc",
+"anchor": "Samwell Tarly",
 "t1": 726.275
 },
 {
@@ -2332,11 +2512,23 @@
 ],
 "sid": "IVh",
 "anchor": "whispers the",
-"t1": 775.373
+"t1": 773.123
 },
 {
-"t0": 775.373,
-"key": "MAP:M04",
+"t0": 773.123,
+"key": "B008S073",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IVh",
+"anchor": "hundreds and",
+"t1": 775.313
+},
+{
+"t0": 775.313,
+"key": "B008S074",
 "recipe": "PUSH_IN",
 "focus": [
 0.5,
@@ -2344,18 +2536,18 @@
 ],
 "sid": "IVi",
 "anchor": "Three long",
-"t1": 776.573
+"t1": 777.013
 },
 {
-"t0": 776.573,
-"key": "B008S074",
-"recipe": "PAN_LR",
+"t0": 777.013,
+"key": "MAP:M04",
+"recipe": "PUSH_IN",
 "focus": [
 0.5,
 0.5
 ],
 "sid": "IVi",
-"anchor": "mean the",
+"anchor": "the Others",
 "t1": 777.963
 },
 {
@@ -2380,6 +2572,18 @@
 ],
 "sid": "IVj",
 "anchor": "again. Not",
+"t1": 801.923
+},
+{
+"t0": 801.923,
+"key": "B008S075",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IVj",
+"anchor": "does not",
 "t1": 803.513
 },
 {
@@ -2404,6 +2608,18 @@
 ],
 "sid": "Va",
 "anchor": "Small Paul",
+"t1": 819.353
+},
+{
+"t0": 819.353,
+"key": "B008S076",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Va",
+"anchor": "carries him",
 "t1": 823.343
 },
 {
@@ -2452,6 +2668,18 @@
 ],
 "sid": "Vc",
 "anchor": "crystal sword,",
+"t1": 842.25
+},
+{
+"t0": 842.25,
+"key": "B008S078",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Vc",
+"anchor": "toward the",
 "t1": 843.78
 },
 {
@@ -2572,11 +2800,11 @@
 ],
 "sid": "Vh",
 "anchor": "awe. Sam",
-"t1": 899.26
+"t1": 899.225
 },
 {
-"t0": 899.26,
-"key": "MAP:K01",
+"t0": 899.225,
+"key": "B009S084",
 "recipe": "PUSH_IN",
 "focus": [
 0.5,
@@ -2584,6 +2812,18 @@
 ],
 "sid": "Vi",
 "anchor": "'It was",
+"t1": 900.0
+},
+{
+"t0": 900.0,
+"key": "MAP:K01",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Vi",
+"anchor": "dragonglass",
 "t1": 901.24
 },
 {
@@ -2620,6 +2860,18 @@
 ],
 "sid": "Vj",
 "anchor": "lesson travels",
+"t1": 921.976
+},
+{
+"t0": 921.976,
+"key": "B009S085",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "Vj",
+"anchor": "fire holds",
 "t1": 927.526
 },
 {
@@ -2668,6 +2920,18 @@
 ],
 "sid": "VIb",
 "anchor": "they move",
+"t1": 958.091
+},
+{
+"t0": 958.091,
+"key": "B009S087",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIb",
+"anchor": "drink the",
 "t1": 965.501
 },
 {
@@ -2692,6 +2956,18 @@
 ],
 "sid": "VIc",
 "anchor": "a voice",
+"t1": 976.781
+},
+{
+"t0": 976.781,
+"key": "B009S088",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIc",
+"anchor": "winter lake",
 "t1": 980.351
 },
 {
@@ -2716,6 +2992,18 @@
 ],
 "sid": "VId",
 "anchor": "life. Inhuman,",
+"t1": 1006.191
+},
+{
+"t0": 1006.191,
+"key": "B009S089",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VId",
+"anchor": "ancient, patient",
 "t1": 1009.361
 },
 {
@@ -2740,6 +3028,18 @@
 ],
 "sid": "VIe",
 "anchor": "folk know",
+"t1": 1034.241
+},
+{
+"t0": 1034.241,
+"key": "B009S090",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIe",
+"anchor": "the hand",
 "t1": 1035.951
 },
 {
@@ -2764,6 +3064,18 @@
 ],
 "sid": "VIf",
 "anchor": "steel of",
+"t1": 1064.651
+},
+{
+"t0": 1064.651,
+"key": "B010S091",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIf",
+"anchor": "answer to",
 "t1": 1065.801
 },
 {
@@ -2788,11 +3100,11 @@
 ],
 "sid": "VIg",
 "anchor": "tales never",
-"t1": 1068.931
+"t1": 1068.871
 },
 {
-"t0": 1068.931,
-"key": "MAP:K02",
+"t0": 1068.871,
+"key": "B010S093",
 "recipe": "PUSH_IN",
 "focus": [
 0.5,
@@ -2812,6 +3124,18 @@
 ],
 "sid": "VIh",
 "anchor": "\u2014 or",
+"t1": 1083.631
+},
+{
+"t0": 1083.631,
+"key": "MAP:K02",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIh",
+"anchor": "the Wall",
 "t1": 1087.541
 },
 {
@@ -2884,6 +3208,18 @@
 ],
 "sid": "VIIa",
 "anchor": "men who",
+"t1": 1114.622
+},
+{
+"t0": 1114.622,
+"key": "B010S096",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIIa",
+"anchor": "lets thousands",
 "t1": 1117.372
 },
 {
@@ -2908,11 +3244,11 @@
 ],
 "sid": "VIIb",
 "anchor": "for the",
-"t1": 1128.293
+"t1": 1128.233
 },
 {
-"t0": 1128.293,
-"key": "MAP:M05",
+"t0": 1128.233,
+"key": "B010S098",
 "recipe": "PUSH_IN",
 "focus": [
 0.5,
@@ -2920,6 +3256,18 @@
 ],
 "sid": "VIIc",
 "anchor": "Far to",
+"t1": 1130.513
+},
+{
+"t0": 1130.513,
+"key": "MAP:M05",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIIc",
+"anchor": "Hardhome",
 "t1": 1147.953
 },
 {
@@ -3005,6 +3353,15 @@
 }
 },
 {
+"kind": "PLACE",
+"t0": 95.62,
+"t1": 99.22,
+"p": {
+"place": "THE WALL",
+"sub": "300 miles long  \u00b7  700 feet high  \u00b7  ice"
+}
+},
+{
 "kind": "NAME",
 "t0": 150.355,
 "t1": 153.555,
@@ -3069,6 +3426,15 @@
 },
 {
 "kind": "NAME",
+"t0": 421.444,
+"t1": 424.844,
+"p": {
+"name": "THE NIGHT'S WATCH",
+"role": "Sworn to be the shield that guards the realms of men"
+}
+},
+{
+"kind": "NAME",
 "t0": 500.59,
 "t1": 503.79,
 "p": {
@@ -3105,7 +3471,7 @@
 },
 {
 "kind": "NAME",
-"t0": 593.815,
+"t0": 594.245,
 "t1": 597.015,
 "p": {
 "name": "THE WIGHTS",
@@ -3177,7 +3543,7 @@
 },
 {
 "kind": "NOTE",
-"t0": 901.24,
+"t0": 899.27,
 "t1": 903.47,
 "p": {
 "head": "IN THE BOOKS",
