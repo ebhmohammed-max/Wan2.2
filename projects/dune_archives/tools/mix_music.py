@@ -83,6 +83,43 @@ def sfx(kind, dur, rng):
                 out[i0:i0 + m] += amp * np.sin(2 * np.pi * (52 - 60 * tt) * tt) * np.exp(-tt / 0.045)
         out /= np.abs(out).max() + 1e-9
         return np.stack([out, out], 1)
+    if kind == 'icecrack':
+        # a sharp glassy crack: noise burst, high-passed by a fast FM sweep + resonant ring
+        env = np.exp(-t / 0.05)
+        s = rng.standard_normal(n).astype(np.float32)
+        ph = np.cumsum(2 * np.pi * (2200 + 1800 * np.exp(-t / 0.03)) * np.ones(n) / SR)
+        s = s * np.sin(ph) * env
+        s = movavg(s, 4)
+        return np.stack([s, s], 1) / (np.abs(s).max() + 1e-9)
+    if kind == 'crystal':
+        # bright bell-like crystal hit: two detuned partials with a fast decay
+        env = np.minimum(1, t / 0.004) * np.exp(-t / 0.5)
+        s = (np.sin(2 * np.pi * 1568 * t) + 0.5 * np.sin(2 * np.pi * 2637 * t)
+             + 0.25 * np.sin(2 * np.pi * 3951 * t)) * env
+        return np.stack([s, s], 1).astype(np.float32)
+    if kind == 'horn':
+        # a low dark brass blast: sawtooth-ish low tone with a slow swell and tail
+        env = np.minimum(1, t / 0.25) * np.exp(-t / (dur * 0.6))
+        s = (np.sin(2 * np.pi * 98 * t) + 0.4 * np.sin(2 * np.pi * 196 * t)
+             + 0.2 * np.sin(2 * np.pi * 294 * t)) * env
+        s = s + 0.15 * rng.standard_normal(n).astype(np.float32) * np.exp(-t / 0.05)
+        return np.stack([s, s], 1).astype(np.float32)
+    if kind == 'dissolve':
+        # a shimmering dissolve: filtered noise swell with a high shimmer layer
+        low = rng.standard_normal(n).astype(np.float32)
+        low = movavg(low, 2401)
+        hi = rng.standard_normal(n).astype(np.float32)
+        ph = np.cumsum(2 * np.pi * 3200 * np.ones(n) / SR)
+        hi = movavg(hi * np.sin(ph), 8)
+        env = np.minimum(1, t / 0.3) * np.exp(-t / (dur * 0.7))
+        s = (low * 0.7 + hi * 0.5) * env
+        return np.stack([s, s], 1) / (np.abs(s).max() + 1e-9)
+    if kind == 'boom':
+        # a low sub boom / thud for impact moments
+        env = np.minimum(1, t / 0.02) * np.exp(-t / 0.9)
+        s = (np.sin(2 * np.pi * 55 * t) + 0.3 * np.sin(2 * np.pi * 82 * t)) * env
+        s += 0.2 * rng.standard_normal(n).astype(np.float32) * np.exp(-t / 0.12)
+        return np.stack([s, s], 1).astype(np.float32)
     raise ValueError(kind)
 
 

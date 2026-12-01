@@ -420,9 +420,23 @@ def music_edl(S, total, ident, phrase_after, phrase_end):
                             S['IIIa']['gap_start'] + 0.8, 30.0, fade_in=1.0, fade_out=2.0, gain_db=-1))
     cues.append(cue('M99', 'Outro (archive theme)', 'Deliberate_Thought', S['CBa']['gap_start'] - 0.6, total, 30.0,
                     fade_in=2.0, fade_out=3.0, gain_db=-2))
-    return dict(episode='GOT004', timeline=f'voice-14/15 VO, programme {total} s', bed_lufs=-23.0,
+    # ---- SFX layer: synthesised, anchored to the narration for impact moments
+    def sfxev(kind, anchor, dur=1.4, level_db=-22, note=''):
+        st = phrase_after(anchor, 0.0)
+        return dict(type=kind, start=round(st, 2), end=round(st + dur, 2), level_db=level_db, note=note)
+    sfx = [
+        dict(type='wind', start=0.0, end=22.0, level_db=-38, note='low wind under the hook (the cold beyond the Wall)'),
+        sfxev('icecrack', 'shatters like glass', 1.0, -16, 'the knight blade shatters'),
+        sfxev('crystal', 'a thing that should not exist', 1.6, -20, 'the Other reveals'),
+        sfxev('boom', 'the dead walk', 1.8, -18, 'the dead walk into Castle Black'),
+        sfxev('horn', 'three long blasts mean the others', 2.0, -18, 'the three-blast horn'),
+        sfxev('dissolve', 'dissolving them back into mist', 2.2, -20, 'the Other dissolves'),
+        sfxev('crystal', 'and they laugh', 1.4, -22, 'the Others laugh'),
+        sfxev('boom', 'winter is coming', 2.0, -17, 'the Stark motto as a countdown'),
+        sfxev('icecrack', 'the cold follows them south', 1.2, -20, 'the cold pursues'),
+        sfxev('horn', 'the archive is always open', 2.2, -18, 'the outro horn'),
+    ]
+    return dict(episode='GOT004', timeline=f'voice-17 VO, programme {total} s', bed_lufs=-23.0,
                 notes='start/end = programme seconds; offset = seconds into the source track. Kevin MacLeod '
                       '(incompetech.com), CC BY 4.0. Provisional palette; the CI mix check validates it.',
-                cues=cues,
-                sfx=[dict(type='wind', start=0.0, end=20.0, level_db=-38, note='low wind under the hook (the cold beyond the Wall)')],
-                silences=[])
+                cues=cues, sfx=sfx, silences=[])
