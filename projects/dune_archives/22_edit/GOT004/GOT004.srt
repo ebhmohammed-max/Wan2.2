@@ -1,1535 +1,1528 @@
 1
-00:00:00,450 --> 00:00:05,360
+00:00:00,450 --> 00:00:05,220
 Beyond the Wall, in a forest of
 black trees and falling snow,
 
 2
-00:00:05,730 --> 00:00:10,560
-a young knight draws his sword against
-something that should not exist.
+00:00:05,590 --> 00:00:09,360
+a knight draws his sword against
+a thing that should not exist.
 
 3
-00:00:10,880 --> 00:00:14,170
+00:00:09,680 --> 00:00:12,730
 It is tall and thin, pale as milk.
 
 4
-00:00:16,020 --> 00:00:19,990
-Its armor changes color with
+00:00:14,580 --> 00:00:18,710
+Its armor shifts colour with
 every step — white as snow,
 
 5
-00:00:20,280 --> 00:00:21,570
+00:00:19,080 --> 00:00:20,370
 then black as shadow.
 
 6
-00:00:23,420 --> 00:00:29,370
-Its sword is a sliver of blue crystal,
-so thin it almost vanishes when turned
+00:00:22,220 --> 00:00:27,550
+Its blade is a sliver of blue crystal,
+so thin it vanishes when you turn
 
 7
-00:00:29,220 --> 00:00:29,970
-edge-on.
+00:00:27,400 --> 00:00:28,250
+it edge-on.
 
 8
-00:00:30,281 --> 00:00:32,591
-When the knight's steel
-meets that crystal,
+00:00:28,570 --> 00:00:32,980
+When steel meets that crystal, the
+knight's sword shatters like glass.
 
 9
-00:00:32,781 --> 00:00:35,211
-his sword shatters like glass.
-
-10
-00:00:35,511 --> 00:00:36,981
+00:00:33,300 --> 00:00:34,630
 The creatures do not shout.
 
-11
-00:00:38,831 --> 00:00:43,021
-One of them speaks, in a voice like the
-cracking of ice on a winter lake.
+10
+00:00:36,480 --> 00:00:40,330
+One of them speaks, in a voice like
+ice cracking on a winter lake.
 
-12
-00:00:44,871 --> 00:00:48,861
+11
+00:00:42,180 --> 00:00:46,350
 Then they close in, laughing,
 sharp as icicles.
 
-13
-00:00:49,092 --> 00:00:52,562
+12
+00:00:46,670 --> 00:00:49,980
 When it is over, the knight
 lies still in the snow.
 
-14
-00:00:52,674 --> 00:00:55,624
-And then, he gets back up.
+13
+00:00:50,300 --> 00:00:52,770
+And then — he gets back up.
 
-15
-00:00:55,944 --> 00:01:00,814
+14
+00:00:53,090 --> 00:00:57,340
 For eight thousand years, Westeros
 has called them a children's story.
 
-16
-00:01:02,664 --> 00:01:04,694
+15
+00:00:59,190 --> 00:01:01,220
 A curse men snarl over dice.
 
-17
-00:01:06,544 --> 00:01:09,074
+16
+00:01:03,070 --> 00:01:05,600
 A tale old women tell
 to frighten children,
 
-18
-00:01:09,264 --> 00:01:11,374
+17
+00:01:05,450 --> 00:01:07,960
 and men laugh at over a cup of wine.
 
-19
-00:01:11,690 --> 00:01:13,980
+18
+00:01:08,280 --> 00:01:10,330
 But the story was never a story.
 
-20
-00:01:15,830 --> 00:01:17,060
+19
+00:01:12,180 --> 00:01:13,230
 It was a warning.
 
-21
-00:01:18,910 --> 00:01:23,760
-A door that was shut, and latched, and left
-unguarded for so long that everyone
+20
+00:01:15,080 --> 00:01:19,770
+A door that was shut, and latched, and
+left unguarded so long that everyone
 
-22
-00:01:23,610 --> 00:01:25,480
+21
+00:01:19,620 --> 00:01:21,350
 forgot it was a door at all.
 
-23
-00:01:25,800 --> 00:01:29,630
+22
+00:01:21,670 --> 00:01:25,140
 This is the record of the Others
 — the dead who walk,
 
-24
-00:01:29,980 --> 00:01:34,470
+23
+00:01:25,470 --> 00:01:29,760
 the cold at the edge of the world,
 and the war that has not yet come.
 
-25
-00:01:40,440 --> 00:01:42,990
+24
+00:01:35,670 --> 00:01:37,820
 The Wall is not a wall you can climb.
 
-26
-00:01:44,840 --> 00:01:47,910
+25
+00:01:39,670 --> 00:01:42,600
 It is a wall of ice, raised
 by the old powers,
 
+26
+00:01:43,090 --> 00:01:47,860
+three hundred miles long and seven hundred
+feet high — so tall the men on
+
 27
-00:01:48,240 --> 00:01:51,690
-three hundred miles long and
-seven hundred feet high,
+00:01:47,710 --> 00:01:49,580
+its top look down on the treetops.
 
 28
-00:01:52,020 --> 00:01:56,190
-so tall that the men who stand on its top
-look down on the tops of the trees.
-
-29
-00:01:56,390 --> 00:01:58,700
+00:01:49,780 --> 00:01:52,150
 Behind it lies the North.
 
-30
-00:02:00,550 --> 00:02:03,640
+29
+00:01:54,000 --> 00:01:57,230
 And beyond the North — past
 the ruined castles,
 
-31
-00:02:03,910 --> 00:02:08,420
+30
+00:01:57,720 --> 00:02:02,390
 past the riverlands, past the haunted
 forest where the trees do not grow
 
-32
-00:02:08,270 --> 00:02:13,660
+31
+00:02:02,240 --> 00:02:07,850
 straight and the snow falls even in summer
 — lies the country the old tales
 
-33
-00:02:13,510 --> 00:02:15,820
+32
+00:02:07,700 --> 00:02:09,670
 call the land of the Others.
 
-34
-00:02:16,073 --> 00:02:19,863
+33
+00:02:09,955 --> 00:02:13,485
 It is here, in that forest,
 that the story begins.
 
-35
-00:02:20,183 --> 00:02:23,433
+34
+00:02:13,805 --> 00:02:17,195
 Three men of the Night's Watch
 ride north of the Wall.
 
-36
-00:02:23,753 --> 00:02:28,783
+35
+00:02:17,045 --> 00:02:22,775
 Ser Waymar Royce, an eighteen-year-old
 lord's son in a cloak of sable fur.
 
-37
-00:02:30,633 --> 00:02:35,463
-Gared, a veteran of the Watch who lost
-both his ears to the frost long ago.
+36
+00:02:24,625 --> 00:02:28,555
+Gared, a veteran who lost both
+his ears to the frost long ago.
 
-38
-00:02:37,313 --> 00:02:42,303
+37
+00:02:30,405 --> 00:02:35,195
 And Will, a former poacher who knows
 the woods better than any man alive.
 
-39
-00:02:42,438 --> 00:02:44,788
+38
+00:02:35,515 --> 00:02:37,765
 They are tracking a party of wildlings.
 
-40
-00:02:46,638 --> 00:02:50,088
+39
+00:02:39,615 --> 00:02:42,425
 Will has already seen the bodies
 of two of them lying in the snow,
 
-41
-00:02:50,318 --> 00:02:51,608
+40
+00:02:42,815 --> 00:02:43,945
 frozen and still.
 
-42
-00:02:51,865 --> 00:02:55,095
+41
+00:02:44,265 --> 00:02:47,275
 When the rangers reach the
 place, the bodies are gone.
 
-43
-00:02:55,415 --> 00:03:00,485
+42
+00:02:47,517 --> 00:02:52,887
 The air turns bitterly cold, colder
 than winter has any right to be.
 
-44
-00:03:02,335 --> 00:03:05,465
+43
+00:02:54,737 --> 00:02:57,947
 The horses sense it first,
 and refuse to go on,
 
-45
-00:03:05,575 --> 00:03:07,565
+44
+00:02:58,197 --> 00:03:00,307
 rolling their eyes and backing away.
 
-46
-00:03:07,885 --> 00:03:09,515
+45
+00:03:00,627 --> 00:03:02,117
 Will climbs a tree to watch.
 
-47
-00:03:11,365 --> 00:03:13,455
+46
+00:03:03,967 --> 00:03:06,057
 From the dark between the black trunks,
 
-48
-00:03:13,705 --> 00:03:16,455
+47
+00:03:06,407 --> 00:03:09,377
 the Others come, making no sound at all.
 
-49
-00:03:16,775 --> 00:03:21,065
+48
+00:03:09,651 --> 00:03:13,561
 One of them steps forward and speaks
 to Ser Waymar in a language no man
 
-50
-00:03:20,915 --> 00:03:21,425
+49
+00:03:13,411 --> 00:03:13,961
 knows.
 
-51
-00:03:23,275 --> 00:03:26,345
+50
+00:03:13,811 --> 00:03:19,581
 Its voice is like the cracking
 of ice on a winter lake.
 
-52
-00:03:26,665 --> 00:03:29,835
+51
+00:03:19,901 --> 00:03:23,271
 Waymar is young, and brave,
 and a lord of the North.
 
-53
-00:03:31,685 --> 00:03:33,675
+52
+00:03:25,121 --> 00:03:26,171
 He draws his steel and fights.
 
+53
+00:03:28,021 --> 00:03:32,151
+For a moment it is almost a fair duel
+— a knight with a good sword against
+
 54
-00:03:35,525 --> 00:03:40,015
-It is a duel, and for a moment it is
-almost a fair one — a knight with a
+00:03:32,001 --> 00:03:35,071
+one creature with a blade of crystal.
 
 55
-00:03:39,865 --> 00:03:42,935
-good sword against one creature
-with a blade of crystal.
-
-56
-00:03:43,255 --> 00:03:45,725
+00:03:35,391 --> 00:03:38,721
 Then his sword breaks apart in his hands,
 
-57
-00:03:45,995 --> 00:03:48,305
+56
+00:03:38,571 --> 00:03:41,801
 shattering like glass against
 the crystal edge.
 
-58
-00:03:48,505 --> 00:03:50,195
+57
+00:03:42,001 --> 00:03:43,871
 The Others close in.
 
-59
-00:03:52,045 --> 00:03:54,135
+58
+00:03:45,721 --> 00:03:47,951
 Their laughter is sharp as icicles.
 
-60
-00:03:54,370 --> 00:03:57,780
+59
+00:03:48,189 --> 00:03:51,699
 When Will climbs down, the knight
 is standing over him.
 
-61
-00:03:59,630 --> 00:04:01,480
+60
+00:03:53,549 --> 00:03:55,479
 One of Waymar's eyes is gone.
 
-62
-00:04:01,950 --> 00:04:06,380
+61
+00:03:57,329 --> 00:04:00,239
 The other burns a bright, unnatural blue.
 
-63
-00:04:06,688 --> 00:04:08,658
+62
+00:04:00,483 --> 00:04:02,253
 Only Gared escapes south.
 
-64
-00:04:10,508 --> 00:04:13,778
+63
+00:04:04,103 --> 00:04:07,473
 Days later, he pays with his
 life for deserting the Watch.
 
-65
-00:04:15,628 --> 00:04:17,578
+64
+00:04:09,323 --> 00:04:11,533
 No one asks what he was running from.
 
-66
-00:04:19,428 --> 00:04:23,538
+65
+00:04:13,383 --> 00:04:17,713
 The forest keeps its silence, and
 the cold keeps what it took.
 
-67
-00:04:26,230 --> 00:04:31,200
+66
+00:04:20,433 --> 00:04:25,283
 Far to the south, in Winterfell, an
 old woman named Nan tells the Stark
 
-68
-00:04:31,050 --> 00:04:33,220
+67
+00:04:25,133 --> 00:04:27,583
 children the oldest story in the North.
 
-69
-00:04:33,492 --> 00:04:37,702
+68
+00:04:27,880 --> 00:04:31,930
 Once, she says, there was a winter
 that lasted a whole generation.
 
-70
-00:04:39,552 --> 00:04:41,862
+69
+00:04:33,780 --> 00:04:36,190
 Children grew up without
 ever seeing the sun.
 
-71
-00:04:43,712 --> 00:04:44,822
+70
+00:04:38,040 --> 00:04:39,230
 The seas froze.
 
-72
-00:04:46,672 --> 00:04:50,102
+71
+00:04:41,080 --> 00:04:44,310
 The rivers froze solid, and
 men walked across them.
 
-73
-00:04:51,952 --> 00:04:55,762
+72
+00:04:46,160 --> 00:04:50,370
 The snow fell year after year,
 and the cold did not lift,
 
-74
-00:04:55,612 --> 00:04:58,162
+73
+00:04:50,710 --> 00:04:52,950
 and the dark went on and on.
 
-75
-00:04:58,482 --> 00:05:02,272
+74
+00:04:53,159 --> 00:04:57,009
 And in that darkness, the Others
 came for the first time.
 
-76
-00:05:02,520 --> 00:05:05,870
-"They were cold things,
-dead things," she says,
+75
+00:04:57,273 --> 00:05:01,003
+'They were cold things,
+dead things,' she says,
 
-77
-00:05:06,040 --> 00:05:10,290
-her voice lowered, "that hated iron
+76
+00:05:01,313 --> 00:05:06,083
+her voice lowered, 'that hated iron
 and fire and the touch of the sun,
 
-78
-00:05:10,580 --> 00:05:15,360
+77
+00:05:06,593 --> 00:05:11,633
 and every creature with hot blood in its
-veins." They rode pale dead horses,
+veins.' They rode pale dead horses,
+
+78
+00:05:12,063 --> 00:05:14,293
+whose hooves made no sound on the snow.
 
 79
-00:05:15,850 --> 00:05:17,860
-hooves that made no sound on the snow.
-
-80
-00:05:19,710 --> 00:05:23,720
+00:05:16,143 --> 00:05:20,813
 Behind them came hosts of the slain
 — men who had died in the cold,
 
-81
-00:05:23,570 --> 00:05:26,600
+80
+00:05:20,663 --> 00:05:24,053
 and walked again, leading
 their killers south.
 
-82
-00:05:28,450 --> 00:05:30,920
+81
+00:05:25,903 --> 00:05:28,833
 And the swords of living
 men could not stop them.
 
-83
-00:05:31,240 --> 00:05:32,830
+82
+00:05:28,925 --> 00:05:30,835
 The whole North nearly fell.
 
-84
-00:05:34,680 --> 00:05:36,610
+83
+00:05:32,685 --> 00:05:34,715
 The free folk were driven
 into the forests.
 
-85
-00:05:38,460 --> 00:05:41,670
+84
+00:05:36,565 --> 00:05:40,295
 The lords of the old days threw
 down their halls one by one,
 
-86
-00:05:42,000 --> 00:05:43,650
+85
+00:05:40,145 --> 00:05:42,615
 and the light went out of the world.
 
-87
-00:05:43,850 --> 00:05:50,720
+86
+00:05:42,815 --> 00:05:47,604
 Then one man — the last hero
 — set out to end it.
 
-88
-00:05:50,930 --> 00:05:53,480
+87
+00:05:49,454 --> 00:05:51,705
 He went to find the children
 of the forest,
 
-89
-00:05:53,830 --> 00:05:57,060
+88
+00:05:52,135 --> 00:05:55,385
 the small, secret people who
 had been there before men,
 
-90
-00:05:57,350 --> 00:06:01,840
+89
+00:05:55,774 --> 00:06:00,184
 and to learn their ancient magic, the
 magic that could break a winter that
 
-91
-00:06:01,690 --> 00:06:03,200
+90
+00:06:00,034 --> 00:06:01,405
 had lasted a generation.
 
-92
-00:06:03,520 --> 00:06:06,150
+91
+00:06:01,724 --> 00:06:04,034
 It was the hardest journey ever told.
 
-93
-00:06:06,470 --> 00:06:09,540
+92
+00:06:05,884 --> 00:06:08,834
 One by one, his friends died beside him.
 
-94
-00:06:11,390 --> 00:06:12,420
+93
+00:06:10,684 --> 00:06:11,634
 Then his horse.
 
-95
-00:06:14,270 --> 00:06:18,320
+94
+00:06:13,484 --> 00:06:17,314
 Then his dog, who had walked at his
 side through every mile of it.
 
-96
-00:06:20,170 --> 00:06:23,580
+95
+00:06:19,164 --> 00:06:22,394
 His sword froze so hard in
 his hand that it snapped.
 
-97
-00:06:25,430 --> 00:06:28,140
+96
+00:06:23,044 --> 00:06:26,694
 And the Others followed his
 trail through the snow,
 
-98
-00:06:28,390 --> 00:06:31,880
+97
+00:06:27,024 --> 00:06:30,194
 with packs of pale white
 spiders as big as hounds,
 
-99
-00:06:31,730 --> 00:06:34,100
+98
+00:06:30,044 --> 00:06:32,494
 swarming over the ground
 where he had passed.
 
-100
-00:06:34,420 --> 00:06:36,650
-The old accounts add only this.
-
-101
-00:06:37,220 --> 00:06:42,570
+99
+00:06:32,814 --> 00:06:36,804
 In the end, the last hero fought
 with a blade of dragonsteel,
 
-102
-00:06:42,900 --> 00:06:44,690
+100
+00:06:37,274 --> 00:06:39,024
 the magic steel of the old days.
 
-103
-00:06:46,540 --> 00:06:47,770
+101
+00:06:40,874 --> 00:06:42,104
 The darkness broke.
 
-104
-00:06:49,620 --> 00:06:52,990
+102
+00:06:43,954 --> 00:06:47,224
 And at the edge of the world,
 men raised a wall of ice,
 
-105
-00:06:53,280 --> 00:06:56,570
+103
+00:06:47,594 --> 00:06:51,044
 tall beyond imagining, to
 hold the cold behind it.
 
-106
-00:06:56,861 --> 00:06:58,771
+104
+00:06:51,364 --> 00:06:53,194
 That wall is the Wall.
 
-107
-00:07:00,021 --> 00:07:02,631
+105
+00:06:54,444 --> 00:06:57,154
 And for eight thousand years, it has held.
 
-108
-00:07:05,343 --> 00:07:09,033
+106
+00:06:59,874 --> 00:07:03,584
 For eight thousand years, the black-cloaked
 brothers of the Night's Watch
 
-109
-00:07:08,883 --> 00:07:12,813
-have stood on the Wall, sworn to be "the
+107
+00:07:03,434 --> 00:07:08,384
+have stood on the Wall, sworn to be 'the
 shield that guards the realms of
 
-110
-00:07:12,663 --> 00:07:16,126
-men." It is the oldest and most
+108
+00:07:08,234 --> 00:07:11,791
+men.' It is the oldest and most
 honoured duty in the North.
 
-111
-00:07:17,976 --> 00:07:21,186
+109
+00:07:13,641 --> 00:07:16,611
 And over the centuries, the
 duty has become a ritual.
 
-112
-00:07:21,506 --> 00:07:24,336
+110
+00:07:16,881 --> 00:07:20,051
 The Watch has forgotten what it
 was sworn to guard against.
 
-113
-00:07:24,536 --> 00:07:29,106
+111
+00:07:20,251 --> 00:07:26,681
 It hunts wildlings now, and fights the
 free folk over the borders of the
 
-114
-00:07:28,956 --> 00:07:29,346
+112
+00:07:26,531 --> 00:07:26,921
 Gift.
 
-115
-00:07:31,196 --> 00:07:33,966
+113
+00:07:28,771 --> 00:07:31,661
 It fills its ranks with thieves, exiles,
 
-116
-00:07:34,476 --> 00:07:37,546
+114
+00:07:32,151 --> 00:07:34,861
 broken men and bastards who
 have nowhere else to go.
 
+115
+00:07:36,711 --> 00:07:40,941
+The great lords send their sons, and
+the brothers grow old on the Wall,
+
+116
+00:07:41,391 --> 00:07:45,201
+and the reason they are there turns
+into a line in an oath nobody thinks
+
 117
-00:07:39,396 --> 00:07:42,646
-The great lords send their
-sons, and the sons come,
+00:07:45,051 --> 00:07:45,801
+about anymore.
 
 118
-00:07:42,956 --> 00:07:47,046
-and the brothers grow old on the Wall,
-and the reason they are there turns
-
-119
-00:07:46,896 --> 00:07:50,326
-into a line in an oath that
-nobody thinks about anymore.
-
-120
-00:07:50,646 --> 00:07:55,396
-In the south, "the Others take you" has
+00:07:46,121 --> 00:07:52,611
+In the south, 'the Others take you' has
 become nothing more than a curse.
 
-121
-00:07:57,246 --> 00:07:59,336
+119
+00:07:52,461 --> 00:07:55,291
 Men snarl it over a roll of dice.
 
-122
-00:08:01,186 --> 00:08:02,716
+120
+00:07:57,141 --> 00:07:58,491
 Children laugh at it.
 
-123
-00:08:04,566 --> 00:08:08,016
+121
+00:08:00,341 --> 00:08:03,311
 It is a story, and stories
 do not hurt anyone.
 
-124
-00:08:08,336 --> 00:08:11,426
+122
+00:08:03,595 --> 00:08:06,565
 Even in Winterfell, the young
 lords laugh at the idea.
 
+123
+00:08:06,853 --> 00:08:10,123
+'The Others are as dead as the children
+of the forest,' one of them says.
+
+124
+00:08:11,973 --> 00:08:13,603
+'Gone eight thousand years.
+
 125
-00:08:11,746 --> 00:08:15,536
-"The Others are as dead as the children
-of the forest," one of them says.
+00:08:15,453 --> 00:08:19,010
+The maester will tell you they never
+lived at all.' Far beyond the Wall,
 
 126
-00:08:17,386 --> 00:08:18,996
-"Gone eight thousand years.
-
-127
-00:08:20,846 --> 00:08:25,146
-The maester will tell you they never
-lived at all." Far beyond the Wall,
-
-128
-00:08:25,336 --> 00:08:30,606
+00:08:19,180 --> 00:08:24,330
 in the frozen wood, a wildling named Craster
 keeps many wives and many daughters,
 
-129
-00:08:31,096 --> 00:08:31,986
+127
+00:08:24,180 --> 00:08:25,770
 but no sons.
 
-130
-00:08:33,836 --> 00:08:37,306
+128
+00:08:25,620 --> 00:08:28,363
 When a son is born, Craster carries
 him into the woods alone,
 
-131
-00:08:37,556 --> 00:08:41,286
+129
+00:08:28,213 --> 00:08:28,850
 at night, and comes back
 alone, and says nothing.
 
-132
-00:08:41,606 --> 00:08:44,296
+130
+00:08:28,700 --> 00:08:31,510
 The Watch shelters under his roof
 through the hard winters,
 
-133
-00:08:44,486 --> 00:08:46,116
+131
+00:08:31,800 --> 00:08:33,290
 and does not ask why.
 
-134
-00:08:47,966 --> 00:08:50,036
+132
+00:08:35,140 --> 00:08:36,650
 The brothers do not want to know.
 
-135
-00:08:51,886 --> 00:08:56,176
+133
+00:08:38,500 --> 00:08:41,970
 Because knowing what waits beyond the
 treeline means admitting that the
 
-136
-00:08:56,026 --> 00:09:00,636
+134
+00:08:41,820 --> 00:08:45,910
 Wall was built for something real — something
 that did not simply ride away
 
-137
-00:09:00,486 --> 00:09:01,996
+135
+00:08:45,760 --> 00:08:47,350
 and vanish into a tale.
 
-138
-00:09:03,196 --> 00:09:08,546
+136
+00:08:48,550 --> 00:08:53,900
 Before the dead walk into Castle Black:
 if you want the story of Westeros
 
-139
-00:09:08,396 --> 00:09:10,886
+137
+00:08:53,750 --> 00:08:56,340
 told the way it was written — the people,
 
-140
-00:09:11,216 --> 00:09:16,226
+138
+00:08:56,710 --> 00:09:01,900
 the places, and the small details that
 make a world feel real — subscribe
 
-141
-00:09:16,076 --> 00:09:17,546
+139
+00:09:01,750 --> 00:09:03,180
 to the Mythic Archives.
 
-142
-00:09:19,396 --> 00:09:21,466
+140
+00:09:05,030 --> 00:09:07,120
 The archive is always open.
 
-143
-00:09:21,659 --> 00:09:23,349
+141
+00:09:07,440 --> 00:09:09,510
 Now, the dead walk.
 
-144
-00:09:26,669 --> 00:09:29,319
+142
+00:09:12,830 --> 00:09:15,620
 Benjen Stark, First Ranger
 of the Night's Watch,
 
-145
-00:09:29,629 --> 00:09:32,879
+143
+00:09:15,890 --> 00:09:19,060
 rides north into the haunted forest
 with a small party of men.
 
-146
-00:09:34,729 --> 00:09:36,459
+144
+00:09:20,910 --> 00:09:22,380
 And he does not come back.
 
-147
-00:09:36,729 --> 00:09:38,839
+145
+00:09:22,700 --> 00:09:24,570
 The Watch searches for him for weeks.
 
-148
-00:09:40,689 --> 00:09:41,739
+146
+00:09:26,420 --> 00:09:27,430
 They find his tracks.
 
-149
-00:09:43,589 --> 00:09:44,479
+147
+00:09:29,280 --> 00:09:30,170
 They find his horse.
 
-150
-00:09:46,329 --> 00:09:47,959
+148
+00:09:32,020 --> 00:09:33,330
 They do not find him.
 
-151
-00:09:48,198 --> 00:09:50,868
+149
+00:09:33,650 --> 00:09:36,120
 Months later, in the woods
 just beyond the Wall,
 
-152
-00:09:51,458 --> 00:09:55,428
+150
+00:09:36,590 --> 00:09:40,580
 Jon Snow's white direwolf, Ghost,
 finds two of Benjen's men.
 
-153
-00:09:57,278 --> 00:09:59,048
+151
+00:09:42,430 --> 00:09:43,960
 They have been there a long time.
 
-154
-00:10:00,898 --> 00:10:02,508
+152
+00:09:45,810 --> 00:09:47,380
 The wolves have not touched them.
 
-155
-00:10:02,828 --> 00:10:05,018
+153
+00:09:47,695 --> 00:09:49,805
 The brothers carry them
 back to Castle Black,
 
-156
-00:10:04,868 --> 00:10:07,238
+154
+00:09:49,655 --> 00:09:52,045
 and lay them out in the
 Lord Commander's tower,
 
-157
-00:10:07,088 --> 00:10:08,758
+155
+00:09:51,895 --> 00:09:53,545
 and wait through the night.
 
-158
-00:10:09,006 --> 00:10:10,916
+156
+00:09:53,865 --> 00:09:55,155
 They do not smell of death.
 
-159
-00:10:11,150 --> 00:10:12,840
+157
+00:09:55,475 --> 00:09:57,045
 A dead thing has a smell.
 
-160
-00:10:13,030 --> 00:10:17,780
+158
+00:09:58,895 --> 00:10:01,985
 It has a weight, a stillness,
 a way of settling.
 
-161
-00:10:19,630 --> 00:10:21,460
+159
+00:10:03,835 --> 00:10:05,685
 These two men have none of it.
 
-162
-00:10:23,310 --> 00:10:25,940
+160
+00:10:07,535 --> 00:10:10,045
 Their hands are black,
 as if dipped in ink.
 
-163
-00:10:26,290 --> 00:10:30,440
+161
+00:10:11,895 --> 00:10:14,325
 Their eyes are a bright, unnatural blue,
 
-164
-00:10:30,950 --> 00:10:32,980
+162
+00:10:14,855 --> 00:10:16,845
 bright as a frozen lake under a moon.
 
-165
-00:10:33,300 --> 00:10:37,730
+163
+00:10:17,165 --> 00:10:21,315
 That night, Benjen's nephew Jon wakes
 to find Ghost clawing at his door,
 
-166
-00:10:38,040 --> 00:10:40,710
+164
+00:10:21,745 --> 00:10:24,435
 urgent and silent, and knows
 something is wrong.
 
-167
-00:10:42,560 --> 00:10:48,910
+165
+00:10:26,285 --> 00:10:28,615
 In the tower, one of the
 dead men is moving.
 
-168
-00:10:48,760 --> 00:10:49,990
+166
+00:10:28,935 --> 00:10:30,505
 A sword does not stop it.
 
-169
-00:10:49,840 --> 00:10:53,910
+167
+00:10:30,355 --> 00:10:33,705
 A blade passes through it,
 and it keeps coming,
 
-170
-00:10:53,760 --> 00:10:53,910
+168
+00:10:33,975 --> 00:10:35,005
 heedless of the wound.
 
-171
-00:10:55,760 --> 00:10:55,910
+169
+00:10:35,325 --> 00:10:37,535
 Jon grabs a burning lamp and hurls it.
 
-172
-00:10:55,760 --> 00:10:56,930
-The dead man goes up in flames,
+170
+00:10:39,385 --> 00:10:41,415
+The dead man is consumed by the flames,
+
+171
+00:10:41,265 --> 00:10:42,995
 and does not rise again.
 
-173
-00:10:58,080 --> 00:11:02,070
-Jon's hand is badly burned, but
-the Lord Commander is alive.
+172
+00:10:44,145 --> 00:10:48,075
+Jon's hand is injured by the fire,
+but the Lord Commander is alive.
 
-174
-00:11:02,305 --> 00:11:07,155
+173
+00:10:48,275 --> 00:10:53,085
 Lord Commander Mormont gives Jon his
 family's Valyrian steel sword,
 
-175
-00:11:07,565 --> 00:11:11,835
+174
+00:10:53,455 --> 00:10:57,925
 Longclaw, its pommel recarved as
 a wolf's head with garnet eyes.
 
-176
-00:11:13,685 --> 00:11:17,435
+175
+00:10:59,775 --> 00:11:03,645
 And the Watch learns a lesson that
 will shape everything after it.
 
-177
-00:11:17,488 --> 00:11:18,978
+176
+00:11:03,931 --> 00:11:05,521
 You do not cut the dead.
 
-178
-00:11:20,828 --> 00:11:22,438
+177
+00:11:07,371 --> 00:11:09,001
 You do not reason with them.
 
-179
-00:11:24,288 --> 00:11:25,858
+178
+00:11:10,851 --> 00:11:12,421
 You do not turn your back.
 
+179
+00:11:12,695 --> 00:11:14,745
+You bring fire against them.
+
 180
-00:11:26,019 --> 00:11:26,949
-You burn them.
+00:11:17,465 --> 00:11:20,865
+The Watch decides to go north
+— to find the Others,
 
 181
-00:11:29,572 --> 00:11:32,522
-The Watch decides to go north,
-to find the Others,
-
-182
-00:11:32,712 --> 00:11:36,682
+00:11:21,155 --> 00:11:25,385
 to find Benjen, and to find out what
 is happening beyond the treeline.
 
-183
-00:11:36,943 --> 00:11:41,193
+182
+00:11:25,705 --> 00:11:29,955
 Lord Commander Mormont leads three hundred
 brothers into the wild — the
 
-184
-00:11:41,043 --> 00:11:42,893
+183
+00:11:29,805 --> 00:11:31,695
 greatest ranging in a century.
 
-185
-00:11:44,743 --> 00:11:46,913
+184
+00:11:33,545 --> 00:11:35,675
 They push deep into the haunted forest,
 
-186
-00:11:47,163 --> 00:11:51,163
+185
+00:11:35,985 --> 00:11:39,995
 through the snow and the black trees,
 until they come to an ancient ring
 
-187
-00:11:51,013 --> 00:11:54,653
+186
+00:11:39,845 --> 00:11:43,655
 fort of earth and stone, older
 than any man living,
 
-188
-00:11:54,503 --> 00:11:57,033
+187
+00:11:44,025 --> 00:11:46,335
 and older than the stories
 that tell of it.
 
-189
-00:11:58,883 --> 00:12:01,633
+188
+00:11:48,185 --> 00:11:50,935
 The brothers call it the
 Fist of the First Men.
 
-190
-00:12:01,953 --> 00:12:05,703
+189
+00:11:51,255 --> 00:11:54,965
 There, Jon finds a buried cache
 of black dragonglass,
 
-191
-00:12:05,873 --> 00:12:10,023
+190
+00:11:55,195 --> 00:11:59,565
 wrapped in an old ranger's cloak, hidden
 in the ground for reasons no one
 
-192
-00:12:09,873 --> 00:12:10,503
+191
+00:11:59,415 --> 00:12:00,125
 can say.
 
-193
-00:12:12,353 --> 00:12:16,263
+192
+00:12:01,975 --> 00:12:06,485
 He gives a dagger of it to his friend
 Samwell Tarly — the most frightened
 
-194
-00:12:16,113 --> 00:12:20,403
+193
+00:12:06,335 --> 00:12:10,885
 brother at the Wall, a fat, gentle boy
 who has never won a fight in his
 
-195
-00:12:20,253 --> 00:12:22,963
+194
+00:12:10,735 --> 00:12:13,625
 life, and who should not have
 been on the Wall at all.
 
-196
-00:12:23,283 --> 00:12:25,533
+195
+00:12:13,945 --> 00:12:15,815
 Then the snow begins to fall.
 
-197
-00:12:27,383 --> 00:12:28,933
+196
+00:12:16,105 --> 00:12:19,235
 And it does not stop.
 
-198
-00:12:29,253 --> 00:12:31,563
+197
+00:12:19,555 --> 00:12:22,145
 One night, a horn sounds from the dark.
 
-199
-00:12:33,413 --> 00:12:33,923
+198
+00:12:23,995 --> 00:12:24,345
 Once.
 
-200
-00:12:34,243 --> 00:12:34,853
+199
+00:12:24,665 --> 00:12:25,275
 Then again.
 
-201
-00:12:36,703 --> 00:12:37,153
+200
+00:12:27,125 --> 00:12:27,515
 Twice.
 
-202
-00:12:37,473 --> 00:12:38,683
+201
+00:12:27,833 --> 00:12:28,843
 And a third time.
 
-203
-00:12:38,873 --> 00:12:41,843
+202
+00:12:29,043 --> 00:12:31,593
 One blast means rangers returning.
 
-204
-00:12:43,693 --> 00:12:45,103
+203
+00:12:33,443 --> 00:12:34,613
 Two means wildlings.
 
-205
-00:12:46,953 --> 00:12:49,983
+204
+00:12:36,463 --> 00:12:39,233
 The brothers know the signals
 as well as their own names.
 
-206
-00:12:51,833 --> 00:12:55,423
+205
+00:12:41,083 --> 00:12:44,373
 Sam stands shaking in the snow,
 his breath pluming white,
 
-207
-00:12:55,273 --> 00:12:58,783
+206
+00:12:44,563 --> 00:12:47,493
 and whispers the rule every
 boy of the Watch was taught.
 
-208
-00:12:59,133 --> 00:13:02,363
-"They never blow three.
+207
+00:12:49,343 --> 00:12:50,893
+'They never blow three.
 
-209
-00:13:04,213 --> 00:13:09,220
-Not for hundreds and thousands of years."
+208
+00:12:52,743 --> 00:12:57,763
+Not for hundreds and thousands of years.'
 Three long blasts mean the Others.
 
-210
-00:13:09,540 --> 00:13:12,070
+209
+00:12:58,083 --> 00:13:00,833
 Out of the storm, the dead climb the hill.
 
-211
-00:13:12,460 --> 00:13:16,430
+210
+00:13:02,683 --> 00:13:04,933
 They come on without shouting,
 without hurry.
 
-212
-00:13:18,280 --> 00:13:21,550
+211
+00:13:06,783 --> 00:13:10,113
 Fire holds them back for a while
 — the flames bite at them,
 
-213
-00:13:21,560 --> 00:13:23,470
+212
+00:13:10,123 --> 00:13:12,373
 and they fall back, and come on again.
 
-214
-00:13:25,320 --> 00:13:26,270
+213
+00:13:14,223 --> 00:13:15,153
 Not long enough.
 
-215
-00:13:28,120 --> 00:13:32,050
+214
+00:13:17,003 --> 00:13:20,733
 The brothers break and run, and the
 cold follows them south through the
 
-216
-00:13:31,900 --> 00:13:34,650
+215
+00:13:20,583 --> 00:13:23,313
 trees, and the horn does not sound again.
 
-217
-00:13:37,369 --> 00:13:40,039
+216
+00:13:26,033 --> 00:13:28,503
 About fifty brothers escape
 through the haunted forest,
 
-218
-00:13:40,309 --> 00:13:43,379
+217
+00:13:28,813 --> 00:13:31,563
 a ragged line of men stumbling
 south through the snow.
 
-219
-00:13:45,229 --> 00:13:48,239
+218
+00:13:33,413 --> 00:13:36,163
 Sam is too exhausted to walk, so a huge,
 
-220
-00:13:48,089 --> 00:13:52,459
+219
+00:13:36,013 --> 00:13:40,103
 gentle ranger named Small Paul hoists
 him onto his back and carries him,
 
-221
-00:13:52,809 --> 00:13:55,359
+220
+00:13:40,473 --> 00:13:43,143
 slogging through the drifts,
 and does not put him down.
 
-222
-00:13:55,597 --> 00:13:58,647
+221
+00:13:43,430 --> 00:13:46,560
 Then the cold arrives — not
 the cold of the winter,
 
-223
-00:13:58,737 --> 00:14:01,867
+222
+00:13:46,990 --> 00:13:49,660
 but a cold that settles in the
 bones and stops the heart.
 
-224
-00:14:02,187 --> 00:14:07,317
+223
+00:13:49,510 --> 00:13:53,720
 An Other rides out of the
 trees, on a dead horse.
 
-225
-00:14:07,167 --> 00:14:09,417
+224
+00:13:55,570 --> 00:13:59,760
 It strikes down Small Paul with a
 single blow of its crystal sword,
 
-226
-00:14:09,647 --> 00:14:13,157
+225
+00:13:59,610 --> 00:14:03,580
 and comes on, riding through the snow
 toward the boy on the ground.
 
-227
-00:14:13,477 --> 00:14:15,867
+226
+00:14:03,900 --> 00:14:06,350
 Sam, who has never won
 a fight in his life,
 
-228
-00:14:15,937 --> 00:14:19,607
+227
+00:14:06,500 --> 00:14:09,850
 reaches into his cloak, pulls out
 the black dragonglass dagger,
 
-229
-00:14:19,597 --> 00:14:20,987
+228
+00:14:09,700 --> 00:14:12,590
 and stabs.
 
-230
-00:14:21,187 --> 00:14:24,777
+229
+00:14:12,190 --> 00:14:16,920
 There is a sound like ice cracking
 beneath a man's foot.
 
-231
-00:14:27,087 --> 00:14:29,717
+230
+00:14:16,770 --> 00:14:22,420
 Pale blue blood hisses and
 steams around the blade,
 
-232
-00:14:30,347 --> 00:14:30,640
+231
+00:14:22,650 --> 00:14:25,860
 and the air fills with a
 smell like cold metal.
 
-233
-00:14:30,490 --> 00:14:32,697
+232
+00:14:26,090 --> 00:14:29,220
 The Other's armor runs down
 its body like water.
 
-234
-00:14:33,147 --> 00:14:36,877
+233
+00:14:31,070 --> 00:14:33,800
 Its flesh dissolves into white mist.
 
-235
-00:14:38,727 --> 00:14:40,217
+234
+00:14:35,650 --> 00:14:40,660
 Beneath it are bones like milk
 glass, and they melt too,
 
-236
-00:14:40,467 --> 00:14:41,997
+235
+00:14:41,070 --> 00:14:42,340
 until there is nothing left.
 
-237
-00:14:42,274 --> 00:14:45,564
+236
+00:14:42,585 --> 00:14:45,755
 In twenty heartbeats, only
 the dagger is left,
 
-238
-00:14:45,414 --> 00:14:48,384
+237
+00:14:46,245 --> 00:14:48,855
 standing in the snow, steaming
 as if it were alive.
 
-239
-00:14:48,702 --> 00:14:51,732
+238
+00:14:49,175 --> 00:14:52,065
 The brothers who see it
 call him Sam the Slayer,
 
-240
-00:14:52,162 --> 00:14:54,072
+239
+00:14:52,535 --> 00:14:54,445
 half as a joke, half in awe.
 
-241
-00:14:55,922 --> 00:14:58,852
+240
+00:14:56,295 --> 00:14:59,025
 Sam only shakes his head,
 and says what he believes.
 
-242
-00:14:59,107 --> 00:15:01,417
-"It was the dragonglass that slew it.
+241
+00:14:59,320 --> 00:15:01,870
+'It was the dragonglass that slew it.
 
-243
-00:15:02,467 --> 00:15:03,137
+242
+00:15:02,920 --> 00:15:03,610
 Not me.
 
-244
-00:15:04,987 --> 00:15:09,147
-The dragonglass." But the men who
+243
+00:15:05,460 --> 00:15:09,186
+The dragonglass.' But the men who
 were there do not forget it.
 
-245
-00:15:10,997 --> 00:15:15,767
+244
+00:15:11,036 --> 00:15:15,206
 A frightened boy, a black dagger, and
 a dead thing that should not have
 
-246
-00:15:15,617 --> 00:15:17,167
+245
+00:15:15,056 --> 00:15:16,626
 died — and did.
 
-247
-00:15:19,017 --> 00:15:24,087
+246
+00:15:18,476 --> 00:15:22,726
 The lesson travels back to the Wall faster
 than the survivors: fire holds
 
-248
-00:15:23,937 --> 00:15:27,867
+247
+00:15:22,576 --> 00:15:27,326
 them, steel does not, and
 dragonglass kills them.
 
-249
-00:15:30,587 --> 00:15:33,097
+248
+00:15:29,970 --> 00:15:32,120
 So what, exactly, are the Others?
 
-250
-00:15:33,417 --> 00:15:37,167
+249
+00:15:32,411 --> 00:15:36,061
 They are not the shambling, mindless
 things the tales make them out to be.
 
-251
-00:15:39,017 --> 00:15:42,487
+250
+00:15:37,911 --> 00:15:41,601
 They are tall and gaunt
 and pale, with smooth,
 
+251
+00:15:41,691 --> 00:15:45,721
+flawless skin like polished bone
+— not the rot of a corpse,
+
 252
-00:15:42,557 --> 00:15:48,107
-flawless skin like polished bone, not
-the rot of a corpse but the cold of
+00:15:46,051 --> 00:15:48,541
+but the cold of something
+that was never warm.
 
 253
-00:15:47,957 --> 00:15:49,407
-something that was never warm.
-
-254
-00:15:49,997 --> 00:15:55,247
-Their armor shifts color as
+00:15:50,391 --> 00:15:54,001
+Their armor shifts colour as
 they move — white as snow,
 
-255
-00:15:55,557 --> 00:16:00,227
+254
+00:15:54,451 --> 00:15:59,121
 then black as shadow, then a blue so
 deep it seems to drink the light.
 
-256
-00:16:02,077 --> 00:16:06,507
+255
+00:16:00,971 --> 00:16:05,301
 Their swords are blue crystal, so thin
 they vanish when turned edge-on.
 
-257
-00:16:06,774 --> 00:16:10,244
+256
+00:16:05,621 --> 00:16:09,951
 They ride dead horses, whose
 hooves make no sound.
 
-258
-00:16:12,094 --> 00:16:14,844
+257
+00:16:11,801 --> 00:16:14,571
 They speak, in a language no man knows,
 
-259
-00:16:15,094 --> 00:16:17,664
+258
+00:16:15,021 --> 00:16:17,531
 in a voice like ice cracking
 on a winter lake.
 
-260
-00:16:19,514 --> 00:16:20,464
+259
+00:16:19,381 --> 00:16:20,151
 And they laugh.
 
-261
-00:16:20,664 --> 00:16:22,514
+260
+00:16:20,351 --> 00:16:21,941
 They are not dead.
 
-262
-00:16:24,364 --> 00:16:26,914
+261
+00:16:23,791 --> 00:16:26,321
 The old descriptions are
 careful about this.
 
-263
-00:16:28,764 --> 00:16:33,754
+262
+00:16:28,171 --> 00:16:33,341
 They are strange and beautiful, made
 of ice — a different sort of life.
 
-264
-00:16:35,604 --> 00:16:38,674
+263
+00:16:35,191 --> 00:16:38,081
 Inhuman, elegant, dangerous.
 
-265
-00:16:40,524 --> 00:16:42,394
+264
+00:16:39,931 --> 00:16:41,761
 Not a horde of walking corpses.
 
-266
-00:16:44,244 --> 00:16:44,934
+265
+00:16:43,611 --> 00:16:44,301
 A people.
 
-267
-00:16:46,784 --> 00:16:49,634
+266
+00:16:46,151 --> 00:16:49,161
 An ancient, patient, terrible people.
 
-268
-00:16:49,954 --> 00:16:51,464
+267
+00:16:49,481 --> 00:16:50,791
 And they are not mindless.
 
-269
-00:16:53,314 --> 00:16:54,104
+268
+00:16:52,641 --> 00:16:53,491
 They choose.
 
-270
-00:16:55,954 --> 00:16:58,684
+269
+00:16:53,341 --> 00:16:58,251
 They duel a man before they kill him.
 
-271
-00:17:00,534 --> 00:17:01,124
+270
+00:16:58,501 --> 00:17:00,891
 They speak.
 
-272
-00:17:02,974 --> 00:17:07,204
+271
+00:17:02,741 --> 00:17:07,531
 They ride, and they hunt, and they know
 the forest as only the free folk
 
-273
-00:17:07,054 --> 00:17:08,584
+272
+00:17:07,381 --> 00:17:08,991
 know it, and better.
 
-274
-00:17:10,434 --> 00:17:15,144
+273
+00:17:10,841 --> 00:17:15,611
 The dead that follow them are tools, and
 the Others are the hand that wields
 
-275
-00:17:14,994 --> 00:17:15,264
+274
+00:17:15,461 --> 00:17:15,751
 them.
 
-276
-00:17:15,394 --> 00:17:16,624
+275
+00:17:16,071 --> 00:17:17,421
 They hate fire.
 
-277
-00:17:18,474 --> 00:17:20,924
+276
+00:17:19,271 --> 00:17:21,681
 Fire dismays them, drives them back.
 
-278
-00:17:22,774 --> 00:17:27,964
+277
+00:17:23,531 --> 00:17:29,061
 Dragonglass — obsidian, the black volcanic
 glass of the old lands — destroys
 
-279
-00:17:27,814 --> 00:17:30,884
+278
+00:17:28,911 --> 00:17:31,981
 them outright, dissolving
 them back into mist.
 
-280
-00:17:32,054 --> 00:17:34,424
+279
+00:17:33,131 --> 00:17:35,481
 The ancient tales speak of dragonsteel,
 
-281
-00:17:34,774 --> 00:17:37,184
+280
+00:17:35,891 --> 00:17:38,341
 the magic steel of the old Valyrian lords,
 
-282
-00:17:37,534 --> 00:17:39,504
+281
+00:17:38,811 --> 00:17:40,821
 and of whether it too can kill one.
 
-283
-00:17:41,354 --> 00:17:44,144
+282
+00:17:41,411 --> 00:17:45,601
 The Watch would very much like
 to know the answer to that.
 
-284
-00:17:44,464 --> 00:17:47,414
+283
+00:17:45,921 --> 00:17:48,671
 And here is the part the
 tales never quite say.
 
-285
-00:17:47,734 --> 00:17:50,664
+284
+00:17:48,991 --> 00:17:51,781
 No one in the realm knows where
 the Others came from.
 
-286
-00:17:52,514 --> 00:17:54,244
+285
+00:17:52,211 --> 00:17:55,081
 No one knows what they want.
 
-287
-00:17:56,094 --> 00:18:01,264
+286
+00:17:56,931 --> 00:18:02,021
 They came once, in the Long Night, and
 they were turned back — or perhaps
 
-288
-00:18:01,114 --> 00:18:04,544
+287
+00:18:01,871 --> 00:18:05,421
 they simply went away, and the
 Wall was raised behind them,
 
-289
-00:18:04,754 --> 00:18:06,464
+288
+00:18:05,611 --> 00:18:07,341
 and the snow covered their tracks.
 
-290
-00:18:06,784 --> 00:18:10,454
+289
+00:18:07,661 --> 00:18:11,271
 For eight thousand years there has
 been no word from beyond the Wall,
 
-291
-00:18:10,764 --> 00:18:12,694
+290
+00:18:11,661 --> 00:18:13,491
 and no one has thought to ask one.
 
-292
-00:18:13,014 --> 00:18:14,724
+291
+00:18:13,792 --> 00:18:15,362
 The Others have not forgotten.
 
-293
-00:18:16,574 --> 00:18:18,384
+292
+00:18:17,212 --> 00:18:18,522
 They have simply been waiting.
 
-294
-00:18:20,984 --> 00:18:25,394
+293
+00:18:21,122 --> 00:18:25,612
 In the last book, Jon Snow is Lord
 Commander of the Night's Watch.
 
-295
-00:18:27,244 --> 00:18:29,254
+294
+00:18:27,462 --> 00:18:29,372
 And against the will of his own brothers,
 
-296
-00:18:29,864 --> 00:18:33,694
+295
+00:18:29,782 --> 00:18:33,612
 against the oath and the older men who
 say the Wall is not the place for
 
-297
-00:18:33,544 --> 00:18:37,194
+296
+00:18:33,462 --> 00:18:37,172
 politics, he lets thousands of
 wildlings through the gates.
 
-298
-00:18:37,492 --> 00:18:40,662
+297
+00:18:37,483 --> 00:18:40,353
 It is a hard, desperate, hated choice.
 
-299
-00:18:42,512 --> 00:18:47,102
+298
+00:18:40,663 --> 00:18:45,653
 Because every living person left out
 beyond the Wall is one more soldier
 
-300
-00:18:46,952 --> 00:18:51,062
+299
+00:18:45,503 --> 00:18:48,033
 for the dead — one more pair of
 hands for the cold to turn.
 
-301
-00:18:51,306 --> 00:18:54,236
+300
+00:18:48,353 --> 00:18:51,203
 Far to the east, on the coast at Hardhome,
 
-302
-00:18:54,766 --> 00:18:56,656
+301
+00:18:51,553 --> 00:18:53,443
 desperate letters reach Castle Black.
 
-303
-00:18:58,506 --> 00:19:00,976
+302
+00:18:55,293 --> 00:18:57,643
 The wildlings there are
 not fighting the cold,
 
-304
-00:19:01,306 --> 00:19:02,476
+303
+00:18:57,793 --> 00:18:59,063
 and not fighting the Watch.
 
-305
-00:19:04,326 --> 00:19:05,736
+304
+00:19:00,913 --> 00:19:02,343
 They are running from it.
 
-306
-00:19:07,586 --> 00:19:08,836
+305
+00:19:04,193 --> 00:19:05,523
 Dead things in the woods.
 
-307
-00:19:10,686 --> 00:19:11,896
+306
+00:19:07,373 --> 00:19:10,623
 Dead things in the water.
 
-308
-00:19:13,746 --> 00:19:16,556
+307
+00:19:10,473 --> 00:19:14,023
 The words come out in a
 hurried, terrible hand,
 
-309
-00:19:16,766 --> 00:19:21,196
+308
+00:19:14,173 --> 00:19:18,203
 and they do not make sense, and then they
 make the only kind of sense there
 
-310
-00:19:21,046 --> 00:19:21,536
+309
+00:19:18,053 --> 00:19:18,603
 is.
 
-311
-00:19:21,736 --> 00:19:26,006
+310
+00:19:18,827 --> 00:19:22,357
 And behind the Wall, in the deep
 caves beneath a weirwood tree,
 
-312
-00:19:26,276 --> 00:19:30,126
+311
+00:19:22,587 --> 00:19:26,337
 a ranger with cold black hands
 guides a boy who cannot walk,
 
-313
-00:19:29,976 --> 00:19:31,906
+312
+00:19:26,187 --> 00:19:28,097
 through the dark and the roots.
 
-314
-00:19:33,756 --> 00:19:35,586
+313
+00:19:29,947 --> 00:19:31,617
 The old powers are waking.
 
-315
-00:19:37,436 --> 00:19:38,746
+314
+00:19:33,467 --> 00:19:34,757
 The dead are stirring.
 
-316
-00:19:40,596 --> 00:19:43,866
+315
+00:19:36,607 --> 00:19:39,997
 The things that were forgotten are remembering
 that they were never gone.
 
-317
-00:19:44,160 --> 00:19:47,550
+316
+00:19:40,317 --> 00:19:43,547
 The words of House Stark have
 always sounded like a motto.
 
-318
-00:19:49,400 --> 00:19:50,250
+317
+00:19:45,397 --> 00:19:46,427
 Winter is coming.
 
-319
-00:19:50,570 --> 00:19:53,360
+318
+00:19:46,746 --> 00:19:49,356
 But heard now, in the
 snow beyond the Wall,
 
-320
-00:19:53,690 --> 00:19:56,540
+319
+00:19:49,706 --> 00:19:52,376
 with the cold closing in and
 the horns going silent,
 
-321
-00:19:57,030 --> 00:19:59,840
+320
+00:19:52,946 --> 00:19:55,476
 they sound less like a
 motto than a countdown.
 
-322
-00:20:00,085 --> 00:20:03,715
+321
+00:19:55,796 --> 00:19:58,966
 The Long Night fell once, and
 the world nearly ended.
 
-323
-00:20:05,565 --> 00:20:07,155
+322
+00:20:00,816 --> 00:20:02,186
 It has not fallen again.
 
-324
-00:20:09,005 --> 00:20:09,715
+323
+00:20:04,036 --> 00:20:04,566
 Not yet.
 
-325
-00:20:09,915 --> 00:20:14,685
+324
+00:20:04,766 --> 00:20:09,736
 The Others are still out there, in the
 black forest and the falling snow,
 
-326
-00:20:15,095 --> 00:20:17,265
+325
+00:20:10,106 --> 00:20:12,356
 exactly where they have always been.
 
-327
-00:20:19,115 --> 00:20:20,425
+326
+00:20:14,206 --> 00:20:15,516
 Watching the Wall.
 
-328
-00:20:22,275 --> 00:20:24,925
+327
+00:20:17,366 --> 00:20:20,076
 Waiting for the moment
 the cold comes again.
 
-329
-00:20:26,445 --> 00:20:28,435
+328
+00:20:21,596 --> 00:20:23,746
 So — what do the Others want?
 
-330
-00:20:30,285 --> 00:20:32,895
+329
+00:20:25,596 --> 00:20:28,066
 Mindless monsters bringing
 an endless winter?
 
-331
-00:20:34,745 --> 00:20:37,475
+330
+00:20:29,916 --> 00:20:32,746
 Or an ancient people, older than the Wall,
 
-332
-00:20:37,605 --> 00:20:40,535
+331
+00:20:33,016 --> 00:20:36,186
 with reasons of their own, who
 have simply been patient?
 
-333
-00:20:40,782 --> 00:20:42,512
+332
+00:20:36,506 --> 00:20:38,296
 Tell us what you think in the comments.
 
-334
-00:20:44,362 --> 00:20:47,212
+333
+00:20:38,146 --> 00:20:43,776
 If this record stayed with
 you, give the video a like,
 
-335
-00:20:47,422 --> 00:20:49,332
+334
+00:20:44,046 --> 00:20:45,976
 and subscribe to the Mythic Archives.
 
-336
-00:20:51,182 --> 00:20:55,432
+335
+00:20:47,826 --> 00:20:52,196
 Next, we climb the Wall, to the sworn
 brothers of the Night's Watch.
 
-337
-00:20:55,922 --> 00:20:59,952
+336
+00:20:54,046 --> 00:20:56,136
 The archive is always open.
