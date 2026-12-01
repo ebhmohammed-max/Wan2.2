@@ -1,0 +1,59 @@
+OK Angevin 280.555102s sha256(src)=425f5febc62aee69761f16eae09158c35fd922a72c0fe8165af51c3a1f8818bf ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3
+OK Dark_Times 183.695986s sha256(src)=8c05efb338ee645a1f630c7d2aafbb64ac04ad1fee79c6325eafe22f3ad7f15f ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3
+OK Deliberate_Thought 177.455986s sha256(src)=243d5543c930bf54e95868bab9da860e67ce8835e3698881fda287bc58cc343f ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deliberate%20Thought.mp3
+OK Despair_and_Triumph 285.727347s sha256(src)=957526b21ae4859557c5b1082a81ace57c6d01cac7055c0a0f63e4f3ea82c46c ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Despair%20and%20Triumph.mp3
+OK Lost_Frontier 264.933878s sha256(src)=aa26ceb895a64387c5ba8565c4a23045caf10725c1dacb7a17b5d3d28240991c ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Frontier.mp3
+OK Night_Vigil 288.262290s sha256(src)=315009fda5154a093570b9f49c1d98202ab5ba4906078713380d130710ada442 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20Vigil.mp3
+OK Oppressive_Gloom 199.392653s sha256(src)=d630686bde6c92f832fb0cb16f6ce9009bf502c7db701139329af2a7683b1020 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3
+OK Sovereign 371.565714s sha256(src)=7275fef7af71ec59a9b1c4924d23f9be4769a1f5577284119b42a996d8952d60 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sovereign.mp3
+OK Teller_of_the_Tales 212.375510s sha256(src)=320b37a09fc37ec5962c975563541bee9bcbf1208b0181789248780286f4c1d4 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3
+OK Virtutes_Instrumenti 262.060408s sha256(src)=46e4569b5f515917e5a879f52f1db1a83b5ea912d26f0b67f7779027a39ce670 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Virtutes%20Instrumenti.mp3
+total 50124
+drwxr-xr-x 2 runner runner    4096 Dec  1 05:16 .
+drwxr-xr-x 3 runner runner    4096 Dec  1 05:15 ..
+-rw-r--r-- 1 runner runner 5612637 Dec  1 05:15 Angevin.mp3
+-rw-r--r-- 1 runner runner 3675882 Dec  1 05:15 Dark_Times.mp3
+-rw-r--r-- 1 runner runner 3754763 Dec  1 05:15 Deliberate_Thought.mp3
+-rw-r--r-- 1 runner runner 5716097 Dec  1 05:15 Despair_and_Triumph.mp3
+-rw-r--r-- 1 runner runner 5300200 Dec  1 05:15 Lost_Frontier.mp3
+-rw-r--r-- 1 runner runner 6162131 Dec  1 05:15 Night_Vigil.mp3
+-rw-r--r-- 1 runner runner 3989399 Dec  1 05:16 Oppressive_Gloom.mp3
+-rw-r--r-- 1 runner runner 7594741 Dec  1 05:16 Sovereign.mp3
+-rw-r--r-- 1 runner runner 4249081 Dec  1 05:16 Teller_of_the_Tales.mp3
+-rw-r--r-- 1 runner runner 5242723 Dec  1 05:16 Virtutes_Instrumenti.mp3
+-rw-r--r-- 1 runner runner    2196 Dec  1 05:16 _fetch_log.txt
+c07    script  239 words, matched  237 (99%)
+c08    script  250 words, matched  245 (98%)
+c10    script  283 words, matched  280 (99%)
+c11    script  258 words, matched  257 (100%)
+c12    script  105 words, matched  104 (99%)
+c13    script  246 words, matched  242 (98%)
+programme 1265.80 s (21:05), shots 96 (dropped short: [('B001S007', 0.06), ('B003S027', 0.06), ('B004S036', 0.01), ('B006S053', 0.06), ('B006S058', 0.06), ('B007S068', 0.06), ('B008S074', 0.03), ('MAP:K01', 0.0), ('B010S093', 0.06), ('B010S098', 0.06)]), graphics 29
+0:00 Prologue: The Haunted Forest
+4:23 I. The Long Night
+7:02 II. The Forgetting
+9:24 III. The Dead Walk
+11:27 IV. Three Blasts
+13:34 V. Sam the Slayer
+15:28 VI. What They Are
+18:18 VII. The Wall Holds
+M1    Lost_Frontier           0.00-  96.92 src@   0.0s  measured  -28.1 LUFS -> gain  +3.1 dB
+M2    Deliberate_Thought     94.52- 102.32 src@  30.0s  measured  -15.6 LUFS -> gain  -8.4 dB
+M3    Teller_of_the_Tales    99.92- 264.34 src@   0.0s  measured  -23.1 LUFS -> gain  +0.1 dB
+M4    Oppressive_Gloom      263.34- 423.43 src@   0.0s  measured  -17.9 LUFS -> gain  -5.1 dB
+M5    Virtutes_Instrumenti  422.43- 542.80 src@   0.0s  measured  -18.0 LUFS -> gain  -5.0 dB
+M2b   Deliberate_Thought    542.00- 564.95 src@  30.0s  measured  -17.2 LUFS -> gain  -6.8 dB
+M6    Dark_Times            563.75- 687.65 src@   0.0s  measured  -23.7 LUFS -> gain  +0.7 dB
+M7    Night_Vigil           686.65- 815.45 src@   0.0s  measured  -15.0 LUFS -> gain  -8.0 dB
+M8    Despair_and_Triumph   814.45- 928.67 src@   0.0s  measured  -28.7 LUFS -> gain  +5.7 dB
+M9    Angevin               927.67-1099.18 src@   0.0s  measured  -15.9 LUFS -> gain  -7.1 dB
+M10   Sovereign            1098.18-1225.72 src@   0.0s  measured  -28.3 LUFS -> gain  +5.3 dB
+M99   Deliberate_Thought   1224.53-1265.80 src@  30.0s  measured  -17.4 LUFS -> gain  -7.6 dB
+pre-norm: I=-17.10 LUFS TP=0.28 LRA=6.70  -> -14 LUFS / -1 dBTP
+wrote /tmp/mix.wav 1265.80s
+M01 GOT004_M01_wall_and_north.mp4 16.4s
+M02 GOT004_M02_the_long_night.mp4 25.3s
+M03 GOT004_M03_great_ranging.mp4 21.7s
+M04 GOT004_M04_three_blast_horn.mp4 3.0s
+M05 GOT004_M05_hardhome_east.mp4 30.8s
+K01: not in timeline
