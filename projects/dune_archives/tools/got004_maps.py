@@ -29,6 +29,7 @@ except Exception:  # pragma: no cover
     FF = 'ffmpeg'
 
 BASE = ROOT / '19_batches/GOT004/maps_base'
+SIGIL_DIR = ROOT / '19_batches/GOT004/sigils'
 OUT = ROOT / '19_batches/GOT004/maps'
 FD = ROOT / 'templates/fonts'
 TL = json.load(open(ROOT / '22_edit/GOT004/GOT004_timeline.json'))
@@ -146,17 +147,22 @@ def CAM(at, cx, cy, vh, dur=1.6):
     return dict(at=at, cx=cx, cy=cy, vh=vh, dur=dur)
 
 
+def SIGILIMG(at, house, x, y, size=150, out=None, name=None, dur=0.7):
+    """Paste a real generated house sigil PNG (19_batches/GOT004/sigils/HOUSE_<HOUSE>.png)."""
+    return dict(k='sigilimg', at=at, house=house, x=x, y=y, size=size, dur=dur, out=out, name=name)
+
+
 # ----------------------------------------------------------------------------------------------- scenes
-WB = 'WESTEROS_v2.jpg'
-# Westeros (WESTEROS_v2.jpg, 1536x1024) place coordinates - schematic, read off the base art
-P = dict(WALL=(755, 62), WINTERFELL=(705, 235), EYRIE=(945, 505), HARRENHAL=(742, 588), GODSEYE=(722, 612),
-         IRON=(545, 612), CASTERLY=(560, 668), KL=(868, 662), DRAGONSTONE=(968, 688), STORMSEND=(985, 772),
-         HIGHGARDEN=(595, 790), OLDTOWN=(470, 882), SUNSPEAR=(1160, 925), TARTH=(1075, 790), ROOKSREST=(925, 618),
-         TUMBLETON=(700, 705), RIVERRUN=(650, 590), DRIFTMARK=(1000, 655), CASTLEBLACK=(770, 95))
-KINGDOMS = dict(NORTH=(715, 235, 235), VALE=(950, 525, 120), RIVER=(705, 590, 105), IRONI=(545, 612, 60),
-                WEST=(565, 680, 85), REACH=(600, 800, 135), STORM=(905, 765, 100), DORNE=(935, 925, 150))
-# Essos (ESSOS.jpg, 1536x1024): Hardhome sits on the northwest coast, north of the Narrow Sea
-ESS = dict(HARDHOME=(452, 296), PENTOS=(425, 470), BRAAVOS=(500, 330), NARROW=(560, 360))
+WB = 'WEST_PROC.jpg'
+# Westeros (WEST_PROC.jpg, 1536x1024, procedural) place coordinates - matched to the drawn geography
+P = dict(WALL=(460, 132), WINTERFELL=(470, 250), EYRIE=(660, 470), HARRENHAL=(500, 520), GODSEYE=(540, 480),
+         IRON=(200, 600), CASTERLY=(200, 560), KL=(560, 640), DRAGONSTONE=(620, 600), STORMSEND=(690, 580),
+         HIGHGARDEN=(420, 690), OLDTOWN=(330, 700), SUNSPEAR=(760, 760), TARTH=(660, 700), ROOKSREST=(600, 560),
+         TUMBLETON=(480, 560), RIVERRUN=(430, 580), DRIFTMARK=(640, 620), CASTLEBLACK=(768, 160))
+KINGDOMS = dict(NORTH=(470, 250, 235), VALE=(660, 470, 120), RIVER=(430, 580, 105), IRONI=(200, 600, 60),
+                WEST=(250, 520, 85), REACH=(420, 690, 135), STORM=(680, 600, 100), DORNE=(700, 760, 150))
+# Essos (ESS_PROC.jpg, 1536x1024, procedural): Hardhome on the north-west coast, north of the Narrow Sea
+ESS = dict(HARDHOME=(430, 280), PENTOS=(430, 470), BRAAVOS=(500, 330), NARROW=(560, 360))
 
 
 def S(base, title, items, cam=None, prov=PROV_MAP, cam0=None):
@@ -205,14 +211,14 @@ SCENES = {
         WRITE(1.2, 380, 440, ['THREE  ·  THE OTHERS'], 40, BLOOD, dur=0.01),
     ], prov=PROV_DOC, cam=[CAM(0, 836, 330, 820, 0.01), CAM(0.2, 836, 330, 760, 2.0)]),
 
-    'M05': S('ESSOS.jpg', 'HARDHOME AND THE EAST', [
-        PIN(0.2, *ESS['HARDHOME'], RED, 11), L(0.4, 452, 330, 'HARDHOME', 28, RED, anchor='mm'),
-        L(0.7, 452, 368, 'THE EAST COAST', 18, BROWN, anchor='mm'),
+    'M05': S('ESS_PROC.jpg', 'HARDHOME AND THE EAST', [
+        PIN(0.2, *ESS['HARDHOME'], RED, 11), L(0.4, 430, 320, 'HARDHOME', 28, RED, anchor='mm'),
+        L(0.7, 430, 358, 'THE EAST COAST', 18, BROWN, anchor='mm'),
         ROUTE(1.0, [ESS['HARDHOME'], (560, 360), (640, 300), (720, 220)], RED, dur=3.0, width=6, dash=True),
         L(2.0, 720, 180, 'DESPERATE LETTERS', 24, BLOOD, anchor='mm'),
         L(2.4, 720, 215, 'RIDE WEST TO CASTLE BLACK', 18, BROWN, anchor='mm'),
-        L(1.4, 452, 420, 'DEAD THINGS IN THE WOODS', 20, BLOOD, anchor='mm'),
-        L(1.8, 452, 455, 'DEAD THINGS IN THE WATER', 20, BLOOD, anchor='mm'),
+        L(1.4, 430, 420, 'DEAD THINGS IN THE WOODS', 20, BLOOD, anchor='mm'),
+        L(1.8, 430, 455, 'DEAD THINGS IN THE WATER', 20, BLOOD, anchor='mm'),
     ], cam=[CAM(0, 768, 360, 820, 0.01), CAM(1.0, 520, 340, 700, 5.0), CAM(2.4, 640, 260, 620, 8.0)]),
 
     # ------------------------------------------------------------------ mockups
@@ -243,6 +249,20 @@ SCENES = {
         WRITE(0.0, 360, 300, ['"the shield that', 'guards the realms', 'of men."'], 48, INK, dur=0.01, lh=1.5),
         WRITE(2.0, 360, 520, ['— the oath of', 'the Night\'s Watch,', 'sworn on the Wall'], 32, RED, dur=0.01, lh=1.5),
     ], prov=PROV_DOC, cam=[CAM(0, 836, 400, 820, 0.01), CAM(0.2, 836, 400, 760, 4.0)]),
+
+    # ------------------------------------------------------------------ sigil showcase
+    'K06': S('BANNER_PROC.jpg', 'THE GREAT HOUSES', [
+        # 9 houses in a 3x3 grid, each a real generated sigil PNG + name
+        SIGILIMG(0.2, 'STARK', 384, 300, 150, name='STARK'),
+        SIGILIMG(0.5, 'LANNISTER', 768, 300, 150, name='LANNISTER'),
+        SIGILIMG(0.8, 'TARGARYEN', 1152, 300, 150, name='TARGARYEN'),
+        SIGILIMG(1.4, 'BARATHEON', 384, 540, 150, name='BARATHEON'),
+        SIGILIMG(1.7, 'GREYJOY', 768, 540, 150, name='GREYJOY'),
+        SIGILIMG(2.0, 'TYRELL', 1152, 540, 150, name='TYRELL'),
+        SIGILIMG(2.6, 'MARTELL', 384, 780, 150, name='MARTELL'),
+        SIGILIMG(2.9, 'TULLY', 768, 780, 150, name='TULLY'),
+        SIGILIMG(3.2, 'ARRYN', 1152, 780, 150, name='ARRYN'),
+    ], prov='HOUSE SIGILS  ·  REGENERATED', cam=[CAM(0, 768, 470, 900, 0.01), CAM(0.4, 768, 470, 780, 3.5)]),
 }
 
 
@@ -405,6 +425,29 @@ class Scene:
                            (x + s * 0.5, y + s * 0.05 - bw_ * 0.9), (x + s * 0.5 - bw_ * 0.4, y + s * 0.05 + bw_ * 0.5)],
                           fill=tuple(ch) + (int(255 * a),))
                 d.polygon(shield, outline=GOLD + (int(255 * a),), width=max(2, int(s * 0.05)))
+        elif k == 'sigilimg':
+            key = ('sigilimg', it['house'], it['size'])
+            if key not in self._cache:
+                p = SIGIL_DIR / f"HOUSE_{it['house'].upper()}.png"
+                if not p.exists():
+                    raise SystemExit(f'sigil png missing: {p}')
+                si = Image.open(p).convert('RGBA')
+                # crop to the opaque medallion bounding box, keep full-bleed
+                bb = si.getbbox()
+                si = si.crop(bb) if bb else si
+                sz = int(it['size'] * SS)
+                self._cache[key] = si.resize((sz, sz), Image.LANCZOS)
+            si = self._cache[key]
+            if a < 1:
+                arr = np.asarray(si).copy()
+                arr[..., 3] = (arr[..., 3] * a).astype(np.uint8)
+                si = Image.fromarray(arr)
+            x, y = self.P(it['x'], it['y'])
+            img.paste(si, (int(x - si.width / 2), int(y - si.height / 2)), si)
+            if it.get('name'):
+                f = font('cinzel', int(it['size'] * SS * 0.16))
+                d.text((x, y + si.height / 2 + int(14 * SS)), it['name'], font=f, anchor='ma',
+                       fill=(52, 34, 18, int(235 * a)), stroke_width=int(3 * SS), stroke_fill=(238, 224, 190, int(180 * a)))
         elif k == 'write':
             self.write(img, it, lt, a)
         elif k == 'strike':

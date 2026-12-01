@@ -27,34 +27,34 @@ def k(n):
 
 SECTIONS = [
  ('Ha', 'Hook', None, [
-  ('Beyond the Wall, in a forest of black trees and falling snow, a young knight draws his sword against something that should not exist.', [('Beyond the', k(11), 'PUSH_IN')], []),
+  ('Beyond the Wall, in a forest of black trees and falling snow, a knight draws his sword against a thing that should not exist.', [('Beyond the', k(11), 'PUSH_IN')], []),
  ]),
  ('Hb', 'Hook', None, [
-  ('It is tall and thin, pale as milk. Its armor changes color with every step — white as snow, then black as shadow. Its sword is a sliver of blue crystal, so thin it almost vanishes when turned edge-on.', [('It is', k(12), 'PUSH_IN')], []),
+  ('It is tall and thin, pale as milk. Its armor shifts colour with every step — white as snow, then black as shadow. Its blade is a sliver of blue crystal, so thin it vanishes when you turn it edge-on.', [('It is', k(12), 'PUSH_IN')], []),
  ]),
  ('Hc', 'Hook', None, [
-  ("When the knight's steel meets that crystal, his sword shatters like glass.", [('When the', k(13), 'PUSH_IN')], []),
+  ("When steel meets that crystal, the knight's sword shatters like glass.", [('When steel', k(13), 'PUSH_IN')], []),
  ]),
  ('Hd', 'Hook', None, [
-  ('The creatures do not shout. One of them speaks, in a voice like the cracking of ice on a winter lake. Then they close in, laughing, sharp as icicles.', [('The creatures', k(14), 'PUSH_IN')], []),
+  ('The creatures do not shout. One of them speaks, in a voice like ice cracking on a winter lake. Then they close in, laughing, sharp as icicles.', [('The creatures', k(14), 'PUSH_IN')], []),
  ]),
  ('He', 'Hook', None, [
   ('When it is over, the knight lies still in the snow.', [('When it', k(15), 'PUSH_IN')], []),
  ]),
  ('Hf', 'Hook', None, [
-  ('And then, he gets back up.', [('And then,', k(16), 'PUSH_IN')], []),
+  ('And then — he gets back up.', [('And then', k(16), 'PUSH_IN')], []),
  ]),
  ('Hg', 'Hook', None, [
   ("For eight thousand years, Westeros has called them a children's story. A curse men snarl over dice. A tale old women tell to frighten children, and men laugh at over a cup of wine.", [('For eight', k(17), 'PUSH_IN')], []),
  ]),
  ('Hh', 'Hook', None, [
-  ('But the story was never a story. It was a warning. A door that was shut, and latched, and left unguarded for so long that everyone forgot it was a door at all.', [('But the', k(18), 'PUSH_IN')], []),
+  ('But the story was never a story. It was a warning. A door that was shut, and latched, and left unguarded so long that everyone forgot it was a door at all.', [('But the', k(18), 'PUSH_IN')], []),
  ]),
  ('Hi', 'Hook', None, [
   ('This is the record of the Others — the dead who walk, the cold at the edge of the world, and the war that has not yet come.', [('This is', k(19), 'PULL_OUT')], [('This is', TTL, {'kicker': 'THE MYTHIC ARCHIVES PRESENTS', 'title': 'THE OTHERS', 'sub': 'The Dead Who Walk, and the War That Has Not Yet Come'}, 0)]),
  ]),
  ('Pa', 'Prologue: The Haunted Forest', None, [
-  ('The Wall is not a wall you can climb. It is a wall of ice, raised by the old powers, three hundred miles long and seven hundred feet high, so tall that the men who stand on its top look down on the tops of the trees.', [('The Wall', k(7), 'TILT_UP'), ('The Wall', 'MAP:M01', 'PUSH_IN')], [('The Wall', PL, {'place': 'THE WALL', 'sub': '300 miles long  ·  700 feet high  ·  ice'}, 3.6)]),
+  ('The Wall is not a wall you can climb. It is a wall of ice, raised by the old powers, three hundred miles long and seven hundred feet high — so tall the men on its top look down on the treetops.', [('The Wall', k(7), 'TILT_UP'), ('The Wall', 'MAP:M01', 'PUSH_IN')], [('The Wall', PL, {'place': 'THE WALL', 'sub': '300 miles long  ·  700 feet high  ·  ice'}, 3.6)]),
  ]),
  ('Pb', 'Prologue: The Haunted Forest', None, [
   ('Behind it lies the North. And beyond the North — past the ruined castles, past the riverlands, past the haunted forest where the trees do not grow straight and the snow falls even in summer — lies the country the old tales call the land of the Others.', [('Behind it', k(20), 'PAN_LR')], []),
@@ -66,7 +66,7 @@ SECTIONS = [
   ("Three men of the Night's Watch ride north of the Wall.", [('Three men', k(22), 'PAN_LR')], []),
  ]),
  ('Pe', 'Prologue: The Haunted Forest', None, [
-  ("Ser Waymar Royce, an eighteen-year-old lord's son in a cloak of sable fur. Gared, a veteran of the Watch who lost both his ears to the frost long ago. And Will, a former poacher who knows the woods better than any man alive.", [('Ser Waymar', k(23), 'PUSH_IN')], [('And Will,', N, {'name': 'WILL', 'role': 'A former poacher who knows the woods'}, 3.2)]),
+  ("Ser Waymar Royce, an eighteen-year-old lord's son in a cloak of sable fur. Gared, a veteran who lost both his ears to the frost long ago. And Will, a former poacher who knows the woods better than any man alive.", [('Ser Waymar', k(23), 'PUSH_IN')], [('And Will,', N, {'name': 'WILL', 'role': 'A former poacher who knows the woods'}, 3.2)]),
  ]),
  ('Pf', 'Prologue: The Haunted Forest', None, [
   ('They are tracking a party of wildlings. Will has already seen the bodies of two of them lying in the snow, frozen and still.', [('They are', k(24), 'PUSH_IN')], []),
@@ -84,7 +84,7 @@ SECTIONS = [
   ('One of them steps forward and speaks to Ser Waymar in a language no man knows. Its voice is like the cracking of ice on a winter lake.', [('One of', k(29), 'PUSH_IN')], []),
  ]),
  ('Pk', 'Prologue: The Haunted Forest', None, [
-  ('Waymar is young, and brave, and a lord of the North. He draws his steel and fights. It is a duel, and for a moment it is almost a fair one — a knight with a good sword against one creature with a blade of crystal.', [('Waymar is', k(30), 'PAN_LR')], []),
+  ('Waymar is young, and brave, and a lord of the North. He draws his steel and fights. For a moment it is almost a fair duel — a knight with a good sword against one creature with a blade of crystal.', [('Waymar is', k(30), 'PAN_LR')], []),
  ]),
  ('Pl', 'Prologue: The Haunted Forest', None, [
   ('Then his sword breaks apart in his hands, shattering like glass against the crystal edge.', [('Then his', k(31), 'PUSH_IN')], []),
@@ -108,10 +108,10 @@ SECTIONS = [
   ('And in that darkness, the Others came for the first time.', [('And in', k(37), 'PUSH_IN')], []),
  ]),
  ('Id', 'The Long Night', None, [
-  ('"They were cold things, dead things," she says, her voice lowered, "that hated iron and fire and the touch of the sun, and every creature with hot blood in its veins."', [('"They were', k(38), 'PUSH_IN')], []),
+  ("'They were cold things, dead things,' she says, her voice lowered, 'that hated iron and fire and the touch of the sun, and every creature with hot blood in its veins.'", [("'They were", k(38), 'PUSH_IN')], []),
  ]),
  ('Ie', 'The Long Night', None, [
-  ('They rode pale dead horses, hooves that made no sound on the snow. Behind them came hosts of the slain — men who had died in the cold, and walked again, leading their killers south. And the swords of living men could not stop them.', [('They rode', k(39), 'PAN_LR')], []),
+  ('They rode pale dead horses, whose hooves made no sound on the snow. Behind them came hosts of the slain — men who had died in the cold, and walked again, leading their killers south. And the swords of living men could not stop them.', [('They rode', k(39), 'PAN_LR')], []),
  ]),
  ('If', 'The Long Night', None, [
   ('The whole North nearly fell. The free folk were driven into the forests. The lords of the old days threw down their halls one by one, and the light went out of the world.', [('The whole', k(40), 'PULL_OUT')], []),
@@ -120,19 +120,16 @@ SECTIONS = [
   ('Then one man — the last hero — set out to end it. He went to find the children of the forest, the small, secret people who had been there before men, and to learn their ancient magic, the magic that could break a winter that had lasted a generation.', [('Then one', k(41), 'PUSH_IN')], [('one man', N, {'name': 'THE LAST HERO', 'role': 'Set out to end the Long Night'}, 3.2)]),
  ]),
  ('Ih', 'The Long Night', None, [
-  ('It was the hardest journey ever told.', [('It was', k(42), 'PAN_LR')], []),
+  ('It was the hardest journey ever told. One by one, his friends died beside him. Then his horse. Then his dog, who had walked at his side through every mile of it. His sword froze so hard in his hand that it snapped. And the Others followed his trail through the snow, with packs of pale white spiders as big as hounds, swarming over the ground where he had passed.', [('It was', k(42), 'PAN_LR'), ('It was', k(43), 'PUSH_IN')], []),
  ]),
  ('Ii', 'The Long Night', None, [
-  ('One by one, his friends died beside him. Then his horse. Then his dog, who had walked at his side through every mile of it. His sword froze so hard in his hand that it snapped. And the Others followed his trail through the snow, with packs of pale white spiders as big as hounds, swarming over the ground where he had passed.', [('One by', k(43), 'PUSH_IN')], []),
+  ('In the end, the last hero fought with a blade of dragonsteel, the magic steel of the old days. The darkness broke. And at the edge of the world, men raised a wall of ice, tall beyond imagining, to hold the cold behind it.', [('In the', k(44), 'PUSH_IN')], []),
  ]),
  ('Ij', 'The Long Night', None, [
-  ('The old accounts add only this. In the end, the last hero fought with a blade of dragonsteel, the magic steel of the old days. The darkness broke. And at the edge of the world, men raised a wall of ice, tall beyond imagining, to hold the cold behind it.', [('The old', k(44), 'PUSH_IN')], []),
- ]),
- ('Ik', 'The Long Night', None, [
-  ('That wall is the Wall. And for eight thousand years, it has held.', [('That wall', k(7), 'PUSH_IN')], [('That wall', PL, {'place': 'THE WALL', 'sub': 'Raised to hold the cold behind it'}, 3.4)]),
+  ('That wall is the Wall. And for eight thousand years, it has held.', [('That wall', k(7), 'PUSH_IN')], []),
  ]),
  ('IIa', 'The Forgetting', 'II', [
-  ('For eight thousand years, the black-cloaked brothers of the Night\'s Watch have stood on the Wall, sworn to be "the shield that guards the realms of men."', [('For eight', k(45), 'PUSH_IN'), ('For eight', 'MAP:M01', 'PUSH_IN')], [('the black-cloaked', N, {'name': "THE NIGHT'S WATCH", 'role': 'Sworn to be the shield that guards the realms of men'}, 3.4)]),
+  ("For eight thousand years, the black-cloaked brothers of the Night's Watch have stood on the Wall, sworn to be 'the shield that guards the realms of men.'", [('For eight', k(45), 'PUSH_IN'), ('For eight', 'MAP:M01', 'PUSH_IN')], [('the black-cloaked', N, {'name': "THE NIGHT'S WATCH", 'role': 'Sworn to be the shield that guards the realms of men'}, 3.4)]),
  ]),
  ('IIb', 'The Forgetting', None, [
   ('It is the oldest and most honoured duty in the North. And over the centuries, the duty has become a ritual.', [('It is', k(46), 'PUSH_IN')], []),
@@ -141,16 +138,16 @@ SECTIONS = [
   ('The Watch has forgotten what it was sworn to guard against.', [('The Watch', k(47), 'PUSH_IN')], []),
  ]),
  ('IId', 'The Forgetting', None, [
-  ('It hunts wildlings now, and fights the free folk over the borders of the Gift. It fills its ranks with thieves, exiles, broken men and bastards who have nowhere else to go. The great lords send their sons, and the sons come, and the brothers grow old on the Wall, and the reason they are there turns into a line in an oath that nobody thinks about anymore.', [('It hunts', k(48), 'PUSH_IN')], []),
+  ('It hunts wildlings now, and fights the free folk over the borders of the Gift. It fills its ranks with thieves, exiles, broken men and bastards who have nowhere else to go. The great lords send their sons, and the brothers grow old on the Wall, and the reason they are there turns into a line in an oath nobody thinks about anymore.', [('It hunts', k(48), 'PUSH_IN'), ('It hunts', 'MAP:K06', 'PUSH_IN')], []),
  ]),
  ('IIe', 'The Forgetting', None, [
-  ('In the south, "the Others take you" has become nothing more than a curse. Men snarl it over a roll of dice. Children laugh at it. It is a story, and stories do not hurt anyone.', [('In the', k(49), 'PUSH_IN')], []),
+  ("In the south, 'the Others take you' has become nothing more than a curse. Men snarl it over a roll of dice. Children laugh at it. It is a story, and stories do not hurt anyone.", [('In the', k(49), 'PUSH_IN')], []),
  ]),
  ('IIf', 'The Forgetting', None, [
   ('Even in Winterfell, the young lords laugh at the idea.', [('Even in', k(50), 'PUSH_IN')], []),
  ]),
  ('IIg', 'The Forgetting', None, [
-  ('"The Others are as dead as the children of the forest," one of them says. "Gone eight thousand years. The maester will tell you they never lived at all."', [('"The Others', k(51), 'PUSH_IN')], []),
+  ("'The Others are as dead as the children of the forest,' one of them says. 'Gone eight thousand years. The maester will tell you they never lived at all.'", [("'The Others", k(51), 'PUSH_IN')], []),
  ]),
  ('IIh', 'The Forgetting', None, [
   ('Far beyond the Wall, in the frozen wood, a wildling named Craster keeps many wives and many daughters, but no sons. When a son is born, Craster carries him into the woods alone, at night, and comes back alone, and says nothing.', [('Far beyond', k(52), 'PUSH_IN')], [('a wildling', N, {'name': 'CRASTER', 'role': 'Keeps many wives and daughters, but no sons'}, 3.2)]),
@@ -189,7 +186,7 @@ SECTIONS = [
   ('A sword does not stop it. A blade passes through it, and it keeps coming, heedless of the wound.', [('A sword', k(62), 'PUSH_IN')], []),
  ]),
  ('IIIi', 'The Dead Walk', None, [
-  ("Jon grabs a burning lamp and hurls it. The dead man goes up in flames, and does not rise again. Jon's hand is badly burned, but the Lord Commander is alive.", [('Jon grabs', k(63), 'PUSH_IN')], []),
+  ("Jon grabs a burning lamp and hurls it. The dead man is consumed by the flames, and does not rise again. Jon's hand is injured by the fire, but the Lord Commander is alive.", [('Jon grabs', k(63), 'PUSH_IN')], []),
  ]),
  ('IIIj', 'The Dead Walk', None, [
   ("Lord Commander Mormont gives Jon his family's Valyrian steel sword, Longclaw, its pommel recarved as a wolf's head with garnet eyes. And the Watch learns a lesson that will shape everything after it.", [('Lord Commander', k(64), 'PUSH_IN')], [('Longclaw', N, {'name': 'LONGCLAW', 'role': "A Valyrian steel sword, pommel recarved as a wolf's head"}, 3.2)]),
@@ -198,10 +195,10 @@ SECTIONS = [
   ('You do not cut the dead. You do not reason with them. You do not turn your back.', [('You do', k(10), 'PUSH_IN')], []),
  ]),
  ('IIIl', 'The Dead Walk', None, [
-  ('You burn them.', [('You burn', k(65), 'PUSH_IN')], []),
+  ('You bring fire against them.', [('You bring', k(65), 'PUSH_IN')], []),
  ]),
  ('IVa', 'Three Blasts', 'IV', [
-  ('The Watch decides to go north, to find the Others, to find Benjen, and to find out what is happening beyond the treeline.', [('The Watch', k(66), 'PAN_LR')], []),
+  ('The Watch decides to go north — to find the Others, to find Benjen, and to find out what is happening beyond the treeline.', [('The Watch', k(66), 'PAN_LR')], []),
  ]),
  ('IVb', 'Three Blasts', None, [
   ('Lord Commander Mormont leads three hundred brothers into the wild — the greatest ranging in a century. They push deep into the haunted forest, through the snow and the black trees, until they come to an ancient ring fort of earth and stone, older than any man living, and older than the stories that tell of it. The brothers call it the Fist of the First Men.', [('Lord Commander', k(67), 'PUSH_IN')], [('the Fist', PL, {'place': 'THE FIST OF THE FIRST MEN', 'sub': 'An ancient ring fort, older than any man'}, 3.4)]),
@@ -222,7 +219,7 @@ SECTIONS = [
   ('And a third time.', [('And a', k(72), 'PUSH_IN')], []),
  ]),
  ('IVh', 'Three Blasts', None, [
-  ('One blast means rangers returning. Two means wildlings. The brothers know the signals as well as their own names. Sam stands shaking in the snow, his breath pluming white, and whispers the rule every boy of the Watch was taught. "They never blow three. Not for hundreds and thousands of years."', [('One blast', k(73), 'PUSH_IN')], []),
+  ("One blast means rangers returning. Two means wildlings. The brothers know the signals as well as their own names. Sam stands shaking in the snow, his breath pluming white, and whispers the rule every boy of the Watch was taught. 'They never blow three. Not for hundreds and thousands of years.'", [('One blast', k(73), 'PUSH_IN')], []),
  ]),
  ('IVi', 'Three Blasts', None, [
   ('Three long blasts mean the Others.', [('Three long', k(74), 'PUSH_IN'), ('Three long', 'MAP:M04', 'PUSH_IN')], []),
@@ -255,7 +252,7 @@ SECTIONS = [
   ('The brothers who see it call him Sam the Slayer, half as a joke, half in awe. Sam only shakes his head, and says what he believes.', [('The brothers', k(83), 'PUSH_IN')], []),
  ]),
  ('Vi', 'Sam the Slayer', None, [
-  ('"It was the dragonglass that slew it. Not me. The dragonglass."', [('"It was', k(84), 'PUSH_IN'), ('"It was', 'MAP:K01', 'PUSH_IN')], [('It was', NOTE, {'head': 'IN THE BOOKS', 'body': '"It was the dragonglass that slew it. Not me. The dragonglass."'}, 4.2)]),
+  ("'It was the dragonglass that slew it. Not me. The dragonglass.'", [("'It was", k(84), 'PUSH_IN'), ("'It was", 'MAP:K01', 'PUSH_IN')], [('It was', NOTE, {'head': 'IN THE BOOKS', 'body': '"It was the dragonglass that slew it. Not me. The dragonglass."'}, 4.2)]),
  ]),
  ('Vj', 'Sam the Slayer', None, [
   ('But the men who were there do not forget it. A frightened boy, a black dagger, and a dead thing that should not have died — and did. The lesson travels back to the Wall faster than the survivors: fire holds them, steel does not, and dragonglass kills them.', [('But the', k(85), 'PULL_OUT')], []),
@@ -264,7 +261,7 @@ SECTIONS = [
   ('So what, exactly, are the Others?', [('So what,', k(86), 'PUSH_IN')], [('the Others', N, {'name': 'THE OTHERS', 'role': 'Not dead. A different sort of life.'}, 3.2)]),
  ]),
  ('VIb', 'What They Are', None, [
-  ('They are not the shambling, mindless things the tales make them out to be. They are tall and gaunt and pale, with smooth, flawless skin like polished bone, not the rot of a corpse but the cold of something that was never warm. Their armor shifts color as they move — white as snow, then black as shadow, then a blue so deep it seems to drink the light. Their swords are blue crystal, so thin they vanish when turned edge-on.', [('They are', k(87), 'PUSH_IN')], []),
+  ('They are not the shambling, mindless things the tales make them out to be. They are tall and gaunt and pale, with smooth, flawless skin like polished bone — not the rot of a corpse, but the cold of something that was never warm. Their armor shifts colour as they move — white as snow, then black as shadow, then a blue so deep it seems to drink the light. Their swords are blue crystal, so thin they vanish when turned edge-on.', [('They are', k(87), 'PUSH_IN')], []),
  ]),
  ('VIc', 'What They Are', None, [
   ('They ride dead horses, whose hooves make no sound. They speak, in a language no man knows, in a voice like ice cracking on a winter lake. And they laugh.', [('They ride', k(88), 'PUSH_IN')], []),
@@ -344,6 +341,7 @@ MAPS = {  # code-animated maps (M) and mockups (K): tools/got004_maps.py -> 19_b
     'MAP:K03': 'GOT004_K03_old_nans_tale.mp4',
     'MAP:K04': 'GOT004_K04_ranger_log.mp4',
     'MAP:K05': 'GOT004_K05_watch_oath.mp4',
+    'MAP:K06': 'GOT004_K06_great_houses.mp4',
 }
 
 PROLOGUE = '0:00 Prologue: The Haunted Forest'

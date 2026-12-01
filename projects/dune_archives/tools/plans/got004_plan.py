@@ -54,9 +54,9 @@ PLAN = [
  ('I', 5, None, N('LN_NORTH_FELL', 'EW', [], 'the whole North nearly fallen in the Long Night: abandoned halls, burned villages, the free folk driven into the forests, a frozen desolate land under a dark sky', []), 'PULL_OUT'),
  ('I', 6, None, N('LN_LAST_HERO', 'MS', [], 'the last hero, a lone determined man setting out on the hardest journey ever told, a rugged invented original face, furs and cloak, snow and black forest, resolute', []), 'PUSH_IN'),
  ('I', 7, None, N('LN_JOURNEY_HARD', 'EW', [], 'a lone man trudging through a vast frozen wilderness, the hardest journey ever told, snow, black trees, a dying world, cold and lonely', []), 'PAN_LR'),
- ('I', 8, None, N('LN_FRIENDS_DIE', 'EST', [], 'a lone man in a frozen wasteland, his friends and his horse and his dog lying fallen beside him in the snow, the last hero\'s journey, cold and sorrowful, NO gore', []), 'PUSH_IN'),
- ('I', 9, None, N('LN_DRAGONSTLEE', 'INS', [], 'a blade of dragonsteel, the magic steel of the old days, glowing faintly with an otherworldly cold light, lying on snow, macro, NO people, mysterious', []), 'PUSH_IN'),
- ('I', 10, None, 7, 'PUSH_IN'),
+ ('I', 7, None, N('LN_FRIENDS_DIE', 'EST', [], 'a lone man in a frozen wasteland, his friends and his horse and his dog lying fallen beside him in the snow, the last hero\'s journey, cold and sorrowful, NO gore', []), 'PUSH_IN'),
+ ('I', 8, None, N('LN_DRAGONSTLEE', 'INS', [], 'a blade of dragonsteel, the magic steel of the old days, glowing faintly with an otherworldly cold light, lying on snow, macro, NO people, mysterious', []), 'PUSH_IN'),
+ ('I', 9, None, 7, 'PUSH_IN'),
  # ---------------- II (the forgetting)
  ('II', 0, None, N('FORGET_WATCH_WALL', 'EW', [], 'black-cloaked brothers of the Night Watch standing on top of the colossal Wall of ice, a long line of small figures against the towering ice, snow, cold grey day', []), 'PUSH_IN'),
  ('II', 1, None, N('FORGET_OATH', 'MS', [], 'a sworn brother of the Night Watch in black wool and fur, hand on a sword hilt, reciting the oath, an invented original face, snow on the Wall, solemn, a duty turned ritual', []), 'PUSH_IN'),
@@ -137,6 +137,7 @@ CODE_SHOTS = [
  ('P', 0, None, 'MAP:M01', 'PUSH_IN'),     # The Wall and the North: the Wall rises, push north into the forest
  ('I', 1, None, 'MAP:M02', 'PUSH_IN'),     # The Long Night: winter spreads; the last hero's route draws on
  ('II', 0, None, 'MAP:M01', 'PUSH_IN'),    # The Wall returns: the Wall, held, snow empty beyond
+ ('II', 3, None, 'MAP:K06', 'PUSH_IN'),    # the great lords send their sons: the great-house sigils
  ('IV', 2, None, 'MAP:M03', 'PUSH_IN'),    # The Great Ranging: Castle Black -> the Fist of the First Men
  ('IV', 8, None, 'MAP:M04', 'PUSH_IN'),    # the three-blast horn signal
  ('V', 8, None, 'MAP:K01', 'PUSH_IN'),     # Samwell Tarly's ledger line: "It was the dragonglass that slew it"
@@ -159,4 +160,5 @@ MAP_SPEC = {
     'K03': ('PROP_SCROLL.jpg', 'OLD NAN\'S TALE', 'mockup'),
     'K04': ('PROP_LEDGER.jpg', 'THE RANGER\'S LOG', 'mockup'),
     'K05': ('PROP_SCROLL.jpg', 'THE WATCH OAT', 'mockup'),
+    'K06': ('BANNER_PROC.jpg', 'THE GREAT HOUSES', 'mockup'),
 }
