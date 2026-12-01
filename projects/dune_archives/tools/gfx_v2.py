@@ -351,12 +351,29 @@ def _title(e, lt, k, W, H):
         put(d, nw / 2, 160 * k, p['title'], f, IVORY, tr=tr, align='c')
         d.line((nw / 2 - 180 * k, 190 * k, nw / 2 + 180 * k, 190 * k), fill=GOLD + (230,), width=max(1, int(2 * k)))
         c['tt'] = {key: shadow(shadow(im, r=22 * k, op=0.5, dy=0, color=GOLD_D), r=8 * k, op=0.9)}
+        if 'glow' not in c:        # soft luminous halo behind the title for a premium card
+            gw = int(tw(p['title'], f, tr) + 320 * k)
+            gh = int(300 * k)
+            g = Image.new('RGBA', (gw, gh), (0, 0, 0, 0))
+            m = Image.new('L', (gw, gh), 0)
+            ImageDraw.Draw(m).ellipse((int(30 * k), int(40 * k), int(gw - 30 * k), int(gh - 40 * k)), fill=110)
+            g.putalpha(m.filter(ImageFilter.GaussianBlur(60 * k)))
+            c['glow'] = (g, (W - gw) / 2, 400 * k)
     t_img = c['tt'][key]
     out = eout((dur - lt) / 0.8)
-    return [(c['bg'], 0, 0, min(eout(lt / 0.8), out)),
-            (c['kick'], (W - c['kick'].width) / 2, 352 * k, min(eout(lt / 0.8), out)),
-            (t_img, (W - t_img.width) / 2, 410 * k, min(eout((lt - 0.4) / 1.2), out)),
-            (c['sub'], (W - c['sub'].width) / 2, 618 * k, min(eout((lt - 1.3) / 0.9), out))]
+    # title scales in slightly for impact, then a gentle luminous pulse
+    sc = 0.94 + 0.06 * eout(lt / 0.9)
+    ti, ox, oy = scaled(t_img, sc)
+    pulse = 0.82 + 0.18 * math.sin(lt * 1.6)
+    tx = (W - ti.width) / 2 + ox
+    ty = 410 * k + oy
+    layers = [(c['bg'], 0, 0, min(eout(lt / 0.8), out)),
+              (c['kick'], (W - c['kick'].width) / 2, 352 * k, min(eout(lt / 0.8), out))]
+    if 'glow' in c:
+        layers.append((c['glow'][0], c['glow'][1], c['glow'][2], min(eout((lt - 0.2) / 1.0), out) * pulse))
+    layers.append((ti, tx, ty, min(eout((lt - 0.4) / 1.2), out)))
+    layers.append((c['sub'], (W - c['sub'].width) / 2, 618 * k, min(eout((lt - 1.3) / 0.9), out)))
+    return layers
 
 
 def _ident(e, lt, k, W, H):
