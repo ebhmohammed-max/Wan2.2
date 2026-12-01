@@ -75,7 +75,7 @@ class Cues:
     def __init__(self, key):
         sh = [s for s in TL['shots'] if s['key'] == f'MAP:{key}']
         if not sh:
-            raise SystemExit(f'{key}: not in timeline')
+            raise KeyError(f'{key}: not in timeline')
         self.t0 = sh[0]['t0']
         self.dur = max(s['t1'] - s['t0'] for s in sh) + 0.4
         self.words = [(norm(w), a - self.t0) for w, a, b in TL['words'] if self.t0 - 0.05 <= a < self.t0 + self.dur]
@@ -592,7 +592,10 @@ class Scene:
 
 
 def render(key, frames_only=False):
-    sc = Scene(key)
+    try:
+        sc = Scene(key)
+    except KeyError:
+        return f'{key} SKIP (not in timeline)'
     n = int(round(sc.dur * FPS))
     OUT.mkdir(parents=True, exist_ok=True)
     if frames_only:
