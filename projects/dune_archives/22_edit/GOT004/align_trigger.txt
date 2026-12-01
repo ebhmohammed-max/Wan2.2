@@ -1,1 +1,1 @@
-align 3 2026-11-23T00:00:00Z re-recorded c13 (VId-VIj orphaned subsections); corrected non-overlapping clips (dropped c09 alternate take)
+align 4 2026-11-23T02:00:00Z re-recorded all 12 clips with voice-16 (defective old-partition audio replaced)
