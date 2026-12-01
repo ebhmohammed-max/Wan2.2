@@ -37,6 +37,7 @@ IDENT_DELAY, IDENT_DUR = 1.4, 4.6
 CUT_LEAD = 0.06
 MIN_SHOT = 0.6
 SENT_PAUSE = 0.55    # minimum pause after a sentence (documentary pace)
+SENT_PAUSE = getattr(D, 'SENT_PAUSE', SENT_PAUSE)
 SPECIAL_PAUSE = {    # sentence ending -> pause after it (s)
     'he can see the future.': 0.95, 'the galaxy burns.': 0.95, 'it is a gift.': 0.7, 'brought back to life.': 0.6,
     'walk into it anyway.': 0.75, 'won everything.': 0.6, 'he could not.': 0.6, 'utterly demoralized.': 0.75,

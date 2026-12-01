@@ -352,7 +352,16 @@ SPECIAL_PAUSE = {
     'you burn them.': 1.4, 'three long blasts mean the others.': 1.4, 'it was the dragonglass that slew it.': 1.2,
     'the others have not forgotten. they have simply been waiting.': 1.6, 'winter is coming.': 1.4,
     'the archive is always open.': 1.2, 'now, the dead walk.': 1.0,
+    'the cold keeps what it took.': 1.4, 'and the light went out of the world.': 1.5,
+    'that wall is the wall.': 1.4, 'the duty has become a ritual.': 1.3,
+    'it is a story, and stories do not hurt anyone.': 1.2, 'something that did not simply ride away and vanish into a tale.': 1.5,
+    'they do not find him.': 1.3, 'the cold follows them south through the trees.': 1.4,
+    'and does not rise again.': 1.3, 'and the horn does not sound again.': 1.5,
+    'dissolving them back into mist.': 1.3, 'and they laugh.': 1.4,
+    'they have simply been waiting.': 1.8, 'the war that has not yet come.': 1.6,
 }
+
+SENT_PAUSE = 2.0
 
 
 def narration(section):
