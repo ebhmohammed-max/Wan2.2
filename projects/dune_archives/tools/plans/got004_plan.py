@@ -205,9 +205,31 @@ PLAN = [
  ('CB', 0, 'than the', 104, 'PAN_LR'),
  ('CB', 1, None, ('CB_WALL_NIGHT', 'EW', [], 'the Wall at night, towering blue-white ice, snow falling, the sworn brothers of the Night Watch, a cold vast northern night, the archive always open', [7]), 'PULL_OUT'),
  ('CB', 1, 'Next, we', 105, 'PUSH_IN'),
+ # ---- third shots (same still, different recipe, distinct anchor) to push cut rate >=10/min ----
+ ('V', 0, 'carries him', 76, 'PULL_OUT'),
+ ('CA', 0, 'make a world', 9, 'PULL_OUT'),
+ ('VII', 0, 'lets thousands', 96, 'PULL_OUT'),
+ ('CB', 0, 'ancient people', 104, 'PULL_OUT'),
+ ('III', 0, 'come back', 55, 'PULL_OUT'),
+ ('H', 0, 'should not', 11, 'PULL_OUT'),
+ ('IV', 0, 'beyond the', 66, 'PULL_OUT'),
+ ('VI', 1, 'drink the', 87, 'PULL_OUT'),
+ ('IV', 1, 'older than', 67, 'PULL_OUT'),
+ ('VI', 5, 'answer to', 91, 'PULL_OUT'),
+ ('IV', 9, 'does not', 75, 'PULL_OUT'),
+ ('VI', 4, 'the hand', 90, 'PULL_OUT'),
+ ('IV', 7, 'hundreds and', 73, 'PULL_OUT'),
+ ('V', 9, 'fire holds', 85, 'TILT_UP'),
+ ('P', 1, 'land of', 20, 'PULL_OUT'),
+ ('I', 4, 'could not', 39, 'PULL_OUT'),
+ ('I', 8, 'beyond imagining', 44, 'PULL_OUT'),
+ ('II', 7, 'comes back', 52, 'PULL_OUT'),
+ ('VI', 3, 'ancient, patient', 89, 'PULL_OUT'),
+ ('V', 2, 'toward the', 78, 'PULL_OUT'),
+ ('VI', 2, 'winter lake', 88, 'PULL_OUT'),
 ]
 
-CODE_SHOTS = [('P', 0, None, 'MAP:M01', 'PUSH_IN'), ('I', 1, None, 'MAP:M02', 'PUSH_IN'), ('II', 0, None, 'MAP:M01', 'PUSH_IN'), ('II', 3, None, 'MAP:K06', 'PUSH_IN'), ('IV', 2, None, 'MAP:M03', 'PUSH_IN'), ('IV', 8, None, 'MAP:M04', 'PUSH_IN'), ('V', 8, None, 'MAP:K01', 'PUSH_IN'), ('VI', 7, None, 'MAP:K02', 'PUSH_IN'), ('VII', 2, None, 'MAP:M05', 'PUSH_IN'), ('I', 0, None, 'MAP:K03', 'PUSH_IN'), ('II', 8, None, 'MAP:K04', 'PUSH_IN'), ('III', 3, None, 'MAP:K05', 'PUSH_IN')]
+CODE_SHOTS = [('P', 0, 'three hundred', 'MAP:M01', 'PUSH_IN'), ('I', 1, 'year after', 'MAP:M02', 'PUSH_IN'), ('II', 0, 'the shield', 'MAP:M01', 'PUSH_IN'), ('II', 3, 'the Gift', 'MAP:K06', 'PUSH_IN'), ('IV', 2, 'Samwell Tarly', 'MAP:M03', 'PUSH_IN'), ('IV', 8, 'the Others', 'MAP:M04', 'PUSH_IN'), ('V', 8, 'dragonglass', 'MAP:K01', 'PUSH_IN'), ('VI', 7, 'the Wall', 'MAP:K02', 'PUSH_IN'), ('VII', 2, 'Hardhome', 'MAP:M05', 'PUSH_IN'), ('I', 0, 'Winterfell', 'MAP:K03', 'PUSH_IN'), ('II', 8, 'treeline', 'MAP:K04', 'PUSH_IN'), ('III', 3, 'through the night', 'MAP:K05', 'PUSH_IN')]
 
 MAP_SPEC = {'M01': ('WESTEROS_v2.jpg', 'THE WALL AND THE NORTH', 'map'), 'M02': ('WESTEROS_v2.jpg', 'THE LONG NIGHT', 'map'), 'M03': ('WESTEROS_v2.jpg', 'THE GREAT RANGING', 'map'), 'M04': ('PROP_LEDGER.jpg', 'THE THREE-BLAST HORN', 'mockup'), 'M05': ('ESSOS.jpg', 'HARDHOME AND THE EAST', 'map'), 'K01': ('PROP_LEDGER.jpg', "THE SLAYER'S LEDGER", 'mockup'), 'K02': ('PROP_VELLUM.jpg', 'THE WEAPONS THAT KILL THEM', 'mockup'), 'K03': ('PROP_SCROLL.jpg', "OLD NAN'S TALE", 'mockup'), 'K04': ('PROP_LEDGER.jpg', "THE RANGER'S LOG", 'mockup'), 'K05': ('PROP_SCROLL.jpg', 'THE WATCH OAT', 'mockup'), 'K06': ('BANNER_PROC.jpg', 'THE GREAT HOUSES', 'mockup')}
 

@@ -276,6 +276,14 @@ def build(wav_out=None):
     shots.append(dict(t0=ident[0], key=D.IDENT_SHOT[0], recipe=D.IDENT_SHOT[1], focus=[0.5, 0.5], sid='IDENT',
                       anchor='(ident)'))
     shots.sort(key=lambda s: s['t0'])
+    # Nudge shots that land on the same anchor word apart: without this, two shots on one
+    # word both get t0 (zero duration) and the first is dropped by MIN_SHOT below. Push the
+    # later one forward by MIN_SHOT (+ epsilon so the earlier shot clears the filter) so both
+    # survive, capped so it never crosses the next shot.
+    for k in range(1, len(shots)):
+        if shots[k]['t0'] - shots[k - 1]['t0'] < 0.01:
+            nxt = shots[k + 1]['t0'] if k + 1 < len(shots) else total
+            shots[k]['t0'] = round(min(shots[k - 1]['t0'] + MIN_SHOT + 0.05, nxt - MIN_SHOT - 0.05), 3)
     for k, s in enumerate(shots):
         s['t1'] = shots[k + 1]['t0'] if k + 1 < len(shots) else total
     dropped = [s for s in shots if s['t1'] - s['t0'] < MIN_SHOT]
