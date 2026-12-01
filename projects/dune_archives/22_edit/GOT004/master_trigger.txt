@@ -1,1 +1,1 @@
-master 3 2026-12-01T08:58:09Z rebuild: voice-17 VO complete, aligned words.json, 197-cut timeline, regenerated maps+sigils, SFX+drift+enhanced title
+master 4 2026-12-01T09:48:40Z rebuild v2: 212 shots >=10/min, all 11 map clips, collision fix
