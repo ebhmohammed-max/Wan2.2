@@ -1,1 +1,1 @@
-master 9 2026-12-02T10:16:00Z v5c: 16:9 GoT title card (zoom-in 10s) + year/event timeline (6s)
+master 10 2026-12-02T11:47:00Z v5e: title card = AI bg + code GAME OF THRONES title + context card
