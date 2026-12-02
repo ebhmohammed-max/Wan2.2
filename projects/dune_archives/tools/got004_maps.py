@@ -153,15 +153,15 @@ def SIGILIMG(at, house, x, y, size=150, out=None, name=None, dur=0.7):
 
 
 # ----------------------------------------------------------------------------------------------- scenes
-WB = 'WEST_PROC.jpg'
-# Westeros (WEST_PROC.jpg, 1536x1024, procedural) place coordinates - matched to the drawn geography
+WB = 'WEST_AI.jpg'   # AI-generated Westeros map (base art); code animates on top
+# Westeros (WEST_AI.jpg, 1536x1024, AI-generated base) place coordinates - matched to standard Westeros geography
 P = dict(WALL=(460, 132), WINTERFELL=(470, 250), EYRIE=(660, 470), HARRENHAL=(500, 520), GODSEYE=(540, 480),
          IRON=(200, 600), CASTERLY=(200, 560), KL=(560, 640), DRAGONSTONE=(620, 600), STORMSEND=(690, 580),
          HIGHGARDEN=(420, 690), OLDTOWN=(330, 700), SUNSPEAR=(760, 760), TARTH=(660, 700), ROOKSREST=(600, 560),
          TUMBLETON=(480, 560), RIVERRUN=(430, 580), DRIFTMARK=(640, 620), CASTLEBLACK=(768, 160))
 KINGDOMS = dict(NORTH=(470, 250, 235), VALE=(660, 470, 120), RIVER=(430, 580, 105), IRONI=(200, 600, 60),
                 WEST=(250, 520, 85), REACH=(420, 690, 135), STORM=(680, 600, 100), DORNE=(700, 760, 150))
-# Essos (ESS_PROC.jpg, 1536x1024, procedural): Hardhome on the north-west coast, north of the Narrow Sea
+# Essos (ESS_AI.jpg, 1536x1024, AI-generated base): Hardhome on the north-west coast, north of the Narrow Sea
 ESS = dict(HARDHOME=(430, 280), PENTOS=(430, 470), BRAAVOS=(500, 330), NARROW=(560, 360))
 
 
@@ -211,7 +211,7 @@ SCENES = {
         WRITE(1.2, 380, 440, ['THREE  ·  THE OTHERS'], 40, BLOOD, dur=0.01),
     ], prov=PROV_DOC, cam=[CAM(0, 836, 330, 820, 0.01), CAM(0.2, 836, 330, 760, 2.0)]),
 
-    'M05': S('ESS_PROC.jpg', 'HARDHOME AND THE EAST', [
+    'M05': S('ESS_AI.jpg', 'HARDHOME AND THE EAST', [
         PIN(0.2, *ESS['HARDHOME'], RED, 11), L(0.4, 430, 320, 'HARDHOME', 28, RED, anchor='mm'),
         L(0.7, 430, 358, 'THE EAST COAST', 18, BROWN, anchor='mm'),
         ROUTE(1.0, [ESS['HARDHOME'], (560, 360), (640, 300), (720, 220)], RED, dur=3.0, width=6, dash=True),
@@ -251,7 +251,7 @@ SCENES = {
     ], prov=PROV_DOC, cam=[CAM(0, 836, 400, 820, 0.01), CAM(0.2, 836, 400, 760, 4.0)]),
 
     # ------------------------------------------------------------------ sigil showcase
-    'K06': S('BANNER_PROC.jpg', 'THE GREAT HOUSES', [
+    'K06': S('BANNER_AI.jpg', 'THE GREAT HOUSES', [
         # 9 houses in a 3x3 grid, each a real generated sigil PNG + name
         SIGILIMG(0.2, 'STARK', 384, 300, 150, name='STARK'),
         SIGILIMG(0.5, 'LANNISTER', 768, 300, 150, name='LANNISTER'),
