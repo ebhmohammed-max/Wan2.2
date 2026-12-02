@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
 """GOT004 intro builder: 10s title card (zoom-in) + ~6s context card, SFX-only (no music/voice).
 
-Both cards are AI-GENERATED IMAGES with their typography baked in (NOT code-rendered text).
-Code only animates them (slow zoom-in) and adds SFX.
-
 Structure (per user):
-  0.0-10.0s   POSTER.jpg   - 16:9 Game of Thrones title card (AI image, actual GoT-style typography),
-                            slow ZOOM-IN motion, SFX
-  10.0-16.0s  INFO.jpg     - 16:9 "what you need to know before you watch" context card (AI image,
-                            actual typography, sentences not bullets), slow zoom-in, SFX
+  0.0-10.0s   POSTER_BG.jpg - 16:9 AI-generated atmospheric background (ice wall / snowy north),
+                            with the "GAME OF THRONES" main title rendered in code (large, clear
+                            Cinzel serif — a Trajan-style face matching the GoT logo look), slow
+                            ZOOM-IN motion, SFX
+  10.0-16.0s  INFO.jpg      - 16:9 AI-generated "what you need to know before you watch" context
+                            card (typography baked into the image, sentences not bullets), zoom-in, SFX
+The title text is rendered in code so every letter is crisp and never misspelled; the background
+art is AI-generated. Code only animates + adds SFX.
 Output: /tmp/intro.mp4 (1920x1080, 24fps, H.264/AAC 48k stereo) -> concatenates with the body.
 
   python tools/got004_intro.py
 """
 import pathlib, subprocess, sys
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'data'))
@@ -24,11 +25,26 @@ import imageio_ffmpeg  # noqa: E402
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 
 INTRO = ROOT / '19_batches/GOT004/intro'
+FD = ROOT / 'templates/fonts'
 W, H, FPS = 1920, 1080, 24
 SR = 48000
 
 POSTER_DUR = 10.0
 INFO_DUR = 6.0
+
+MAIN_TITLE = "GAME OF THRONES"
+MAIN_SUB = "A STORY OF THE LONG NIGHT"
+
+
+def font(name, size):
+    f = {'cinzel': 'Cinzel-VF.ttf', 'corm': 'CormorantGaramond-Italic-VF.ttf'}[name]
+    ft = ImageFont.truetype(str(FD / f), max(6, int(round(size))))
+    if name == 'cinzel':
+        try:
+            ft.set_variation_by_axes([700])
+        except Exception:
+            pass
+    return ft
 
 
 def ease(x):
@@ -44,6 +60,54 @@ def cover(im, w, h):
     im = im.resize((nw, nh), Image.LANCZOS)
     x0, y0 = (nw - w) // 2, (nh - h) // 2
     return im.crop((x0, y0, x0 + w, y0 + h))
+
+
+def render_poster():
+    """16:9 AI background + code-rendered GAME OF THRONES title, slow push-in."""
+    base = cover(Image.open(INTRO / 'POSTER_BG.jpg').convert('RGB'), W, H)
+    over = base.resize((int(W * 1.16), int(H * 1.16)), Image.LANCZOS)
+    title_f = font('cinzel', 138)
+    sub_f = font('corm', 46)
+    n = int(POSTER_DUR * FPS)
+    for i in range(n):
+        t = i / FPS
+        p = ease(t / POSTER_DUR)
+        cw, ch = over.width, over.height
+        vw = cw * (1.0 - 0.10 * p)
+        vh = ch * (1.0 - 0.10 * p)
+        cx, cy = cw / 2, ch / 2
+        crop = over.crop((int(cx - vw / 2), int(cy - vh / 2),
+                          int(cx + vw / 2), int(cy + vh / 2)))
+        img = crop.resize((W, H), Image.LANCZOS).convert('RGBA')
+        d = ImageDraw.Draw(img, 'RGBA')
+        # darken centre so the white/gold title reads clearly
+        arr = np.asarray(img)
+        yy, xx = np.mgrid[0:H, 0:W]
+        r = np.sqrt(((xx - W / 2) / (W * 0.55)) ** 2 + ((yy - H / 2) / (H * 0.42)) ** 2)
+        vig = np.clip(1 - (r - 0.25) / 0.8, 0, 1) ** 1.2
+        arr = (arr * (1 - 0.62 * vig[..., None])).astype(np.uint8)
+        img = Image.fromarray(arr).convert('RGBA')
+        d = ImageDraw.Draw(img, 'RGBA')
+        # title fades in then holds
+        pt = ease((t - 0.4) / 1.0)
+        if pt > 0:
+            a = int(255 * pt)
+            # halo for legibility
+            d.text((W / 2, H * 0.46), MAIN_TITLE, font=title_f, anchor='mm',
+                   fill=(238, 224, 190, int(170 * pt)), stroke_width=8, stroke_fill=(238, 224, 190, int(120 * pt)))
+            d.text((W / 2, H * 0.46), MAIN_TITLE, font=title_f, anchor='mm',
+                   fill=(248, 240, 210, a))
+        # thin gold rule + subtitle
+        if pt > 0.4:
+            ra = int(220 * min(1, (t - 1.0) / 0.6))
+            rw = int(W * 0.26 * ease((t - 1.0) / 0.6))
+            d.line([(W / 2 - rw, H * 0.575), (W / 2 + rw, H * 0.575)], fill=(196, 150, 60, ra), width=3)
+        ps = ease((t - 1.2) / 0.7)
+        if ps > 0:
+            a = int(255 * ps)
+            d.text((W / 2, H * 0.66), MAIN_SUB, font=sub_f, anchor='mm',
+                   fill=(222, 228, 236, a), stroke_width=2, stroke_fill=(20, 18, 26, int(150 * ps)))
+        yield np.asarray(img.convert('RGB'))
 
 
 def zoom_frames(path, dur):
@@ -145,7 +209,7 @@ def write_video_noaudio(frames, out):
 def main():
     out = '/tmp/intro.mp4'
     print(f'rendering title card {POSTER_DUR}s (zoom-in) ...')
-    fp = zoom_frames(INTRO / 'POSTER.jpg', POSTER_DUR)
+    fp = render_poster()
     print(f'rendering info card {INFO_DUR}s (zoom-in) ...')
     fi = zoom_frames(INTRO / 'INFO.jpg', INFO_DUR)
 
