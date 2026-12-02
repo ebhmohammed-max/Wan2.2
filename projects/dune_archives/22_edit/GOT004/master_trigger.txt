@@ -1,1 +1,1 @@
-master 7 2026-12-02T07:26:00Z v5 retry: fresh upload session (no fixed size) - AI map bases + SFX-only intro
+master 8 2026-12-02T08:44:00Z v5b: regenerated GoT poster (zoom-in 10s) + story timeline card (6s); drop hook
