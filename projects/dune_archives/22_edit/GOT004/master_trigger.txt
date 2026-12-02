@@ -1,1 +1,1 @@
-master 6 2026-12-02T06:50:00Z v5: AI-generated map bases (WEST_AI/ESS_AI/BANNER_AI) + SFX-only intro (poster 2s + hook 3s)
+master 7 2026-12-02T07:26:00Z v5 retry: fresh upload session (no fixed size) - AI map bases + SFX-only intro
