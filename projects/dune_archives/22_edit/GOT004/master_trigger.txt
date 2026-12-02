@@ -1,1 +1,1 @@
-master 4 2026-12-01T09:48:40Z rebuild v2: 212 shots >=10/min, all 11 map clips, collision fix
+master 5 2026-12-02T05:22:16Z motion fix: removed handheld drift, Ken Burns only on establishing shots (slideshow feel)
