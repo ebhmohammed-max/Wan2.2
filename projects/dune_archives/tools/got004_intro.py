@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
-"""GOT004 intro builder: 10s title card (zoom-in) + ~6s year/event timeline, SFX-only (no music/voice).
+"""GOT004 intro builder: 10s title card (zoom-in) + ~6s context card, SFX-only (no music/voice).
+
+Both cards are AI-GENERATED IMAGES with their typography baked in (NOT code-rendered text).
+Code only animates them (slow zoom-in) and adds SFX.
 
 Structure (per user):
-  0.0-10.0s   POSTER.jpg    - 16:9 Game of Thrones title card: AI-generated atmospheric bg with the
-                              "GAME OF THRONES" main title rendered in code (so it is never misspelled),
-                              slow ZOOM-IN motion, SFX
-  10.0-16.0s  TIMELINE_BG.jpg - code-rendered DATE/EVENT timeline (actual in-universe years like
-                              "8000 BC", "1 AC", "298 AC") over a dark atmospheric bg, animated reveal, SFX
-Both clips carry SFX-only audio (synthesised). Output: /tmp/intro.mp4 (1920x1080, 24fps,
-H.264/AAC 48k stereo) so it concatenates cleanly with the render_v2 body.
+  0.0-10.0s   POSTER.jpg   - 16:9 Game of Thrones title card (AI image, actual GoT-style typography),
+                            slow ZOOM-IN motion, SFX
+  10.0-16.0s  INFO.jpg     - 16:9 "what you need to know before you watch" context card (AI image,
+                            actual typography, sentences not bullets), slow zoom-in, SFX
+Output: /tmp/intro.mp4 (1920x1080, 24fps, H.264/AAC 48k stereo) -> concatenates with the body.
 
   python tools/got004_intro.py
 """
 import pathlib, subprocess, sys
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'data'))
@@ -23,38 +24,11 @@ import imageio_ffmpeg  # noqa: E402
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 
 INTRO = ROOT / '19_batches/GOT004/intro'
-FD = ROOT / 'templates/fonts'
 W, H, FPS = 1920, 1080, 24
 SR = 48000
 
 POSTER_DUR = 10.0
-TIMELINE_DUR = 6.0
-
-MAIN_TITLE = "GAME OF THRONES"
-MAIN_SUB = "A STORY OF THE LONG NIGHT"
-
-# actual in-universe years + events (Game of Thrones dating: AC = After Conquest, BC = Before Conquest)
-TIMELINE_TITLE = "THE TIMELINE"
-TIMELINE_SUB = "WHEN THE STORY TAKES PLACE"
-TIMELINE_BEATS = [
-    ("8000 YEARS BC", "THE LONG NIGHT — THE WALL IS RAISED"),
-    ("1 AC", "AEGON'S CONQUEST — THE SEVEN KINGDOMS UNITE"),
-    ("283 AC", "ROBERT'S REBELLION — THE TARGARYENS FALL"),
-    ("298 AC", "THE OTHERS RETURN — THE DEAD WALK"),
-    ("300 AC", "THE LONG NIGHT RETURNS — THE WALL IS TESTED"),
-]
-
-
-def font(name, size):
-    f = {'cinzel': 'Cinzel-VF.ttf', 'corm': 'CormorantGaramond-Italic-VF.ttf',
-         'mont': 'Montserrat-VF.ttf'}[name]
-    ft = ImageFont.truetype(str(FD / f), max(6, int(round(size))))
-    if name == 'cinzel':
-        try:
-            ft.set_variation_by_axes([700])
-        except Exception:
-            pass
-    return ft
+INFO_DUR = 6.0
 
 
 def ease(x):
@@ -62,117 +36,31 @@ def ease(x):
     return x * x * (3 - 2 * x)
 
 
-# ---- title card: 16:9 AI bg + code-rendered main title, slow push-in ----
-def render_poster():
-    im = Image.open(INTRO / 'POSTER.jpg').convert('RGB')
-    # cover-fill to 1920x1080 (16:9 source)
+def cover(im, w, h):
+    """Scale image to cover w x h, centre-crop (16:9 source fills the frame)."""
     bw, bh = im.size
-    s = max(W / bw, H / bh)
+    s = max(w / bw, h / bh)
     nw, nh = int(bw * s + 0.5), int(bh * s + 0.5)
     im = im.resize((nw, nh), Image.LANCZOS)
-    x0, y0 = (nw - W) // 2, (nh - H) // 2
-    base = im.crop((x0, y0, x0 + W, y0 + H))
-    # render oversized so we can push in by cropping
-    over = base.resize((int(W * 1.16), int(H * 1.16)), Image.LANCZOS)
+    x0, y0 = (nw - w) // 2, (nh - h) // 2
+    return im.crop((x0, y0, x0 + w, y0 + h))
 
-    title_f = font('cinzel', 132)
-    sub_f = font('corm', 46)
-    n = int(POSTER_DUR * FPS)
+
+def zoom_frames(path, dur):
+    """Load an AI image, cover-fill to 1920x1080, render a slow push-in (zoom-in)."""
+    base = cover(Image.open(path).convert('RGB'), W, H)
+    over = base.resize((int(W * 1.16), int(H * 1.16)), Image.LANCZOS)
+    n = int(dur * FPS)
     for i in range(n):
         t = i / FPS
-        p = ease(t / POSTER_DUR)
+        p = ease(t / dur)
         cw, ch = over.width, over.height
         vw = cw * (1.0 - 0.10 * p)
         vh = ch * (1.0 - 0.10 * p)
         cx, cy = cw / 2, ch / 2
         crop = over.crop((int(cx - vw / 2), int(cy - vh / 2),
                           int(cx + vw / 2), int(cy + vh / 2)))
-        img = crop.resize((W, H), Image.LANCZOS).convert('RGBA')
-        d = ImageDraw.Draw(img, 'RGBA')
-        # darken centre so the white title reads
-        arr = np.asarray(img)
-        yy, xx = np.mgrid[0:H, 0:W]
-        r = np.sqrt(((xx - W / 2) / (W * 0.55)) ** 2 + ((yy - H / 2) / (H * 0.42)) ** 2)
-        vig = np.clip(1 - (r - 0.25) / 0.8, 0, 1) ** 1.2
-        arr = (arr * (1 - 0.62 * vig[..., None])).astype(np.uint8)
-        img = Image.fromarray(arr).convert('RGBA')
-        d = ImageDraw.Draw(img, 'RGBA')
-        # title fades in then holds
-        pt = ease((t - 0.4) / 1.0)
-        if pt > 0:
-            a = int(255 * pt)
-            # halo
-            d.text((W / 2, H * 0.46), MAIN_TITLE, font=title_f, anchor='mm',
-                   fill=(238, 224, 190, int(160 * pt)), stroke_width=int(6), stroke_fill=(238, 224, 190, int(110 * pt)))
-            d.text((W / 2, H * 0.46), MAIN_TITLE, font=title_f, anchor='mm',
-                   fill=(248, 246, 240, a))
-        # thin gold rule + subtitle
-        if pt > 0.4:
-            ra = int(220 * min(1, (t - 1.0) / 0.6))
-            rw = int(W * 0.26 * ease((t - 1.0) / 0.6))
-            d.line([(W / 2 - rw, H * 0.575), (W / 2 + rw, H * 0.575)], fill=(196, 150, 60, ra), width=3)
-        ps = ease((t - 1.2) / 0.7)
-        if ps > 0:
-            a = int(255 * ps)
-            d.text((W / 2, H * 0.66), MAIN_SUB, font=sub_f, anchor='mm',
-                   fill=(222, 228, 236, a), stroke_width=2, stroke_fill=(20, 18, 26, int(150 * ps)))
-        yield np.asarray(img.convert('RGB'))
-
-
-# ---- timeline: dark bg + code-rendered year/event text, animated reveal ----
-def render_timeline():
-    bg = Image.open(INTRO / 'TIMELINE_BG.jpg').convert('RGB').resize((W, H), Image.LANCZOS)
-    arr = np.asarray(bg).astype(np.float32)
-    arr = arr * 0.45 + 8
-    img0 = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert('RGBA')
-
-    title_f = font('cinzel', 74)
-    sub_f = font('corm', 38)
-    year_f = font('cinzel', 40)
-    evt_f = font('corm', 34)
-    n = int(TIMELINE_DUR * FPS)
-    # vertical timeline geometry
-    top_y = 215
-    line_x = 360
-    beat_h = 118
-    starts = [top_y + 70 + i * beat_h for i in range(len(TIMELINE_BEATS))]
-    dot_r = 12
-    for i in range(n):
-        t = i / FPS
-        img = img0.copy()
-        d = ImageDraw.Draw(img, 'RGBA')
-        # title
-        pt = ease((t - 0.15) / 0.7)
-        if pt > 0:
-            a = int(255 * pt)
-            d.text((W / 2, 140), TIMELINE_TITLE, font=title_f, anchor='mm',
-                   fill=(248, 246, 240, a))
-            d.text((W / 2, 188), TIMELINE_SUB, font=sub_f, anchor='mm',
-                   fill=(196, 150, 60, int(220 * pt)))
-        # vertical line grows down
-        lt = ease((t - 0.5) / 1.2)
-        if lt > 0:
-            ly = int(top_y + (starts[-1] + 20 - top_y) * lt)
-            d.line([(line_x, top_y), (line_x, ly)], fill=(196, 150, 60, int(230 * lt)), width=4)
-        # beats reveal one-by-one
-        for bi, ((year, evt), sx) in enumerate(zip(TIMELINE_BEATS, starts)):
-            bt = ease((t - (0.9 + bi * 0.55)) / 0.45)
-            if bt <= 0:
-                continue
-            a = int(255 * bt)
-            cy = sx
-            # dot on the line
-            d.ellipse([line_x - dot_r, cy - dot_r, line_x + dot_r, cy + dot_r],
-                      outline=(238, 224, 190, int(200 * bt)), width=3)
-            d.ellipse([line_x - dot_r * 0.45, cy - dot_r * 0.45, line_x + dot_r * 0.45, cy + dot_r * 0.45],
-                      fill=(248, 246, 240, a))
-            # year (bold, gold) to the right of the dot
-            d.text((line_x + 42, cy - 22), year, font=year_f, anchor='lm',
-                   fill=(196, 150, 60, a))
-            # event below the year
-            d.text((line_x + 42, cy + 22), evt, font=evt_f, anchor='lm',
-                   fill=(232, 238, 244, a))
-        yield np.asarray(img.convert('RGB'))
+        yield np.asarray(crop.resize((W, H), Image.LANCZOS))
 
 
 # ---- SFX synthesis (reuse mix_music.sfx shapes) ----
@@ -216,8 +104,8 @@ def sfx(kind, dur, rng):
 
 
 def build_audio():
-    rng = np.random.default_rng(73310)
-    total = POSTER_DUR + TIMELINE_DUR
+    rng = np.random.default_rng(55500)
+    total = POSTER_DUR + INFO_DUR
     N = int(total * SR)
     bed = np.zeros((N, 2), np.float32)
     # title card (0-10s): low boom at the start + cold wind bed building through the zoom
@@ -225,18 +113,13 @@ def build_audio():
     bed[0:len(x)] += x * 0.85
     x = sfx('wind', POSTER_DUR, rng)
     bed[0:len(x)] += x * 0.30
-    # a crystal shimmer as the title settles
     x = sfx('crystal', 2.4, rng)
     bed[int(4.5 * SR):int(4.5 * SR) + len(x)] += x * 0.18
-    # timeline (10-16s): quiet cold wind + a soft icecrack per beat reveal
-    x = sfx('wind', TIMELINE_DUR, rng)
+    # info card (10-16s): quiet cold wind + a soft crystal shimmer at the handoff
+    x = sfx('wind', INFO_DUR, rng)
     bed[int(POSTER_DUR * SR):int(POSTER_DUR * SR) + len(x)] += x * 0.26
-    for bi in range(len(TIMELINE_BEATS)):
-        st = POSTER_DUR + 1.0 + bi * 0.55
-        x = sfx('icecrack', 0.6, rng)
-        i0 = int(st * SR)
-        if i0 + len(x) <= N:
-            bed[i0:i0 + len(x)] += x * 0.12
+    x = sfx('crystal', 1.6, rng)
+    bed[int((POSTER_DUR + 0.8) * SR):int((POSTER_DUR + 0.8) * SR) + len(x)] += x * 0.14
     # gentle fade out at the very end so it hands off to the main video
     fo = int(0.4 * SR)
     bed[-fo:] *= np.linspace(1, 0, fo)[:, None]
@@ -262,16 +145,16 @@ def write_video_noaudio(frames, out):
 def main():
     out = '/tmp/intro.mp4'
     print(f'rendering title card {POSTER_DUR}s (zoom-in) ...')
-    fp = render_poster()
-    print(f'rendering timeline {TIMELINE_DUR}s ...')
-    ft = render_timeline()
+    fp = zoom_frames(INTRO / 'POSTER.jpg', POSTER_DUR)
+    print(f'rendering info card {INFO_DUR}s (zoom-in) ...')
+    fi = zoom_frames(INTRO / 'INFO.jpg', INFO_DUR)
 
     def chain(a, b):
         yield from a
         yield from b
 
-    frames = chain(fp, ft)
-    total = int(POSTER_DUR * FPS) + int(TIMELINE_DUR * FPS)
+    frames = chain(fp, fi)
+    total = int(POSTER_DUR * FPS) + int(INFO_DUR * FPS)
     write_video_noaudio(frames, out + '.video.mp4')
     print('building SFX-only audio ...')
     bed = build_audio()
