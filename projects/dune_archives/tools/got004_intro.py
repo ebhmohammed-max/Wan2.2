@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
-"""GOT004 intro builder: 10s poster (zoom-in) + ~6s timeline text card, SFX-only (no music, no voice).
+"""GOT004 intro builder: 10s title card (zoom-in) + ~6s year/event timeline, SFX-only (no music/voice).
 
 Structure (per user):
-  0.0-10.0s   POSTER.jpg    - regenerated Game of Thrones poster, slow ZOOM-IN motion, SFX
-  10.0-16.0s  TIMELINE_BG.jpg - code-rendered story-timeline TEXT card over a dark atmospheric bg,
-                                 animated reveal, SFX
+  0.0-10.0s   POSTER.jpg    - 16:9 Game of Thrones title card: AI-generated atmospheric bg with the
+                              "GAME OF THRONES" main title rendered in code (so it is never misspelled),
+                              slow ZOOM-IN motion, SFX
+  10.0-16.0s  TIMELINE_BG.jpg - code-rendered DATE/EVENT timeline (actual in-universe years like
+                              "8000 BC", "1 AC", "298 AC") over a dark atmospheric bg, animated reveal, SFX
 Both clips carry SFX-only audio (synthesised). Output: /tmp/intro.mp4 (1920x1080, 24fps,
 H.264/AAC 48k stereo) so it concatenates cleanly with the render_v2 body.
 
   python tools/got004_intro.py
 """
-import math, pathlib, subprocess, sys
+import pathlib, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-
-import cv2
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'data'))
@@ -30,18 +30,18 @@ SR = 48000
 POSTER_DUR = 10.0
 TIMELINE_DUR = 6.0
 
-# story timeline beats (matches the episode's section structure)
-TIMELINE_TITLE = "THE STORY"
-TIMELINE_SUB = "A CHRONICLE OF THE LONG NIGHT"
+MAIN_TITLE = "GAME OF THRONES"
+MAIN_SUB = "A STORY OF THE LONG NIGHT"
+
+# actual in-universe years + events (Game of Thrones dating: AC = After Conquest, BC = Before Conquest)
+TIMELINE_TITLE = "THE TIMELINE"
+TIMELINE_SUB = "WHEN THE STORY TAKES PLACE"
 TIMELINE_BEATS = [
-    "THE HAUNTED FOREST",
-    "THE LONG NIGHT",
-    "THE FORGETTING",
-    "THE DEAD WALK",
-    "THREE BLASTS",
-    "SAM THE SLAYER",
-    "WHAT THEY ARE",
-    "THE WALL HOLDS",
+    ("8000 YEARS BC", "THE LONG NIGHT — THE WALL IS RAISED"),
+    ("1 AC", "AEGON'S CONQUEST — THE SEVEN KINGDOMS UNITE"),
+    ("283 AC", "ROBERT'S REBELLION — THE TARGARYENS FALL"),
+    ("298 AC", "THE OTHERS RETURN — THE DEAD WALK"),
+    ("300 AC", "THE LONG NIGHT RETURNS — THE WALL IS TESTED"),
 ]
 
 
@@ -62,50 +62,81 @@ def ease(x):
     return x * x * (3 - 2 * x)
 
 
-# ---- poster: height-fill (portrait art keeps its full height), then slow push-in ----
+# ---- title card: 16:9 AI bg + code-rendered main title, slow push-in ----
 def render_poster():
     im = Image.open(INTRO / 'POSTER.jpg').convert('RGB')
+    # cover-fill to 1920x1080 (16:9 source)
     bw, bh = im.size
-    # scale so height fills H, width overflows -> centre-crop to 1920
-    s = H / bh
-    nw, nh = int(bw * s + 0.5), H
+    s = max(W / bw, H / bh)
+    nw, nh = int(bw * s + 0.5), int(bh * s + 0.5)
     im = im.resize((nw, nh), Image.LANCZOS)
-    x0 = (nw - W) // 2
-    base = im.crop((x0, 0, x0 + W, H))
-    # render slightly oversized so we can push in by cropping
+    x0, y0 = (nw - W) // 2, (nh - H) // 2
+    base = im.crop((x0, y0, x0 + W, y0 + H))
+    # render oversized so we can push in by cropping
     over = base.resize((int(W * 1.16), int(H * 1.16)), Image.LANCZOS)
+
+    title_f = font('cinzel', 132)
+    sub_f = font('corm', 46)
     n = int(POSTER_DUR * FPS)
     for i in range(n):
         t = i / FPS
         p = ease(t / POSTER_DUR)
-        # crop window shrinks from full over-size to ~90% -> push-in
         cw, ch = over.width, over.height
         vw = cw * (1.0 - 0.10 * p)
         vh = ch * (1.0 - 0.10 * p)
         cx, cy = cw / 2, ch / 2
         crop = over.crop((int(cx - vw / 2), int(cy - vh / 2),
                           int(cx + vw / 2), int(cy + vh / 2)))
-        yield np.asarray(crop.resize((W, H), Image.LANCZOS))
+        img = crop.resize((W, H), Image.LANCZOS).convert('RGBA')
+        d = ImageDraw.Draw(img, 'RGBA')
+        # darken centre so the white title reads
+        arr = np.asarray(img)
+        yy, xx = np.mgrid[0:H, 0:W]
+        r = np.sqrt(((xx - W / 2) / (W * 0.55)) ** 2 + ((yy - H / 2) / (H * 0.42)) ** 2)
+        vig = np.clip(1 - (r - 0.25) / 0.8, 0, 1) ** 1.2
+        arr = (arr * (1 - 0.62 * vig[..., None])).astype(np.uint8)
+        img = Image.fromarray(arr).convert('RGBA')
+        d = ImageDraw.Draw(img, 'RGBA')
+        # title fades in then holds
+        pt = ease((t - 0.4) / 1.0)
+        if pt > 0:
+            a = int(255 * pt)
+            # halo
+            d.text((W / 2, H * 0.46), MAIN_TITLE, font=title_f, anchor='mm',
+                   fill=(238, 224, 190, int(160 * pt)), stroke_width=int(6), stroke_fill=(238, 224, 190, int(110 * pt)))
+            d.text((W / 2, H * 0.46), MAIN_TITLE, font=title_f, anchor='mm',
+                   fill=(248, 246, 240, a))
+        # thin gold rule + subtitle
+        if pt > 0.4:
+            ra = int(220 * min(1, (t - 1.0) / 0.6))
+            rw = int(W * 0.26 * ease((t - 1.0) / 0.6))
+            d.line([(W / 2 - rw, H * 0.575), (W / 2 + rw, H * 0.575)], fill=(196, 150, 60, ra), width=3)
+        ps = ease((t - 1.2) / 0.7)
+        if ps > 0:
+            a = int(255 * ps)
+            d.text((W / 2, H * 0.66), MAIN_SUB, font=sub_f, anchor='mm',
+                   fill=(222, 228, 236, a), stroke_width=2, stroke_fill=(20, 18, 26, int(150 * ps)))
+        yield np.asarray(img.convert('RGB'))
 
 
-# ---- timeline: dark bg + code-rendered text, animated reveal ----
+# ---- timeline: dark bg + code-rendered year/event text, animated reveal ----
 def render_timeline():
     bg = Image.open(INTRO / 'TIMELINE_BG.jpg').convert('RGB').resize((W, H), Image.LANCZOS)
-    # darken bg so white text reads
     arr = np.asarray(bg).astype(np.float32)
     arr = arr * 0.45 + 8
     img0 = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert('RGBA')
 
-    title_f = font('cinzel', 78)
-    sub_f = font('corm', 40)
-    beat_f = font('cinzel', 40)
+    title_f = font('cinzel', 74)
+    sub_f = font('corm', 38)
+    year_f = font('cinzel', 40)
+    evt_f = font('corm', 34)
     n = int(TIMELINE_DUR * FPS)
     # vertical timeline geometry
-    top_y = 230
+    top_y = 215
     line_x = 360
-    beat_h = 74
-    starts = [top_y + 90 + i * beat_h for i in range(len(TIMELINE_BEATS))]
-    dot_r = 11
+    beat_h = 118
+    starts = [top_y + 70 + i * beat_h for i in range(len(TIMELINE_BEATS))]
+    dot_r = 12
     for i in range(n):
         t = i / FPS
         img = img0.copy()
@@ -114,29 +145,32 @@ def render_timeline():
         pt = ease((t - 0.15) / 0.7)
         if pt > 0:
             a = int(255 * pt)
-            d.text((W / 2, 150), TIMELINE_TITLE, font=title_f, anchor='mm',
+            d.text((W / 2, 140), TIMELINE_TITLE, font=title_f, anchor='mm',
                    fill=(248, 246, 240, a))
-            d.text((W / 2, 200), TIMELINE_SUB, font=sub_f, anchor='mm',
+            d.text((W / 2, 188), TIMELINE_SUB, font=sub_f, anchor='mm',
                    fill=(196, 150, 60, int(220 * pt)))
         # vertical line grows down
         lt = ease((t - 0.5) / 1.2)
         if lt > 0:
-            ly = int(top_y + (starts[-1] + 30 - top_y) * lt)
+            ly = int(top_y + (starts[-1] + 20 - top_y) * lt)
             d.line([(line_x, top_y), (line_x, ly)], fill=(196, 150, 60, int(230 * lt)), width=4)
         # beats reveal one-by-one
-        for bi, (sx, beat) in enumerate(zip(starts, TIMELINE_BEATS)):
-            bt = ease((t - (0.9 + bi * 0.32)) / 0.45)
+        for bi, ((year, evt), sx) in enumerate(zip(TIMELINE_BEATS, starts)):
+            bt = ease((t - (0.9 + bi * 0.55)) / 0.45)
             if bt <= 0:
                 continue
             a = int(255 * bt)
-            # dot on the line
             cy = sx
+            # dot on the line
             d.ellipse([line_x - dot_r, cy - dot_r, line_x + dot_r, cy + dot_r],
                       outline=(238, 224, 190, int(200 * bt)), width=3)
             d.ellipse([line_x - dot_r * 0.45, cy - dot_r * 0.45, line_x + dot_r * 0.45, cy + dot_r * 0.45],
                       fill=(248, 246, 240, a))
-            # label to the right of the dot
-            d.text((line_x + 40, cy), beat, font=beat_f, anchor='lm',
+            # year (bold, gold) to the right of the dot
+            d.text((line_x + 42, cy - 22), year, font=year_f, anchor='lm',
+                   fill=(196, 150, 60, a))
+            # event below the year
+            d.text((line_x + 42, cy + 22), evt, font=evt_f, anchor='lm',
                    fill=(232, 238, 244, a))
         yield np.asarray(img.convert('RGB'))
 
@@ -182,23 +216,23 @@ def sfx(kind, dur, rng):
 
 
 def build_audio():
-    rng = np.random.default_rng(90210)
+    rng = np.random.default_rng(73310)
     total = POSTER_DUR + TIMELINE_DUR
     N = int(total * SR)
     bed = np.zeros((N, 2), np.float32)
-    # poster (0-10s): low boom at the start + cold wind bed that builds through the zoom
+    # title card (0-10s): low boom at the start + cold wind bed building through the zoom
     x = sfx('boom', 3.0, rng)
     bed[0:len(x)] += x * 0.85
     x = sfx('wind', POSTER_DUR, rng)
     bed[0:len(x)] += x * 0.30
-    # a crystal shimmer mid-poster as the zoom settles
+    # a crystal shimmer as the title settles
     x = sfx('crystal', 2.4, rng)
     bed[int(4.5 * SR):int(4.5 * SR) + len(x)] += x * 0.18
     # timeline (10-16s): quiet cold wind + a soft icecrack per beat reveal
     x = sfx('wind', TIMELINE_DUR, rng)
     bed[int(POSTER_DUR * SR):int(POSTER_DUR * SR) + len(x)] += x * 0.26
     for bi in range(len(TIMELINE_BEATS)):
-        st = POSTER_DUR + 1.0 + bi * 0.32
+        st = POSTER_DUR + 1.0 + bi * 0.55
         x = sfx('icecrack', 0.6, rng)
         i0 = int(st * SR)
         if i0 + len(x) <= N:
@@ -227,7 +261,7 @@ def write_video_noaudio(frames, out):
 
 def main():
     out = '/tmp/intro.mp4'
-    print(f'rendering poster {POSTER_DUR}s (zoom-in) ...')
+    print(f'rendering title card {POSTER_DUR}s (zoom-in) ...')
     fp = render_poster()
     print(f'rendering timeline {TIMELINE_DUR}s ...')
     ft = render_timeline()
