@@ -9,19 +9,19 @@ OK Sovereign 371.565714s sha256(src)=7275fef7af71ec59a9b1c4924d23f9be4769a1f5577
 OK Teller_of_the_Tales 212.375510s sha256(src)=320b37a09fc37ec5962c975563541bee9bcbf1208b0181789248780286f4c1d4 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3
 OK Virtutes_Instrumenti 262.060408s sha256(src)=46e4569b5f515917e5a879f52f1db1a83b5ea912d26f0b67f7779027a39ce670 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Virtutes%20Instrumenti.mp3
 total 50124
-drwxr-xr-x 2 runner runner    4096 Dec  2 05:24 .
-drwxr-xr-x 3 runner runner    4096 Dec  2 05:24 ..
--rw-r--r-- 1 runner runner 5612637 Dec  2 05:24 Angevin.mp3
--rw-r--r-- 1 runner runner 3675882 Dec  2 05:24 Dark_Times.mp3
--rw-r--r-- 1 runner runner 3754763 Dec  2 05:24 Deliberate_Thought.mp3
--rw-r--r-- 1 runner runner 5716097 Dec  2 05:24 Despair_and_Triumph.mp3
--rw-r--r-- 1 runner runner 5300200 Dec  2 05:24 Lost_Frontier.mp3
--rw-r--r-- 1 runner runner 6162131 Dec  2 05:24 Night_Vigil.mp3
--rw-r--r-- 1 runner runner 3989399 Dec  2 05:24 Oppressive_Gloom.mp3
--rw-r--r-- 1 runner runner 7594741 Dec  2 05:24 Sovereign.mp3
--rw-r--r-- 1 runner runner 4249081 Dec  2 05:24 Teller_of_the_Tales.mp3
--rw-r--r-- 1 runner runner 5242723 Dec  2 05:24 Virtutes_Instrumenti.mp3
--rw-r--r-- 1 runner runner    2196 Dec  2 05:24 _fetch_log.txt
+drwxr-xr-x 2 runner runner    4096 Dec  2 06:51 .
+drwxr-xr-x 3 runner runner    4096 Dec  2 06:49 ..
+-rw-r--r-- 1 runner runner 5612637 Dec  2 06:49 Angevin.mp3
+-rw-r--r-- 1 runner runner 3675882 Dec  2 06:50 Dark_Times.mp3
+-rw-r--r-- 1 runner runner 3754763 Dec  2 06:50 Deliberate_Thought.mp3
+-rw-r--r-- 1 runner runner 5716097 Dec  2 06:50 Despair_and_Triumph.mp3
+-rw-r--r-- 1 runner runner 5300200 Dec  2 06:50 Lost_Frontier.mp3
+-rw-r--r-- 1 runner runner 6162131 Dec  2 06:50 Night_Vigil.mp3
+-rw-r--r-- 1 runner runner 3989399 Dec  2 06:50 Oppressive_Gloom.mp3
+-rw-r--r-- 1 runner runner 7594741 Dec  2 06:51 Sovereign.mp3
+-rw-r--r-- 1 runner runner 4249081 Dec  2 06:51 Teller_of_the_Tales.mp3
+-rw-r--r-- 1 runner runner 5242723 Dec  2 06:51 Virtutes_Instrumenti.mp3
+-rw-r--r-- 1 runner runner    2196 Dec  2 06:51 _fetch_log.txt
 c07    script  242 words, matched  239 (99%)
 c08    script  250 words, matched  246 (98%)
 c10    script  284 words, matched  271 (95%)
@@ -62,10 +62,19 @@ K03 GOT004_K03_old_nans_tale.mp4 3.4s
 K04 GOT004_K04_ranger_log.mp4 1.7s
 K05 GOT004_K05_watch_oath.mp4 1.9s
 K06 GOT004_K06_great_houses.mp4 12.0s
-wrote /tmp/GOT004_MASTER_1080p.mp4 shots 212 duration 1261.54
--rw-r--r-- 1 runner runner 796545528 Dec  2 05:50 /tmp/GOT004_MASTER_1080p.mp4
-  Duration: 00:21:01.54, start: 0.000000, bitrate: 5051 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4748 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+rendering poster 2s ...
+rendering hook 3s ...
+building SFX-only audio ...
+wrote /tmp/intro.mp4 frames 120 duration 5.0 s (SFX-only)
+  Duration: 00:00:05.00, start: 0.000000, bitrate: 4339 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4044 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 285 kb/s (default)
+wrote /tmp/GOT004_body.mp4 shots 212 duration 1261.54
+-rw-r--r-- 1 runner runner 822662037 Dec  2 07:20 /tmp/GOT004_body.mp4
+wrote /tmp/GOT004_MASTER_1080p.mp4
+-rw-r--r-- 1 runner runner 825372982 Dec  2 07:20 /tmp/GOT004_MASTER_1080p.mp4
+  Duration: 00:21:06.56, start: 0.000000, bitrate: 5213 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4910 kb/s, 24 fps, 24 tbr, 12288 tbn, start 0.021322 (default)
   Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 297 kb/s (default)
     Threshold: -24.8 LUFS
 
@@ -76,10 +85,13 @@ wrote /tmp/GOT004_MASTER_1080p.mp4 shots 212 duration 1261.54
     LRA high:  -12.1 LUFS
 
   True peak:
-    Peak:       -0.8 dBFS
-[out#0/null @ 0x5f7e00104700] video:0KiB audio:236536KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:21:01.52 bitrate=N/A speed= 324x elapsed=0:00:03.89    
+    Peak:        0.7 dBFS
+[out#0/null @ 0x597ee29b8840] video:0KiB audio:237484KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:21:06.54 bitrate=N/A speed= 299x elapsed=0:00:04.23    
 query: HTTP 200 status=active received=0
-209715200/796545528
-419430400/796545528
-629145600/796545528
+209715200/825372982
+419430400/825372982
+629145600/825372982
+HTTP 400 with Total-Size header, retrying without: b'Can not finalize upload.  Current size is 825372982.  Expected final size is 800000000.'
+upload failed at 822083584: HTTP 400 b'Can not finalize upload.  Current size is 825372982.  Expected final size is 800000000.'
+UPLOAD FAILED
