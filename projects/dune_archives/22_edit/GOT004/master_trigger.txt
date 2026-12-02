@@ -1,1 +1,1 @@
-master 8 2026-12-02T08:44:00Z v5b: regenerated GoT poster (zoom-in 10s) + story timeline card (6s); drop hook
+master 9 2026-12-02T10:16:00Z v5c: 16:9 GoT title card (zoom-in 10s) + year/event timeline (6s)
