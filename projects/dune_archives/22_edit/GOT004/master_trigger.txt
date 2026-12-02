@@ -1,1 +1,1 @@
-master 10 2026-12-02T11:47:00Z v5e: title card = AI bg + code GAME OF THRONES title + context card
+master 11 2026-12-02T15:40:00Z v6: 16s voiceover hook, video only (title+context cards removed)
