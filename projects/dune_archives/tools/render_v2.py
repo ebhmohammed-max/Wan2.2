@@ -41,6 +41,27 @@ def init(W, H, crf, workdir):
     S['vig'] = np.repeat((m * 255).astype(np.uint8)[..., None], 3, 2)
     S['events'] = [dict(g) for g in TL['graphics']]
     S['cap'] = CAP.Captions(TL, W, H) if getattr(E.D, 'BURN_CAPTIONS', False) else None
+    # ---- motion policy: clean slideshow by default. No handheld drift. A Ken Burns
+    # move (zoom/pan/tilt) is applied ONLY to each section's first still (the establishing
+    # shot), so motion appears at scene changes when it suits — never constant. Every other
+    # still is a static hold. MAP clips are already code-animated. Override with env:
+    #   RENDER_MOTION=all  -> move every still (v1 behaviour)
+    #   RENDER_MOTION=none  -> fully static slideshow
+    #   RENDER_MOTION=feat  -> (default) first-still-of-each-section only
+    mode = os.environ.get('RENDER_MOTION', 'feat').lower()
+    if mode == 'all':
+        S['feat'] = set(range(len(TL['shots'])))
+    elif mode == 'none':
+        S['feat'] = set()
+    else:
+        feat, seen_sec = set(), set()
+        for i, sh in enumerate(TL['shots']):
+            if sh['key'].startswith('MAP'):
+                continue
+            if sh['sid'] not in seen_sec:
+                seen_sec.add(sh['sid'])
+                feat.add(i)
+        S['feat'] = feat
 
 
 def load_plate(path, W, H):
@@ -105,7 +126,7 @@ def finish(frame, tg):
     return frame
 
 
-def frames_for(shot, n):
+def frames_for(shot, n, gi):
     W, H = S['W'], S['H']
     if shot['key'].startswith('MAP'):
         p = subprocess.Popen([FF, '-v', 'error', '-i', str(E.MAPDIR / MAPS[shot['key']]),
@@ -122,14 +143,12 @@ def frames_for(shot, n):
     plate = load_plate(G.still_path(shot['key']), W, H)
     ph, pw = plate.shape[:2]
     dur = n / FPS
-    seed = sum((ord(c) * (i + 1)) for i, c in enumerate(shot['key']))
+    move = gi in S['feat']
     for i in range(n):
         t = i / max(1, n - 1)
-        s, cx, cy = cam(shot['recipe'], t, dur, pw, ph, shot.get('focus', [0.5, 0.5]))
-        # subtle handheld micro-drift so stills feel like a living camera, not a static slide
-        jx = 1.6 * pw * math.sin(t * 6.1 + (seed % 97) * 0.7) * (0.5 + 0.5 * math.sin(t * 2.3))
-        jy = 1.1 * ph * math.sin(t * 4.7 + (seed % 53) * 0.9) * (0.5 + 0.5 * math.cos(t * 1.9))
-        yield warp(plate, s, cx + jx, cy + jy, W, H)
+        rec = shot['recipe'] if move else 'HOLD'
+        s, cx, cy = cam(rec, t, dur, pw, ph, shot.get('focus', [0.5, 0.5]))
+        yield warp(plate, s, cx, cy, W, H)
 
 
 def render_seg(i):
@@ -143,7 +162,7 @@ def render_seg(i):
            '-vf', 'format=yuv420p,noise=c0s=3:c0f=t', '-c:v', 'libx264', '-preset', 'medium', '-tune', 'grain', '-x264-params', 'vbv-maxrate=16000:vbv-bufsize=24000', '-crf', str(S['crf']),
            '-pix_fmt', 'yuv420p', '-an', '-video_track_timescale', '12288', str(out) + '.tmp.mp4']
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    for j, fr in enumerate(frames_for(shot, f1 - f0)):
+    for j, fr in enumerate(frames_for(shot, f1 - f0, i)):
         p.stdin.write(finish(fr, (f0 + j) / FPS).tobytes())
     p.stdin.close()
     if p.wait():
@@ -157,6 +176,7 @@ def still(t, outdir):
     W, H = S['W'], S['H']
     f0, f1 = round(shot['t0'] * FPS), round(shot['t1'] * FPS)
     j = round(t * FPS) - f0
+    gi = TL['shots'].index(shot)
     if shot['key'].startswith('MAP'):
         buf = subprocess.run([FF, '-v', 'error', '-ss', f'{j / FPS:.3f}', '-i',
                               str(E.MAPDIR / MAPS[shot['key']]), '-frames:v', '1', '-vf',
@@ -166,11 +186,10 @@ def still(t, outdir):
         plate = load_plate(G.still_path(shot['key']), W, H)
         ph, pw = plate.shape[:2]
         n = f1 - f0
-        seed = sum((ord(c) * (i + 1)) for i, c in enumerate(shot['key']))
-        jx = 1.6 * pw * math.sin((j / max(1, n - 1)) * 6.1 + (seed % 97) * 0.7) * (0.5 + 0.5 * math.sin((j / max(1, n - 1)) * 2.3))
-        jy = 1.1 * ph * math.sin((j / max(1, n - 1)) * 4.7 + (seed % 53) * 0.9) * (0.5 + 0.5 * math.cos((j / max(1, n - 1)) * 1.9))
-        s, cx, cy = cam(shot['recipe'], j / max(1, n - 1), n / FPS, pw, ph, shot.get('focus', [0.5, 0.5]))
-        fr = warp(plate, s, cx + jx, cy + jy, W, H)
+        tt = j / max(1, n - 1)
+        rec = shot['recipe'] if gi in S['feat'] else 'HOLD'
+        s, cx, cy = cam(rec, tt, n / FPS, pw, ph, shot.get('focus', [0.5, 0.5]))
+        fr = warp(plate, s, cx, cy, W, H)
     fr = finish(fr, t)
     path = pathlib.Path(outdir) / f'qc_{t:07.2f}.jpg'
     cv2.imwrite(str(path), cv2.cvtColor(fr, cv2.COLOR_RGB2BGR), [cv2.IMWRITE_JPEG_QUALITY, 88])
