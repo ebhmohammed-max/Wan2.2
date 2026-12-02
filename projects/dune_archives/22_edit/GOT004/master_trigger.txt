@@ -1,1 +1,1 @@
-master 5 2026-12-02T05:22:16Z motion fix: removed handheld drift, Ken Burns only on establishing shots (slideshow feel)
+master 6 2026-12-02T06:50:00Z v5: AI-generated map bases (WEST_AI/ESS_AI/BANNER_AI) + SFX-only intro (poster 2s + hook 3s)
