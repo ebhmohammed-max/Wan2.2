@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""GOT004 intro builder: 2s poster + ~3s hook text-image, SFX-only (no music, no voice).
+"""GOT004 intro builder: 10s poster (zoom-in) + ~6s timeline text card, SFX-only (no music, no voice).
 
 Structure (per user):
-  0.0-2.0s  POSTER.jpg  - cinematic Other / snowy-forest poster, slow Ken Burns push-in
-  2.0-5.0s  HOOK.jpg    - the Wall over snowy wilderness; code-animated hook TEXT overlaid
+  0.0-10.0s   POSTER.jpg    - regenerated Game of Thrones poster, slow ZOOM-IN motion, SFX
+  10.0-16.0s  TIMELINE_BG.jpg - code-rendered story-timeline TEXT card over a dark atmospheric bg,
+                                 animated reveal, SFX
 Both clips carry SFX-only audio (synthesised). Output: /tmp/intro.mp4 (1920x1080, 24fps,
-H.264/AAC 48k stereo) so it concatenates cleanly with the render_v2 master.
+H.264/AAC 48k stereo) so it concatenates cleanly with the render_v2 body.
 
   python tools/got004_intro.py
 """
@@ -26,9 +27,22 @@ FD = ROOT / 'templates/fonts'
 W, H, FPS = 1920, 1080, 24
 SR = 48000
 
-# hook copy (curiosity-driven, sets stakes)
-HOOK_TITLE = "WHAT LIVES BEYOND THE WALL?"
-HOOK_SUB = "THE LONG NIGHT RETURNS"
+POSTER_DUR = 10.0
+TIMELINE_DUR = 6.0
+
+# story timeline beats (matches the episode's section structure)
+TIMELINE_TITLE = "THE STORY"
+TIMELINE_SUB = "A CHRONICLE OF THE LONG NIGHT"
+TIMELINE_BEATS = [
+    "THE HAUNTED FOREST",
+    "THE LONG NIGHT",
+    "THE FORGETTING",
+    "THE DEAD WALK",
+    "THREE BLASTS",
+    "SAM THE SLAYER",
+    "WHAT THEY ARE",
+    "THE WALL HOLDS",
+]
 
 
 def font(name, size):
@@ -48,85 +62,83 @@ def ease(x):
     return x * x * (3 - 2 * x)
 
 
-def cover(im, w, h):
-    """Scale image to cover w x h, centre-crop."""
-    bw, bh = im.size
-    s = max(w / bw, h / bh)
-    nw, nh = int(bw * s + 0.5), int(bh * s + 0.5)
-    im = im.resize((nw, nh), Image.LANCZOS)
-    x0, y0 = (nw - w) // 2, (nh - h) // 2
-    return im.crop((x0, y0, x0 + w, y0 + h))
-
-
-def zoom_frame(base, t, dur, s0, s1, cx=W / 2, cy=H / 2):
-    """Ken Burns: crop a growing window around (cx,cy) from base, resize to WxH."""
-    p = ease(t / max(1e-3, dur))
-    s = s0 + (s1 - s0) * p
-    vw, vh = W / s, H / s
-    x0 = int(cx - vw / 2); y0 = int(cy - vh / 2)
-    crop = base.crop((x0, y0, x0 + int(vw), y0 + int(vh)))
-    return crop.resize((W, H), Image.LANCZOS)
-
-
+# ---- poster: height-fill (portrait art keeps its full height), then slow push-in ----
 def render_poster():
-    """2s poster: slow push-in on the Other / snowy forest."""
-    base = cover(Image.open(INTRO / 'POSTER.jpg').convert('RGB'), W, H).resize((int(W * 1.15), int(H * 1.15)), Image.LANCZOS)
-    n = int(2.0 * FPS)
-    frames = []
+    im = Image.open(INTRO / 'POSTER.jpg').convert('RGB')
+    bw, bh = im.size
+    # scale so height fills H, width overflows -> centre-crop to 1920
+    s = H / bh
+    nw, nh = int(bw * s + 0.5), H
+    im = im.resize((nw, nh), Image.LANCZOS)
+    x0 = (nw - W) // 2
+    base = im.crop((x0, 0, x0 + W, H))
+    # render slightly oversized so we can push in by cropping
+    over = base.resize((int(W * 1.16), int(H * 1.16)), Image.LANCZOS)
+    n = int(POSTER_DUR * FPS)
     for i in range(n):
         t = i / FPS
-        frames.append(np.asarray(zoom_frame(base, t, 2.0, 1.0, 1.10, W / 2, H / 2)))
-    return frames
+        p = ease(t / POSTER_DUR)
+        # crop window shrinks from full over-size to ~90% -> push-in
+        cw, ch = over.width, over.height
+        vw = cw * (1.0 - 0.10 * p)
+        vh = ch * (1.0 - 0.10 * p)
+        cx, cy = cw / 2, ch / 2
+        crop = over.crop((int(cx - vw / 2), int(cy - vh / 2),
+                          int(cx + vw / 2), int(cy + vh / 2)))
+        yield np.asarray(crop.resize((W, H), Image.LANCZOS))
 
 
-def render_hook():
-    """3s hook: Wall background (Ken Burns) + code-animated hook text fading/scaling in."""
-    base = cover(Image.open(INTRO / 'HOOK.jpg').convert('RGB'), W, H).resize((int(W * 1.15), int(H * 1.15)), Image.LANCZOS)
-    n = int(3.0 * FPS)
-    frames = []
-    # text timing: title fades 0.5-1.3s, sub fades 1.4-2.2s; subtle scale-up
-    title_f = font('cinzel', 118)
-    sub_f = font('corm', 54)
+# ---- timeline: dark bg + code-rendered text, animated reveal ----
+def render_timeline():
+    bg = Image.open(INTRO / 'TIMELINE_BG.jpg').convert('RGB').resize((W, H), Image.LANCZOS)
+    # darken bg so white text reads
+    arr = np.asarray(bg).astype(np.float32)
+    arr = arr * 0.45 + 8
+    img0 = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert('RGBA')
+
+    title_f = font('cinzel', 78)
+    sub_f = font('corm', 40)
+    beat_f = font('cinzel', 40)
+    n = int(TIMELINE_DUR * FPS)
+    # vertical timeline geometry
+    top_y = 230
+    line_x = 360
+    beat_h = 74
+    starts = [top_y + 90 + i * beat_h for i in range(len(TIMELINE_BEATS))]
+    dot_r = 11
     for i in range(n):
         t = i / FPS
-        bg = np.asarray(zoom_frame(base, t, 3.0, 1.06, 1.0, W / 2, H / 2))
-        img = Image.fromarray(bg).convert('RGBA')
-        d = ImageDraw.Draw(img, 'RGBA')
-        # vignette to seat the text
-        vy = np.zeros((H, W), np.float32)
-        yy, xx = np.mgrid[0:H, 0:W]
-        r = np.sqrt(((xx - W / 2) / (W * 0.62)) ** 2 + ((yy - H / 2) / (H * 0.62)) ** 2)
-        vig = np.clip(1 - (r - 0.55) / 0.7, 0, 1) ** 1.3
-        arr = np.asarray(img)
-        arr = (arr * (1 - 0.55 * vig[..., None])).astype(np.uint8)
-        img = Image.fromarray(arr).convert('RGBA')
+        img = img0.copy()
         d = ImageDraw.Draw(img, 'RGBA')
         # title
-        pt = ease((t - 0.5) / 0.8)
+        pt = ease((t - 0.15) / 0.7)
         if pt > 0:
-            sc = 1.0 + 0.06 * (1 - pt)
             a = int(255 * pt)
-            tw = d.textlength(HOOK_TITLE, font=title_f)
-            tx = (W - tw * sc) / 2
-            ty = H * 0.40 - (title_f.size * 0.5 * sc)
-            txt = HOOK_TITLE
-            # halo
-            d.text((W / 2, H * 0.40), txt, font=title_f, anchor='mm',
-                   fill=(238, 224, 190, int(150 * pt)), stroke_width=int(5 * sc), stroke_fill=(238, 224, 190, int(110 * pt)))
-            d.text((W / 2, H * 0.40), txt, font=title_f, anchor='mm', fill=(248, 246, 240, a))
-        # sub
-        ps = ease((t - 1.4) / 0.8)
-        if ps > 0:
-            a = int(255 * ps)
-            d.text((W / 2, H * 0.62), HOOK_SUB, font=sub_f, anchor='mm',
-                   fill=(220, 228, 236, a), stroke_width=2, stroke_fill=(20, 18, 26, int(140 * ps)))
-        # thin rule under title
-        if pt > 0.2:
-            ra = int(200 * min(1, (t - 0.9) / 0.5))
-            rw = int(W * 0.22 * ease((t - 0.9) / 0.6))
-            d.line([(W / 2 - rw, H * 0.50), (W / 2 + rw, H * 0.50)], fill=(196, 150, 60, ra), width=3)
-        frames.append(np.asarray(img.convert('RGB')))
-    return frames
+            d.text((W / 2, 150), TIMELINE_TITLE, font=title_f, anchor='mm',
+                   fill=(248, 246, 240, a))
+            d.text((W / 2, 200), TIMELINE_SUB, font=sub_f, anchor='mm',
+                   fill=(196, 150, 60, int(220 * pt)))
+        # vertical line grows down
+        lt = ease((t - 0.5) / 1.2)
+        if lt > 0:
+            ly = int(top_y + (starts[-1] + 30 - top_y) * lt)
+            d.line([(line_x, top_y), (line_x, ly)], fill=(196, 150, 60, int(230 * lt)), width=4)
+        # beats reveal one-by-one
+        for bi, (sx, beat) in enumerate(zip(starts, TIMELINE_BEATS)):
+            bt = ease((t - (0.9 + bi * 0.32)) / 0.45)
+            if bt <= 0:
+                continue
+            a = int(255 * bt)
+            # dot on the line
+            cy = sx
+            d.ellipse([line_x - dot_r, cy - dot_r, line_x + dot_r, cy + dot_r],
+                      outline=(238, 224, 190, int(200 * bt)), width=3)
+            d.ellipse([line_x - dot_r * 0.45, cy - dot_r * 0.45, line_x + dot_r * 0.45, cy + dot_r * 0.45],
+                      fill=(248, 246, 240, a))
+            # label to the right of the dot
+            d.text((line_x + 40, cy), beat, font=beat_f, anchor='lm',
+                   fill=(232, 238, 244, a))
+        yield np.asarray(img.convert('RGB'))
 
 
 # ---- SFX synthesis (reuse mix_music.sfx shapes) ----
@@ -136,8 +148,7 @@ def movavg(x, k):
     k = int(k)
     if k % 2 == 0:
         k += 1
-    r = np.convolve(x, np.ones(k, np.float32) / k, mode='same')
-    return r
+    return np.convolve(x, np.ones(k, np.float32) / k, mode='same')
 
 
 def sfx(kind, dur, rng):
@@ -171,22 +182,27 @@ def sfx(kind, dur, rng):
 
 
 def build_audio():
-    rng = np.random.default_rng(4242)
-    total = 5.0
+    rng = np.random.default_rng(90210)
+    total = POSTER_DUR + TIMELINE_DUR
     N = int(total * SR)
     bed = np.zeros((N, 2), np.float32)
-    # poster (0-2s): low boom impact + cold wind bed
-    x = sfx('boom', 2.0, rng)
-    bed[0:len(x)] += x * 0.9
-    x = sfx('wind', 2.0, rng)
-    bed[0:len(x)] += x * 0.28
-    # hook (2-5s): rising wind + a crystal shimmer at the title, icecrack under the sub
-    x = sfx('wind', 3.0, rng)
-    bed[int(2 * SR):int(2 * SR) + len(x)] += x * 0.32
-    x = sfx('crystal', 1.6, rng)
-    bed[int(2.3 * SR):int(2.3 * SR) + len(x)] += x * 0.22
-    x = sfx('icecrack', 1.0, rng)
-    bed[int(3.4 * SR):int(3.4 * SR) + len(x)] += x * 0.18
+    # poster (0-10s): low boom at the start + cold wind bed that builds through the zoom
+    x = sfx('boom', 3.0, rng)
+    bed[0:len(x)] += x * 0.85
+    x = sfx('wind', POSTER_DUR, rng)
+    bed[0:len(x)] += x * 0.30
+    # a crystal shimmer mid-poster as the zoom settles
+    x = sfx('crystal', 2.4, rng)
+    bed[int(4.5 * SR):int(4.5 * SR) + len(x)] += x * 0.18
+    # timeline (10-16s): quiet cold wind + a soft icecrack per beat reveal
+    x = sfx('wind', TIMELINE_DUR, rng)
+    bed[int(POSTER_DUR * SR):int(POSTER_DUR * SR) + len(x)] += x * 0.26
+    for bi in range(len(TIMELINE_BEATS)):
+        st = POSTER_DUR + 1.0 + bi * 0.32
+        x = sfx('icecrack', 0.6, rng)
+        i0 = int(st * SR)
+        if i0 + len(x) <= N:
+            bed[i0:i0 + len(x)] += x * 0.12
     # gentle fade out at the very end so it hands off to the main video
     fo = int(0.4 * SR)
     bed[-fo:] *= np.linspace(1, 0, fo)[:, None]
@@ -195,32 +211,43 @@ def build_audio():
 
 
 def write_video_noaudio(frames, out):
-    arr = np.stack(frames).astype(np.uint8)
-    subprocess.run([FF, '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
-                    '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                    '-c:v', 'libx264', '-preset', 'medium', '-tune', 'grain',
-                    '-crf', '18', '-pix_fmt', 'yuv420p', '-an', str(out)],
-                   input=arr.tobytes(), check=True)
+    """Stream frames to ffmpeg via stdin (avoids holding all frames in RAM)."""
+    cmd = [FF, '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
+           '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+           '-c:v', 'libx264', '-preset', 'medium', '-tune', 'grain',
+           '-crf', '18', '-pix_fmt', 'yuv420p', '-an', out]
+    with subprocess.Popen(cmd, stdin=subprocess.PIPE) as p:
+        for fr in frames:
+            p.stdin.write(np.ascontiguousarray(fr).astype(np.uint8).tobytes())
+        p.stdin.close()
+        rc = p.wait()
+        if rc != 0:
+            raise SystemExit(f'ffmpeg video encode failed rc={rc}')
 
 
 def main():
     out = '/tmp/intro.mp4'
-    print('rendering poster 2s ...')
+    print(f'rendering poster {POSTER_DUR}s (zoom-in) ...')
     fp = render_poster()
-    print('rendering hook 3s ...')
-    fh = render_hook()
-    frames = fp + fh
+    print(f'rendering timeline {TIMELINE_DUR}s ...')
+    ft = render_timeline()
+
+    def chain(a, b):
+        yield from a
+        yield from b
+
+    frames = chain(fp, ft)
+    total = int(POSTER_DUR * FPS) + int(TIMELINE_DUR * FPS)
     write_video_noaudio(frames, out + '.video.mp4')
     print('building SFX-only audio ...')
     bed = build_audio()
     subprocess.run([FF, '-y', '-v', 'error', '-f', 'f32le', '-ac', '2', '-ar', str(SR),
                     '-i', '-', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', out + '.audio.m4a'],
                    input=bed.astype(np.float32).tobytes(), check=True)
-    # mux
     subprocess.run([FF, '-y', '-v', 'error', '-i', out + '.video.mp4', '-i', out + '.audio.m4a',
                     '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'copy',
                     '-movflags', '+faststart', out], check=True)
-    print('wrote', out, 'frames', len(frames), 'duration', round(len(frames) / FPS, 2), 's (SFX-only)')
+    print('wrote', out, 'frames', total, 'duration', round(total / FPS, 2), 's (SFX-only)')
 
 
 if __name__ == '__main__':

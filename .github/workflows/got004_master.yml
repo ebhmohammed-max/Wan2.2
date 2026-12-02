@@ -62,7 +62,7 @@ jobs:
           FF=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
           $FF -hide_banner -i /tmp/GOT004_MASTER_1080p.mp4 2>&1 | grep -E "Duration|Stream" | tee -a $L || true
           $FF -hide_banner -nostats -i /tmp/GOT004_MASTER_1080p.mp4 -vn -af ebur128=peak=true -f null - 2>&1 | tail -12 | tee -a $L
-          for t in 35 185 270 430 570 695 820 935 1105 1225 1265; do $FF -v error -y -ss $t -i /tmp/GOT004_MASTER_1080p.mp4 -frames:v 1 -vf scale=640:-1 22_edit/GOT004/ci_qc_$t.jpg || true; done
+          for t in 46 196 281 441 581 706 831 946 1116 1236 1276; do $FF -v error -y -ss $t -i /tmp/GOT004_MASTER_1080p.mp4 -frames:v 1 -vf scale=640:-1 22_edit/GOT004/ci_qc_$t.jpg || true; done
       - name: upload to Drive
         run: |
           cd projects/dune_archives
