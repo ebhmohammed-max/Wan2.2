@@ -39,3 +39,7 @@ All are book-inspired visual-development metaphors or reconstructions. They cann
 - No narration, motion, final video or publication. Source, likeness/rights, continuity and final-export gates remain independent.
 
 Next: correct L2-030's duplicate staff; clarify the Orthanc shot before generation; continue remaining active-assistance images L2-031–035 under their source gates.
+
+## Subsequent repair
+
+Batch 06 replaces L2-030 with `../batch_06/L2-030_v3.png`, removing duplicate staff (and an unsolicited bird introduced during the first correction). Current candidate is reviewable; the batch-05 image remains excluded from editing. Source/final checks remain open.

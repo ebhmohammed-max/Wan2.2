@@ -1,0 +1,145 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner Go on and asked why faces were hidden. Explained cast-likeness safeguard, not story requirement; use expressive original unnamed faces without relaxing no-actor rule or claiming cast-face approval.",
+  "image_tool_calls": 10,
+  "failed_calls": 0,
+  "calls": [
+    "030_v2 duplicate-staff removal; bird introduced",
+    "031_v1 warning; wizard profile leak",
+    "032_v1 original listener reaction",
+    "033_v1 route counsel",
+    "034_v1 local deliberation",
+    "035_v1 departure",
+    "040_v1 window return",
+    "041_v1 compassionate assistance",
+    "030_v3 remove unsolicited bird",
+    "031_v2 hide wizard profile"
+  ],
+  "current_review_candidates": 8,
+  "superseded_attempts": 2,
+  "replacement_ids": [
+    "L2-030"
+  ],
+  "new_ids": [
+    "L2-031",
+    "L2-032",
+    "L2-033",
+    "L2-034",
+    "L2-035",
+    "L2-040",
+    "L2-041"
+  ],
+  "planned_ids": 200,
+  "distinct_ids_with_generated_candidates_including_holds": 37,
+  "ids_without_candidates": 163,
+  "references": [
+    "19_batches/LOTR002/batch_05/L2-030_v1.png",
+    "19_batches/LOTR002/batch_04/L2-015_v1.png",
+    "19_batches/LOTR002/style_reset_01/L2-001_v2.png"
+  ],
+  "validation": "All ten outputs visually inspected; native files CRC/dimensions/SHA256 checked. No upscaling/cropping/code-drawn imagery.",
+  "source_gate": "No new source research or verification upgrade. Mission C02/C04 open; C06 primary checked but room details independently reconstructed; I:C06 compassion conceptual. Recording HOLD.",
+  "assets": [
+    {
+      "shot_id": "L2-030",
+      "file": "19_batches/LOTR002/batch_06/L2-030_v3.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2669976,
+      "sha256": "e96eb3f2a27249350012b822fbc2dc70e6f383320cc3284a9dce4f0e070fdc04",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "notes": "Duplicate staff removed. First correction introduced unsolicited bird; second removes it. One held staff remains; path and blocking conceptual."
+    },
+    {
+      "shot_id": "L2-031",
+      "file": "19_batches/LOTR002/batch_06/L2-031_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2817093,
+      "sha256": "cab0dd8f12fe0d55cb0984e888b2f83c0354b8f25b85b9a53fce17df66001664",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "notes": "Original female listener has visible reaction. Corrected away wizard nose-profile leak. Invented village encounter."
+    },
+    {
+      "shot_id": "L2-032",
+      "file": "19_batches/LOTR002/batch_06/L2-032_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2489989,
+      "sha256": "d878c4e2b8f9980107a2403f3255cdcf4841ae3af24c281cd9b86d9daaeb4085",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "notes": "Original unnamed male listener visible face, not named canonical cast. Face distinctness and final likeness review remain open."
+    },
+    {
+      "shot_id": "L2-033",
+      "file": "19_batches/LOTR002/batch_06/L2-033_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2621178,
+      "sha256": "43293f203e9271e1db1649d026e9f151f5cbcfb81226afbb639505c813552c1c",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "notes": "Original woman listener visible face; counselor rear-facing. Staff top drifted more gnarled: continuity check before final. Invented discussion."
+    },
+    {
+      "shot_id": "L2-034",
+      "file": "19_batches/LOTR002/batch_06/L2-034_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2764736,
+      "sha256": "8953ce11e5f751d64e6d329900939c6f8a2961ab2706401590ece2b5686378cf",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "notes": "Four invented local adults deliberate; visible expressions, no wizard or canonical cast. Hands and face distinctness final QC open."
+    },
+    {
+      "shot_id": "L2-035",
+      "file": "19_batches/LOTR002/batch_06/L2-035_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2838148,
+      "sha256": "7655f77af9329268c63500147e2e5bfced598a19ec808f4322da141d8a451cb1",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "notes": "Three original travelers depart with varied orientations and expressions; not a documented assembly."
+    },
+    {
+      "shot_id": "L2-040",
+      "file": "19_batches/LOTR002/batch_06/L2-040_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2481961,
+      "sha256": "82fa37e3fd062618b9b7c6c885858b278f09e19686f6192fc54a04c4e8e72050",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "notes": "Window/empty room reconstruction, no cast faces. Motif supports a checked refusal passage but exact room details are independent design."
+    },
+    {
+      "shot_id": "L2-041",
+      "file": "19_batches/LOTR002/batch_06/L2-041_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2836700,
+      "sha256": "0d0199aa91d76f924d5ca730f0383fef0f6e5d7cb9a75ec3eb0a4008ca799170",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "notes": "Invented helper/traveler showing compassion; neither is Gandalf. Cup contact/hand anatomy and final likeness checks remain open; do not misrepresent as canonical event."
+    },
+    {
+      "shot_id": "L2-030",
+      "file": "19_batches/LOTR002/batch_06/qa_hold/L2-030_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2667201,
+      "sha256": "6eb6582f3fdfe438523ea090b808efab7b751b376787369cb26d418262173fa9",
+      "status": "SUPERSEDED / NOT FOR EDIT",
+      "notes": "Duplicate staff removed. First correction introduced unsolicited bird; second removes it. One held staff remains; path and blocking conceptual."
+    },
+    {
+      "shot_id": "L2-031",
+      "file": "19_batches/LOTR002/batch_06/qa_hold/L2-031_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2863198,
+      "sha256": "133b5ffe4f907a003a25e6ea6db0d4b43a30194e8eb08e0704f969aa5712d530",
+      "status": "SUPERSEDED / NOT FOR EDIT",
+      "notes": "Original female listener has visible reaction. Corrected away wizard nose-profile leak. Invented village encounter."
+    }
+  ]
+}
