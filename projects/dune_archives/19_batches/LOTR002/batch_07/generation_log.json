@@ -1,0 +1,145 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner Go on: continued staged cinematic visual development. No blanket final approval or source/VO/publication clearance.",
+  "image_tool_calls": 10,
+  "failed_calls": 0,
+  "calls": [
+    "036_v1 overhead palm (window-like center rejected)",
+    "037_v1 restrained hand",
+    "038_v1 low behind-hobbit view",
+    "039_v1 reflected gold detail",
+    "042_v1 lived-in village/cloud",
+    "043_v1 waiting at closed door",
+    "044_v1 requests scene (hair continuity rejected)",
+    "045_v1 hand/personal belongings",
+    "036_v2 open-band correction",
+    "044_v2 long-grey-hair correction"
+  ],
+  "current_review_candidates": 8,
+  "superseded_attempts": 2,
+  "new_ids": [
+    "L2-036",
+    "L2-037",
+    "L2-038",
+    "L2-039",
+    "L2-042",
+    "L2-043",
+    "L2-044",
+    "L2-045"
+  ],
+  "replacement_ids": [],
+  "planned_ids": 200,
+  "distinct_ids_with_generated_candidates_including_holds": 45,
+  "ids_without_candidates": 155,
+  "validation": "All 10 PNGs visually inspected; CRC/dimensions/SHA256 checked. Native generation, no crop/upscale/code-drawn imagery.",
+  "source_gate": "C06 refusal primary checked previously; exact blocking, room and costumes independently reconstructed. I:C06 shots are interpretation, NOT actual events or evidence for Gandalf ruling. No new source research or claim upgrades. Recording HOLD.",
+  "references": [
+    "19_batches/LOTR002/style_reset_01/L2-001_v2.png",
+    "19_batches/LOTR002/style_reset_03/L2-004_v5.png",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg",
+    "19_batches/LOTR002/batch_06/L2-034_v1.png"
+  ],
+  "assets": [
+    {
+      "shot_id": "L2-036",
+      "file": "19_batches/LOTR002/batch_07/L2-036_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2894637,
+      "sha256": "0e7bf100c5cc8372fafff74325f73fb3ebf9c7a537d713dea1eb60d064e75bdd",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Overhead angle. Rejected window-like center; corrected to plain open gold band with palm skin visible through hole. Ring size/hand age and cuff continuity final QC open."
+    },
+    {
+      "shot_id": "L2-037",
+      "file": "19_batches/LOTR002/batch_07/L2-037_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2232958,
+      "sha256": "770b960e580773967bdeb6f9cc814d1899a2a46fb8ee3689504727fe8ab6985e",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Empty hand restraint insert. Reads quieter than requested tense half-curl; do not claim definitive emotional anatomy."
+    },
+    {
+      "shot_id": "L2-038",
+      "file": "19_batches/LOTR002/batch_07/L2-038_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2398084,
+      "sha256": "993dad85ce26f2b1c98a47fe376731cf6be1ca09d2ca583bdc8b167e06ae5056",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Lower behind-hobbit composition. Faces obscured; adult hobbit proportions, scale and room continuity remain final checks."
+    },
+    {
+      "shot_id": "L2-039",
+      "file": "19_batches/LOTR002/batch_07/L2-039_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2515213,
+      "sha256": "2d01d5daa2f1180444678d623817770dc5cb406e77fd5e7058fda28ff29e0d65",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Reflected light on plain gold, closer than hook macro. Avoid redundant timing with other palm shots; no magic writing."
+    },
+    {
+      "shot_id": "L2-042",
+      "file": "19_batches/LOTR002/batch_07/L2-042_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2689025,
+      "sha256": "0aee8bc76fd3b94aa3e3b72fa86301fbf6dcd6a6b29b4f33e745977230bf8acb",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Inhabited village under natural storm cloud, not occupation/invasion or magic darkness; unnamed conceptual location."
+    },
+    {
+      "shot_id": "L2-043",
+      "file": "19_batches/LOTR002/batch_07/L2-043_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2724359,
+      "sha256": "1382a0cf8d0f5f55d48dd06f357cf4fb0b22cfc5832e1d07377125e5a0a69380",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Original unnamed waiting woman with expressive face at closed door. Metaphor only, NOT Gandalf excluding people or documented event."
+    },
+    {
+      "shot_id": "L2-044",
+      "file": "19_batches/LOTR002/batch_07/L2-044_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2697141,
+      "sha256": "8e6055c647590ab63e0d4924ccf86128a26b6aada6a18a308dbabd1bd5fefe76",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Requests/counsel metaphor; corrected short balding head to long grey hair. Faces/staging strongly reuse batch06/034 reference: editorial overlap check needed, not a wholly new canonical meeting."
+    },
+    {
+      "shot_id": "L2-045",
+      "file": "19_batches/LOTR002/batch_07/L2-045_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2540966,
+      "sha256": "636d6dd9aaeda95d4393d2bddcc55d11f053926a076a969aba94fd9d8ceec8ff",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Hand over ordinary belongings, interpretive metaphor only, no literal control event. Hand/object anatomy and placement final QC open."
+    },
+    {
+      "shot_id": "L2-036",
+      "file": "19_batches/LOTR002/batch_07/qa_hold/L2-036_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2932504,
+      "sha256": "e5cd84ce3709d97b8676a4e127199d4c2a6cf1818d3fa9605f66905474df7bec",
+      "status": "SUPERSEDED / QA HOLD / NOT FOR EDIT",
+      "notes": "Overhead angle. Rejected window-like center; corrected to plain open gold band with palm skin visible through hole. Ring size/hand age and cuff continuity final QC open."
+    },
+    {
+      "shot_id": "L2-044",
+      "file": "19_batches/LOTR002/batch_07/qa_hold/L2-044_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2628641,
+      "sha256": "72fed6a70153180ccd6cb18897466bb44e7f8ed71a3867a6fb40d36d4411960b",
+      "status": "SUPERSEDED / QA HOLD / NOT FOR EDIT",
+      "notes": "Requests/counsel metaphor; corrected short balding head to long grey hair. Faces/staging strongly reuse batch06/034 reference: editorial overlap check needed, not a wholly new canonical meeting."
+    }
+  ]
+}
