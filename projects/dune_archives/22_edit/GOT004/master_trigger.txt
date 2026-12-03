@@ -1,1 +1,1 @@
-master 12 2026-12-03T05:32:00Z v6b: 16s hook = 16 images (1/sec) + voiceover 04 + SFX
+master 13 v7: normal-speed voice, selective photo mockups, quiet audiovisual bridge into body

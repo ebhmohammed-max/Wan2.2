@@ -37,5 +37,16 @@ class HookAudioTests(unittest.TestCase):
         self.assertGreater(np.corrcoef(original.ravel(), mix.ravel())[0, 1], .999)
 
 
+class BridgeTests(unittest.TestCase):
+    def test_air_cue_is_quiet_and_has_clean_endpoints(self):
+        spec = importlib.util.spec_from_file_location('finalizer', pathlib.Path(__file__).resolve().parents[1] / 'tools/got004_finalize.py')
+        finalizer = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(finalizer)
+        cue = finalizer.bridge_audio()
+        self.assertEqual(cue.shape, (43200, 2))
+        self.assertLessEqual(float(abs(cue).max()), .01801)
+        self.assertEqual(float(abs(cue[[0, -1]]).max()), 0)
+
+
 if __name__ == '__main__':
     unittest.main()

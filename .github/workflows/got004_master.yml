@@ -40,9 +40,10 @@ jobs:
         run: |
           cd projects/dune_archives
           python tools/got004_maps.py 2>&1 | tail -32 | tee -a 22_edit/GOT004/ci_master_log.txt
-      - name: build SFX-only intro (2s poster + 3s hook text-image)
+      - name: build 16s hook (normal-speed voice + animated photo mockups)
         run: |
           cd projects/dune_archives
+          python -m unittest discover -s tests -p test_got004_intro.py -v
           python tools/got004_intro.py 2>&1 | tail -8 | tee -a 22_edit/GOT004/ci_master_log.txt
           FF=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
           $FF -hide_banner -i /tmp/intro.mp4 2>&1 | grep -E "Duration|Stream" | tee -a 22_edit/GOT004/ci_master_log.txt || true
@@ -53,7 +54,7 @@ jobs:
           python tools/render_v2.py --audio /tmp/mix.wav --out /tmp/GOT004_body.mp4 \
             --res 1920x1080 --crf 19 --abr 320k --workdir /tmp/r1 --jobs 4 2>&1 | tail -8 | tee -a $L
           ls -la /tmp/GOT004_body.mp4 | tee -a $L
-      - name: finalize (prepend SFX-only intro to body)
+      - name: finalize (16s hook + gentle audiovisual bridge + body)
         run: |
           cd projects/dune_archives
           L=22_edit/GOT004/ci_master_log.txt

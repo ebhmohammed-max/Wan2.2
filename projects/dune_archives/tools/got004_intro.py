@@ -22,7 +22,7 @@ W, H, FPS = 1920, 1080, 24
 SR = 48000
 HOOK_DUR = 16.0
 PER_IMG = 1.0          # 1 image per second
-ZOOM_FROM, ZOOM_TO = 1.00, 0.93   # gentle push-in crop window
+BRIDGE_FADE_FRAMES = 10  # fade through black into the body's existing 0.5s fade-in
 
 
 def ease(x):
@@ -85,6 +85,11 @@ def hook_frames():
                 frame = base.crop(((W-cw)/2, (H-ch)/2, (W+cw)/2, (H+ch)/2)).resize((W, H), Image.LANCZOS)
             else:
                 frame = base
+            # Deliberate scene handoff: dissolve through black, not an abrupt cut
+            # into the body renderer's existing fade-up. No extra card or runtime.
+            if shot == 16 and i >= n_per - BRIDGE_FADE_FRAMES:
+                fade = 1 - ease((i - (n_per - BRIDGE_FADE_FRAMES)) / (BRIDGE_FADE_FRAMES - 1))
+                frame = Image.fromarray((np.asarray(frame).astype(np.float32) * fade).astype(np.uint8))
             yield np.asarray(frame)
 
 
