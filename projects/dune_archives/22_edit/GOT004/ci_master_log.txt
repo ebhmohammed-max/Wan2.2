@@ -9,19 +9,19 @@ OK Sovereign 371.565714s sha256(src)=7275fef7af71ec59a9b1c4924d23f9be4769a1f5577
 OK Teller_of_the_Tales 212.375510s sha256(src)=320b37a09fc37ec5962c975563541bee9bcbf1208b0181789248780286f4c1d4 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3
 OK Virtutes_Instrumenti 262.060408s sha256(src)=46e4569b5f515917e5a879f52f1db1a83b5ea912d26f0b67f7779027a39ce670 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Virtutes%20Instrumenti.mp3
 total 50124
-drwxr-xr-x 2 runner runner    4096 Dec  3 06:43 .
-drwxr-xr-x 3 runner runner    4096 Dec  3 06:42 ..
--rw-r--r-- 1 runner runner 5612637 Dec  3 06:42 Angevin.mp3
--rw-r--r-- 1 runner runner 3675882 Dec  3 06:42 Dark_Times.mp3
--rw-r--r-- 1 runner runner 3754763 Dec  3 06:42 Deliberate_Thought.mp3
--rw-r--r-- 1 runner runner 5716097 Dec  3 06:42 Despair_and_Triumph.mp3
--rw-r--r-- 1 runner runner 5300200 Dec  3 06:42 Lost_Frontier.mp3
--rw-r--r-- 1 runner runner 6162131 Dec  3 06:42 Night_Vigil.mp3
--rw-r--r-- 1 runner runner 3989399 Dec  3 06:42 Oppressive_Gloom.mp3
--rw-r--r-- 1 runner runner 7594741 Dec  3 06:43 Sovereign.mp3
--rw-r--r-- 1 runner runner 4249081 Dec  3 06:43 Teller_of_the_Tales.mp3
--rw-r--r-- 1 runner runner 5242723 Dec  3 06:43 Virtutes_Instrumenti.mp3
--rw-r--r-- 1 runner runner    2196 Dec  3 06:43 _fetch_log.txt
+drwxr-xr-x 2 runner runner    4096 Dec  3 07:34 .
+drwxr-xr-x 3 runner runner    4096 Dec  3 07:33 ..
+-rw-r--r-- 1 runner runner 5612637 Dec  3 07:33 Angevin.mp3
+-rw-r--r-- 1 runner runner 3675882 Dec  3 07:33 Dark_Times.mp3
+-rw-r--r-- 1 runner runner 3754763 Dec  3 07:33 Deliberate_Thought.mp3
+-rw-r--r-- 1 runner runner 5716097 Dec  3 07:33 Despair_and_Triumph.mp3
+-rw-r--r-- 1 runner runner 5300200 Dec  3 07:33 Lost_Frontier.mp3
+-rw-r--r-- 1 runner runner 6162131 Dec  3 07:33 Night_Vigil.mp3
+-rw-r--r-- 1 runner runner 3989399 Dec  3 07:33 Oppressive_Gloom.mp3
+-rw-r--r-- 1 runner runner 7594741 Dec  3 07:33 Sovereign.mp3
+-rw-r--r-- 1 runner runner 4249081 Dec  3 07:33 Teller_of_the_Tales.mp3
+-rw-r--r-- 1 runner runner 5242723 Dec  3 07:34 Virtutes_Instrumenti.mp3
+-rw-r--r-- 1 runner runner    2196 Dec  3 07:34 _fetch_log.txt
 c07    script  242 words, matched  239 (99%)
 c08    script  250 words, matched  246 (98%)
 c10    script  284 words, matched  271 (95%)
@@ -62,17 +62,17 @@ K03 GOT004_K03_old_nans_tale.mp4 3.4s
 K04 GOT004_K04_ranger_log.mp4 1.7s
 K05 GOT004_K05_watch_oath.mp4 1.9s
 K06 GOT004_K06_great_houses.mp4 12.0s
-rendering hook 16.0s (16 images, 1/sec, selective photo mockups, original-speed voice) ...
+rendering hook 16.0s (16 images, 1/sec, full-screen backgrounds + separate living creatures, original-speed voice) ...
 wrote /tmp/intro.mp4 frames 384 duration 16.00 s
-  Duration: 00:00:16.00, start: 0.000000, bitrate: 4847 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4648 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+  Duration: 00:00:16.00, start: 0.000000, bitrate: 4861 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4661 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
   Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s (default)
 wrote /tmp/GOT004_body.mp4 shots 212 duration 1261.54
--rw-r--r-- 1 runner runner 822639741 Dec  3 07:10 /tmp/GOT004_body.mp4
+-rw-r--r-- 1 runner runner 822738417 Dec  3 07:58 /tmp/GOT004_body.mp4
 wrote /tmp/GOT004_MASTER_1080p.mp4: fade-through-black + quiet air bridge at 15.50–16.40s
--rw-r--r-- 1 runner runner 833580956 Dec  3 07:10 /tmp/GOT004_MASTER_1080p.mp4
-  Duration: 00:21:17.56, start: 0.000000, bitrate: 5219 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4910 kb/s, 24 fps, 24 tbr, 12288 tbn, start 0.021322 (default)
+-rw-r--r-- 1 runner runner 833707269 Dec  3 07:59 /tmp/GOT004_MASTER_1080p.mp4
+  Duration: 00:21:17.56, start: 0.000000, bitrate: 5220 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4911 kb/s, 24 fps, 24 tbr, 12288 tbn, start 0.021322 (default)
   Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 304 kb/s (default)
     Threshold: -24.8 LUFS
 
@@ -84,9 +84,9 @@ wrote /tmp/GOT004_MASTER_1080p.mp4: fade-through-black + quiet air bridge at 15.
 
   True peak:
     Peak:       -0.8 dBFS
-[out#0/null @ 0x5d3f930b9180] video:0KiB audio:239540KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:21:17.54 bitrate=N/A speed= 307x elapsed=0:00:04.16    
+[out#0/null @ 0x5cb14fa01180] video:0KiB audio:239540KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:21:17.54 bitrate=N/A speed= 291x elapsed=0:00:04.38    
 query: HTTP 200 status=active received=0
-209715200/833580956
-419430400/833580956
-629145600/833580956
+209715200/833707269
+419430400/833707269
+629145600/833707269
