@@ -2,7 +2,7 @@
 
 **Date:** 23 November 2026 (UTC)
 **Script:** `17_scripts/LOTR002_SCRIPT_v0.1.md`
-**Decision:** HOLD FOR PRIMARY-TEXT CHECKS AND OWNER SCRIPT REVIEW.
+**Historical v0.1 review. Current status:** See `LOTR002_VERIFICATION_UPDATE_v0.2.md`. Owner has since accepted v0.1 direction/tone; Ring-refusal primary check progressed. Other primary checks still block recording.
 **Authorization received:** Owner approved the outline direction with “yes go on”; full-script drafting authorized, not images, voiceover or publication.
 
 ## 1. What was actually completed

@@ -1,0 +1,93 @@
+# LOTR002 — Verification update v0.2
+
+Date: 23 November 2026 (UTC)
+
+Current narration: `17_scripts/LOTR002_SCRIPT_v0.2.md`.
+
+**Owner decision:** “Yes go on” after delivery of v0.1 is recorded as acceptance of its direction and tone and permission to continue preparation. It is not evidence verification, image-budget approval, a voice selection or publication authorization.
+
+**Recording decision: HOLD.** There is genuine primary-text progress, but important passages remain inaccessible in the consulted previews. Do not mark the whole script verified.
+
+## 1. Newly checked primary material
+
+### T01 — Fellowship retailer preview
+
+URL: https://litres.com/book/j-r-r-tolkien/the-fellowship-of-the-ring-63156870/read/
+
+The retailer identifies the text as a HarperCollins ebook; the copyright/edition information was read in returned chunk 0. Source ISBN 9780261102927; ebook ISBN 9780007322497; March 2009 ebook edition; displayed version 2020-03-23, based on the 2004 reset. These are the preview's declared edition details, not a separate license audit.
+
+Returned chunks actually read: 0, 20, 22, 23 and 24. Relevant primary passages are in Book I, ch. 2 “The Shadow of the Past,” especially chunks 22–23. Chunk numbers are retrieval aids, not print page numbers or permanent edition locators. The identifying textual situations below are the durable locators.
+
+| Claim | Relevant passage / context | Disposition |
+|---|---|---|
+| C06: Frodo offers the Ring; Gandalf refuses and identifies pity/desire to do good as the temptation | After discussion of the Ring's destruction and Frodo's question about why he was chosen, before Gandalf opens the window and promises help | PRIMARY PASSAGE CHECKED in retailer preview. Supports hook and section II; not proof of all later scenes. |
+| C06 subclaim: the Ring would gain power over Gandalf | Same refusal paragraph | PRIMARY PASSAGE CHECKED. Draft accurately presents danger to Gandalf, not just danger from him. |
+| C29 (new): Gandalf admits frightening Gollum to obtain his history | Gandalf's account of questioning Gollum, earlier in the same chapter | PRIMARY PASSAGE CHECKED, chunk 22. Added a short counterexample in section III of v0.2. |
+| Support for limited knowledge, not omniscience | Gandalf admits a mistaken judgment about abandoning the search; later discussion of the road also admits uncertainty | PRIMARY PASSAGE CHECKED for those admissions only. Does not verify the separate Last Debate strategy. |
+
+Short wording anchors, kept minimal for internal checking: the refusal names “pity for weakness” and “the desire of strength to do good”; the questioning account says “I put the fear of fire on him.” These are not proposed narration quotations. All new narration is paraphrased and analytical.
+
+**C29 `[B]` definition:** Gandalf reports using fear when questioning Gollum to obtain information. Source: Fellowship, Book I, ch. 2, questioning account before the discussion of Gollum's travels. The script does not invent a physical torture scene or call the decision automatically justified. Its significance for the help/domination distinction is our interpretation.
+
+### T02 — Return retailer preview and its limits
+
+URL: https://litres.com/book/j-r-r-tolkien/the-return-of-the-king-63128755/read/
+
+Declared source ISBN 9780261103597; ebook ISBN 9780007322558; March 2009 ebook edition, displayed version 2020-03-23. Copyright metadata and synopsis in chunk 0 were read; chunks 2, 3, 4 and 5 were also read.
+
+- The synopsis corroborates Gandalf's return, healing Théoden, Saruman's refusal to repent and staff-breaking. This is a synopsis within the book edition, not a check of the detailed scenes.
+- The preview's chapter 1 material reaches the approach to Denethor's chamber, then jumps to chapter 2. It does **not** expose the stewardship exchange we need.
+- Therefore C17 is **not upgraded** to primary-checked. The preview's existence does not prove every part of a chapter is available.
+- The other consulted chunks concern arrival in Gondor and the Grey Company, not the later siege or Shire chapters. They do not clear those claims.
+
+### T03 — Unfinished Tales preview and its limits
+
+URL: https://litres.com/book/dzhon-ronald-ruel-tolkin/unfinished-tales-63128825/read/
+
+Declared source ISBN 9780261103627; ebook ISBN 9780007322572; March 2009 ebook edition, displayed version 2014-12-08. Returned chunks 0 and 11 were read.
+
+The visible sample ends during First Age material; it does not reach Part Four, “The Istari.” Contents and introductory discussion do not verify the commission passage. C01–C04 remain open where dependent on this text. No attempt was made to bypass the sample boundary or purchase/access an account.
+
+## 2. What changed in the script
+
+`LOTR002_SCRIPT_v0.2.md` preserves v0.1 and adds 49 narration words in section III acknowledging Gandalf's interrogation of Gollum. This is warranted counterevidence, not an unrelated Gollum subplot.
+
+Narration-only total: **2,583 words**, counted with the same token rule as v0.1, excluding headings and metadata.
+
+- At 130 words/min: approximately 19:52.
+- At 140 words/min: approximately 18:27.
+- At 150 words/min: approximately 17:13.
+
+No fixed runtime or audio has been created. Do not slow narration to fit a target.
+
+## 3. Remaining primary-source access request
+
+Relevant excerpts with enough surrounding context and an edition identifier are sufficient; full-book uploads are not necessary. Prioritize these four groups:
+
+1. **Mission:** Return, Appendix B, opening account of the Third Age introducing the Wizards; Unfinished Tales, Part Four, “The Istari,” embodiment/commission passages.
+2. **Central tests:** Fellowship, Book II, ch. 2, Gandalf's reported conversation with Saruman; ch. 5, final bridge sequence. Two Towers, Book III, ch. 5, return account; ch. 6, Théoden's recovery; ch. 10, conditional offer through Saruman's dismissal/staff-breaking.
+3. **Gondor:** Return, Book V, ch. 1, Gandalf/Denethor stewardship exchange; ch. 4, Gandalf's defense role and gate encounter; ch. 7, Faramir rescue; ch. 9, proposed strategy in The Last Debate.
+4. **Ending:** Return, Book VI, ch. 7, Gandalf's parting from the hobbits; ch. 8, their distinct roles and Frodo's mercy toward Saruman; ch. 9 only if needed for the continuing-wounds context beyond ch. 7.
+
+The owner may attach legitimately accessible relevant excerpts/photos/scans or identify an accessible licensed source. No credentials are requested. Do not obtain whole books from uncertain download mirrors merely because search returns them.
+
+Letter 156 remains omitted and is not a blocker for the present wording. The Ring-refusal passage is now checked and need not be requested again.
+
+## 4. Other preparation and limits
+
+A provisional 200-shot visual manifest and a readable visual plan were prepared, with all assets marked NOT GENERATED. These are planning deliverables, not evidence that generation is approved.
+
+A script-heading inventory of local DUN001, DUN003, GOT001–GOT004 and LOTR001 was inspected. DUN003's warning about a savior/ruler is a thematic neighbor; LOTR002 must remain focused on the boundaries of an emissary's mission, not repeat a generic warning that powerful saviors are bad. Heading inspection is **not** a full-script similarity audit, actual published-channel catalog review, or monetization assessment.
+
+## 5. Gates
+
+- [x] Owner accepted v0.1 direction/tone.
+- [x] Ring-refusal primary passage checked in a publisher-attributed retailer preview.
+- [x] Counterevidence from the same chapter added, with source and scope recorded.
+- [x] Proposed image manifest prepared without generating assets.
+- [ ] Remaining selected primary passages checked.
+- [ ] v0.2 addition accepted / final wording locked.
+- [ ] Proposed 200-image scope approved, or revised.
+- [ ] Character references and first image batch approved after the source gate.
+- [ ] Voice selected and narration authorized after script/source clearance.
+- [ ] Rights, disclosure, broader catalog review and final-export QC completed at their appropriate stages.

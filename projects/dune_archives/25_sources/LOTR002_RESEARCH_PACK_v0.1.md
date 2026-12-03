@@ -2,7 +2,7 @@
 
 **Working title:** Why Gandalf Was Sent to Help—Not Rule
 **Research date:** 23 November 2026 (UTC)
-**Stage:** Research and outline only. No approved final script, images, voiceover or video.
+**Stage:** Research dossier with continuation updates. Owner accepted v0.1 script direction/tone; final evidence clearance and asset/voice scope remain open. Current evidence status: `LOTR002_VERIFICATION_UPDATE_v0.2.md`.
 **Companion:** `17_scripts/LOTR002_OUTLINE_v0.1.md`
 
 ## 1. Research question and provisional answer
@@ -38,7 +38,7 @@ Follow `worlds/middle_earth/MIDDLE_EARTH_CANON_POLICY.md`:
 - `INTERPRETATION`: Argument derived from evidence; identify it as analysis, not an explicit narrator statement from a book.
 - `EXCLUDE / HOLD`: Attractive but misleading, unnecessary or insufficiently supported.
 
-No complete authorized copies of the novels or Unfinished Tales were opened during this research. No print page numbers or edition-specific positions have been fabricated. Chapter/book locators below are research targets. Search-result excerpts, wiki summaries and reproduced quotations are not equivalent to consulting the primary edition.
+At the initial research stage, no complete authorized copies of the novels or Unfinished Tales were opened. A later retailer preview check of selected passages is documented in `LOTR002_VERIFICATION_UPDATE_v0.2.md`; it does not clear unavailable scenes. No print page numbers or edition-specific positions have been fabricated. Chapter/book locators below are research targets. Search-result excerpts, wiki summaries and reproduced quotations are not equivalent to consulting the primary edition.
 
 ### Public-facing naming rule
 
@@ -75,7 +75,7 @@ Additional secondary passage locators consulted: Ring refusal and the reported I
 | C03 | Restrictions concern matching Sauron's power and domination by force/fear | `[B]` same Appendix B passage | WEB-CORROBORATED; preserve both elements; no claim that domination is the only limit. |
 | C04 | Embodiment involves genuine vulnerability, not a harmless disguise | `[B]` UT “The Istari”; `[L]` Letter 156 | WEB-CORROBORATED; distinguish bodily limitation from forbidden behavior; no percentage-of-power claims. |
 | C05 | Wizards' powers are directed toward encouraging others' own capacities | `[L]` P01, final Wizards footnote | PRIMARY-CHECKED. Brief paraphrase is supportable, but letter provenance remains explicit. |
-| C06 | Gandalf fears the Ring's route through his desire to help | `[B]` Fellowship, Book I, ch. 2 “The Shadow of the Past” | Quoted passage located through secondary result. BOOK CHECK OPEN; avoid verbatim VO until checked. |
+| C06 | Gandalf fears the Ring's route through his desire to help | `[B]` Fellowship, Book I, ch. 2 “The Shadow of the Past” | PRIMARY PASSAGE CHECKED in publisher-attributed retailer preview, Fellowship I.2 (v0.2 update). Applies to refusal/pity/Ring gaining power over him, not other chapters. |
 | C07 | A Ring-using Gandalf's victory would not be an uncomplicated rescue | `[L]` P02, final Gandalf/Ring paragraphs | PRIMARY-CHECKED; hypothetical only. Do not say he certainly could defeat Sauron unaided. |
 | C08 | Saruman proposes managing events through superior knowledge and power | `[B]` Fellowship, Book II, ch. 2 “The Council of Elrond” | WEB-CORROBORATED; check Gandalf's reported dialogue. Do not silently convert the reported account into omniscient narration. |
 | C09 | Gandalf rejects Saruman's proposed course | `[B]` same chapter | WEB-CORROBORATED, S09; BOOK CHECK OPEN. Keep this scene focused on the ethical alternative, not a Saruman biography. |
@@ -97,7 +97,7 @@ Additional secondary passage locators consulted: Ring refusal and the reported I
 | C25 | Narya supports courage, not proof of mind-control or ownership of fire magic | `[B]` Appendix B closing account / UT “The Istari” | OPTIONAL; source check OPEN. Omit if it adds lore without improving the argument. Do not identify the Secret Fire with Narya. |
 | C26 | His policy is not pacifism, refusal of all command, or indifference | `[I]` C10, C16, C18, C19 compared with C02/C03/C05 | INTERPRETATION; the central conclusion must preserve counterevidence and limits. |
 
-**Status summary:** Two ledger claims have directly consulted primary evidence on official pages (C05, C07). Most narrative claims remain book-passage checks, not fully verified final-script facts. This is a usable research dossier, not a 26-of-26 PASS certificate.
+**Initial v0.1 status summary (historical; see v0.2 update):** Two ledger claims have directly consulted primary evidence on official pages (C05, C07). Most narrative claims remain book-passage checks, not fully verified final-script facts. This is a usable research dossier, not a 26-of-26 PASS certificate.
 
 ## 5. Red-team the thesis
 
@@ -160,3 +160,9 @@ No user credentials, new subscriptions, image generation, speech generation, vid
 The owner approved the direction with “yes go on.” The full editorial draft now exists at `17_scripts/LOTR002_SCRIPT_v0.1.md`; see `25_sources/LOTR002_SCRIPT_REVIEW_v0.1.md` for additional consulted sources, C27–C28, section-to-claim mapping, word count and remaining gates.
 
 No primary-book status has been upgraded. The draft omits C07's optional letter hypothetical, C13–C14's precise Letter 156 explanation, C22's coronation bridge and C25's Narya tangent. Their source notes remain in this dossier for traceability, not as additional narrated claims. Outline approval authorized writing only; recording, assets and publication remain unapproved.
+
+## 10. Primary-preview and visual-planning update
+
+See `LOTR002_VERIFICATION_UPDATE_v0.2.md`: C06 was checked against Fellowship I.2 in a publisher-attributed retailer preview. New C29, Gandalf's reported use of fear while questioning Gollum in the same chapter, was also checked and added to script v0.2 as counterevidence. No other detailed scene was upgraded based on the previews. Appendix B, UT commission and selected later chapters remain blocked for primary checking.
+
+Current narration: `17_scripts/LOTR002_SCRIPT_v0.2.md` (2,583 words). Planning deliverables: `18_storyboards/LOTR002/LOTR002_VISUAL_PLAN_v0.1.md` and its 200-row shot manifest. No assets have been generated; budget approval and source-access request are explicit.

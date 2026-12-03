@@ -1,0 +1,93 @@
+# LOTR002 — Visual plan for approval v0.1
+
+Date: 23 November 2026 (UTC)
+
+**Episode:** Why Gandalf Was Sent to Help—Not Rule
+
+**Current script:** `17_scripts/LOTR002_SCRIPT_v0.2.md`
+
+**Status:** PLANNING ONLY. No images, voices, music, video or uploads generated. Remaining primary-source checks block scene production and recording. The owner accepted v0.1's story direction; this proposed budget is not yet approved.
+
+## Recommendation
+
+**Propose 200 distinct images for a roughly 18–20-minute cut**, subject to the actual natural voice read. Generate and review in batches of at most 10, never as one uncontrolled bulk run. The project framing/likeness policy applies to every image, including prototypes.
+
+At 18 minutes this provides about 11.1 images/minute; at 20 minutes, 10.0. This meets the working visual-density objective without importing GOT004's one-image-per-second opening. If the eventual cut exceeds 20 minutes, return for approval of up to 20 additional purposeful shots rather than reuse images to pretend the unique-image target was met. The earlier 22-minute upper estimate is not a requirement to stretch this script.
+
+The 200-row companion `LOTR002_SHOT_MANIFEST_v0.1.csv` assigns each proposed composition a section, a narrative beat, evidence IDs and a motion intent. These are planning descriptions, **not final generation prompts** or 200 approved purchases. Exact cue points and durations must follow the actual narration; no fake frame-accurate timeline is claimed.
+
+## Allocation
+
+| Section | Proposed images | Editorial purpose |
+|---|---:|---|
+| H — The rescue he refuses | 10 | Ring offer/refusal, then the forceful counterexamples the essay must explain |
+| I — A mission, not a throne | 25 | Emissary, counsel, genuine vulnerability and active help |
+| II — The temptation to do good | 25 | Desire to help versus the danger of mastery; clearly illustrative conceptual imagery |
+| III — Saruman's reasonable argument | 20 | Reported proposal and Gandalf's own uncomfortable counterexample |
+| IV — The bridge | 25 | Spatially clear protection, cost and the company continuing without him |
+| V — The White and the broken staff | 35 | Return, Théoden's initiative and the difficult Orthanc judgment |
+| VI — Responsibility without the realm | 30 | Political care, city defense, Faramir, interrupted gate encounter and risky strategy |
+| VII — The road he does not take | 30 | Departure, different hobbit contributions, mercy, wounds and completed argument |
+| **Total** | **200** | No title/context-card allocation |
+
+Allocation can move between sections after the read, while the approved total remains a cap. Do not fill an unusually short narration beat with five gratuitous angle changes just because the planning manifest groups shots in fives.
+
+## Opening and transition
+
+- Approximately 40–50 seconds, depending on natural delivery—not a fixed 16-second hook.
+- Begin in the Ring-offer situation with hands, scale and reaction. No context card before the story.
+- Promise the bridge, Saruman and the city through relevant glimpses, not unrelated shocks.
+- Transition from the refused Ring to the road/emissary context through the narration's question about his job. Let room ambience resolve into exterior atmosphere. Exact sound design waits for audio planning.
+- No actor-face reveal, invented dialogue or suggestion that Gandalf secretly could end the war instantly.
+
+## Character continuity sheet to establish before batch 1
+
+Existing `MIDDLE_EARTH_BOOK_LOOKS.md` is mainly LOTR001-focused. It does not provide a complete verified LOTR002 wardrobe/character sheet. Do not copy in film designs to fill that gap.
+
+| Subject | Planning constraint |
+|---|---|
+| Gandalf Grey/White | Same underlying identity, with source-checked wardrobe differences. Rear, over-shoulder, hands or small-in-frame compositions; do not use a frontal actor-like face. No portrait hero shot just to prove continuity. |
+| Frodo/Sam/Merry/Pippin | Different clothing/props/height relationships only after book-detail checks. Bare feet and general hobbit traits per existing reference; faces distant or obscured. Not four clones and not film cast. |
+| Saruman | Maintain consistency between Isengard's proposal, Orthanc and the diminished figure in the Shire. The script identifies a black staff at Orthanc; verify its appearance before generation. Don't depict the Ring in his possession. |
+| Théoden/Denethor | Distinct book-based rulers, neither cast likeness. Théoden's recovery is not the film exorcism; Denethor does not become a caricature used to make every Gandalf intervention unquestionable. |
+| Gollum | Distant neutral interrogation composition; no copied performance-design face, inflicted injury, literal flames threatening him or invented torture apparatus. Primary text supports fear, not our invention of physical acts. |
+| Balrog | Scale and threat in shadow/fire. No definitive anatomy claim about physical wings; no copied film monster silhouette. |
+| Witch-king | No completed duel, no breaking Gandalf's staff, no invented victory. His scene's function is the interruption by Rohan. |
+
+Independent details such as cuts, stitching, furniture placement and lighting are **our design**, not canon. Source-check any salient identifying item before adopting it as a continuity anchor.
+
+## Visual language
+
+- Photoreal cinematic imagery, not painterly treatments.
+- Original full-screen backgrounds; no photo/desk mockups, frames, artificial foreground creature overlays or template composites.
+- No visible text, letters or watermark inside generated imagery. No arch/column compositions; choose open landscapes, framed thresholds or crops that exclude those elements, rather than claiming the books' architecture lacks them.
+- No title/context cards. Editorial headings in the script do not mandate a graphic break.
+- Localized animation can clarify a meaningful event: a figure turning, a gate opening, cloth moving, a staff fragment falling, riders emerging. Generate the base image first, animate with code only after approval.
+- Do not move everything at once or apply a constant zoom to every still. Establishing drift only where it earns its place; locked frames are valid.
+- No map is needed for the current argument. If one is later approved, generate its base first; fully code-drawn maps remain prohibited.
+- No graphic harm. Faramir's rescue can be shown through urgent approach, a threshold and being carried to help; no burning people, explicit injuries or threatening fire contact.
+
+## Keep interpretation visibly distinct
+
+Several manifest descriptions are marked “conceptual.” They visualize an analytical point, not an event the books document. Examples include an unclaimed seat, a closed door between a leader and listeners, or ordinary requests surrounding a counselor.
+
+Do not turn these into invented historical scenes in Valinor, a secret council that dictates Gandalf's rules, or a literal future where he possesses the Ring. Use existing settings, ordinary visual details and narration cues rather than fabricated meetings. Each conceptual shot must add meaning; cut it if it is merely generic atmosphere or repeats the same idea.
+
+The last Ring images are explicitly a **flashback to the opening**, not the Ring existing again after its destruction. Match the visual setting so chronology cannot be misunderstood.
+
+## Quality gates and staged start
+
+1. Finish source checks for the scenes retained in the final script; record evidence without claiming copyright clearance.
+2. Owner approves the 200-image scope or a revised budget.
+3. Establish book-based character and environment anchors; obtain approval before expanding a look across the episode.
+4. First proposed batch: **L2-001–L2-010**, five offer/refusal compositions and five relevant counterexample/transition compositions. At most 10 images; no voice generation in this batch.
+5. Review relevance, framing, hand/object accuracy, actor/design drift and continuity. Revise selected images as needed before proceeding.
+6. Continue scene batches; preserve asset provenance/status separately from the planning manifest.
+7. Approve voice and natural read only once the recording gate is clear. No automatic reuse of an old voice ID or unregistered voice.
+8. Build the actual timeline to the read, then perform audiovisual/rights/disclosure/final-export review. A render completing is not editorial or policy approval.
+
+## Decision needed
+
+**Recommended visual scope: 200 images, first 10 reviewed before continuation, no rapid-cut 16-second hook.**
+
+The source-access request is in `25_sources/LOTR002_VERIFICATION_UPDATE_v0.2.md`, section 3. Relevant excerpts with edition details are sufficient; the Ring-refusal passage no longer needs to be supplied. Until those remaining checks are possible, the manifest is ready for review but not production-cleared.
