@@ -29,3 +29,7 @@ Ten image calls: one failed generation, nine successful outputs; six selected ca
 **200 planned IDs; 15 distinct IDs now have candidates.** Two replacements plus four new IDs in this round, not six new IDs. No narration, motion, final video or publication. Source, likeness/rights, continuity and final-quality gates remain independent and open.
 
 Next: resolve arrival continuity during review and develop remaining hook IDs L2-006–009 and the subsequent mission section, without prematurely clearing their source gates.
+
+## Subsequent targeted repair
+
+Batch 05 supplies new review candidates for L2-006 (architectural remnants removed) and L2-011 (grey hair/blue hat restored). See `19_batches/LOTR002/batch_05/REVIEW.md` from project root. The prior files are not promoted; current manifest points to batch 05. Only those specific visual issues were addressed, not passage verification or complete sequence continuity.

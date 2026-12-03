@@ -38,3 +38,7 @@ L2-007 remains ungenerated. Its “black staff held at Orthanc rail” shorthand
 - No narration, motion, final video or publication. Primary-source, likeness/rights, continuity and final-export checks remain separate.
 
 Next: repair L2-006, clarify L2-007 prop/blocking, address arrival continuity, then continue remaining mission-section images.
+
+## Subsequent targeted repair
+
+Batch 05 supplies new review candidates for L2-006 (architectural remnants removed) and L2-011 (grey hair/blue hat restored). See `19_batches/LOTR002/batch_05/REVIEW.md` from project root. The prior files are not promoted; current manifest points to batch 05. Only those specific visual issues were addressed, not passage verification or complete sequence continuity.
