@@ -95,3 +95,13 @@ A script-heading inventory of local DUN001, DUN003, GOT001–GOT004 and LOTR001 
 ## Opening asset continuation
 
 After the owner's next “yes go on,” three C06 opening images were generated as a limited, source-checked first-look batch (`19_batches/LOTR002/batch_01/`). This narrows the earlier blanket no-assets hold for that scene only; it does not clear other scenes or recording. Four image calls included one correction, yielding three retained images pending owner approval. See the visual plan and generation log. Remaining primary-text requests are unchanged.
+
+## Additional preview check and batch expansion
+
+After the owner accepted the opening look with “go on,” the first batch expanded to ten retained images. Five new conceptual mission images use C05's encouragement/unity context; this does not clear the distinct Appendix B/UT wording in C01–C04. The official Waldman letter's relevant final chunk was re-read in this continuation.
+
+The Return retailer preview was additionally read at chunks **12–16 and 21**. A primary narrative passage now checks **C20**: Return, Book V, ch. 4, concluding gate confrontation, immediately before ch. 5 “The Ride of the Rohirrim.” Gandalf waits on Shadowfax, confronts the mounted Lord of the Nazgûl, and the scene ends with the horns announcing Rohan. The script's interrupted-confrontation description is supported; it is not a completed duel or a measured power contest. No exact dialogue has been added to narration.
+
+**C18 stays partly open:** chunk 12 checks the earlier outdoor rescue of Faramir and his companions from the Nazgûl, not the detailed emergency direction of the city's defenders. The preview skips some intervening narrative, so opening the preview is not enough to verify the whole chapter. **C19 stays open:** the rescue from the pyre in ch. 7 is a different event from the outdoor rescue in ch. 4; do not conflate them. Ch. 9 strategy, ch. 1 stewardship exchange, Appendix B and the Shire scenes remain unverified in primary text as previously recorded. Chunk 21 ends the available sample during the Pelennor chapter; no access boundary was bypassed.
+
+Primary-passage progress in the narrated claims is now C06, C29 and C20, with C05 primary letter context supporting conceptual visuals. This is not whole-script clearance. Seven new images await owner review, and recording remains HOLD.

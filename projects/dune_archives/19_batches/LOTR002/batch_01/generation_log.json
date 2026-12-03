@@ -1,10 +1,10 @@
 {
   "episode": "LOTR002",
   "date": "2026-11-23",
-  "scope_approval": "Owner replied yes go on to 200-image scope; individual image acceptance pending",
-  "source_gate": "Only checked Ring-offer/refusal scene started; other scene checks and recording remain HOLD",
-  "image_tool_calls_this_turn": 4,
-  "retained_images": 3,
+  "scope_approval": "200-image scope accepted; initial three-image look accepted by subsequent go on. Seven new images awaiting review.",
+  "source_gate": "C06 opening and C05-supported conceptual mission imagery only. Detailed unresolved scene checks and recording remain HOLD.",
+  "image_tool_calls_this_turn": 9,
+  "retained_images": 10,
   "assets": [
     {
       "shot_id": "L2-001",
@@ -13,10 +13,24 @@
       "height": 941,
       "bytes": 2805998,
       "sha256": "edeb82d9d7a15d463889256b98a467fd35e59e85c1b9ddce75417a4b464a638a",
-      "status": "GENERATED / OWNER REVIEW PENDING",
+      "status": "INITIAL LOOK ACCEPTED / FINAL EDIT QC OPEN",
       "claim": "C06; primary passage checked in retailer preview",
       "design_status": "Independent visualization; room, furniture, costume fabric and blocking are design choices",
       "reference": "none"
+    },
+    {
+      "shot_id": "L2-002",
+      "file": "19_batches/LOTR002/batch_01/L2-002.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2421258,
+      "sha256": "e2f7959b4c89a05df3bdfbf6b481cef9ded7e946473ac2e31fd0d71c31301152",
+      "status": "GENERATED / OWNER REVIEW PENDING",
+      "claim": "C06 checked refusal",
+      "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
+      "references": [
+        "L2-001.png"
+      ]
     },
     {
       "shot_id": "L2-003",
@@ -25,10 +39,10 @@
       "height": 768,
       "bytes": 1962978,
       "sha256": "5b1ade27795c30d77241c8b8e9ccf63b88c63d719a3ac99c682ef2ceeac7feeb",
-      "status": "GENERATED / OWNER REVIEW PENDING",
+      "status": "INITIAL LOOK ACCEPTED / FINAL EDIT QC OPEN",
       "claim": "C06; primary passage checked in retailer preview",
       "design_status": "Independent visualization; room, furniture, costume fabric and blocking are design choices",
-      "reference": "L2-001.png; L2-004 subsequently corrected using its own first result"
+      "reference": "L2-001.png"
     },
     {
       "shot_id": "L2-004",
@@ -37,22 +51,117 @@
       "height": 768,
       "bytes": 2367728,
       "sha256": "e0c0a0a73995f3533297bb0572972cc3d77b63231325f31573a80f0df7f4bd93",
-      "status": "GENERATED / OWNER REVIEW PENDING",
+      "status": "INITIAL LOOK ACCEPTED / FINAL EDIT QC OPEN",
       "claim": "C06; primary passage checked in retailer preview",
       "design_status": "Independent visualization; room, furniture, costume fabric and blocking are design choices",
       "reference": "L2-001.png; L2-004 subsequently corrected using its own first result"
+    },
+    {
+      "shot_id": "L2-005",
+      "file": "19_batches/LOTR002/batch_01/L2-005.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2841109,
+      "sha256": "7f99ddf2cdccab5b560afc6b1b86c2d4f9afebef08b9e9eeb92a0b45807f4d56",
+      "status": "GENERATED / OWNER REVIEW PENDING",
+      "claim": "C06 checked refusal",
+      "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
+      "references": [
+        "L2-001.png"
+      ]
+    },
+    {
+      "shot_id": "L2-016",
+      "file": "19_batches/LOTR002/batch_01/L2-016.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3464275,
+      "sha256": "d37522637670be3fe0b7b882b4a816edc9f2c4b25f771389a2acaff8c98f75c5",
+      "status": "GENERATED / OWNER REVIEW PENDING",
+      "claim": "C05 primary letter context; illustrative not historical scene",
+      "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
+      "references": []
+    },
+    {
+      "shot_id": "L2-017",
+      "file": "19_batches/LOTR002/batch_01/L2-017.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2448699,
+      "sha256": "005dc7c57228eb6174326bc9a7b6fab4d2d6341b46573e55e6096beea353ea12",
+      "status": "GENERATED / OWNER REVIEW PENDING",
+      "claim": "C05 primary letter context; illustrative not historical scene",
+      "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
+      "references": [
+        "L2-016.png"
+      ]
+    },
+    {
+      "shot_id": "L2-018",
+      "file": "19_batches/LOTR002/batch_01/L2-018.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2451725,
+      "sha256": "42f5961064656ef7c2fabd9348a1be4f78b48ddc3a5fc59602c2e33f36f0e373",
+      "status": "GENERATED / OWNER REVIEW PENDING",
+      "claim": "C05 primary letter context; illustrative not historical scene",
+      "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
+      "references": [
+        "L2-016.png",
+        "own initial image for correction"
+      ]
+    },
+    {
+      "shot_id": "L2-019",
+      "file": "19_batches/LOTR002/batch_01/L2-019.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3821848,
+      "sha256": "5a400612dc12f2088d52744d674a62652340b4e68c6db0b9e87ea02edd107810",
+      "status": "GENERATED / OWNER REVIEW PENDING",
+      "claim": "C05 primary letter context; illustrative not historical scene",
+      "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
+      "references": []
+    },
+    {
+      "shot_id": "L2-020",
+      "file": "19_batches/LOTR002/batch_01/L2-020.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2682413,
+      "sha256": "a1867e5179799505506d8502aa9a61cc764e9b1284a03bf7151783d195db12f6",
+      "status": "GENERATED / OWNER REVIEW PENDING",
+      "claim": "C05 primary letter context; illustrative not historical scene",
+      "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
+      "references": [
+        "L2-004.png",
+        "L2-016.png",
+        "own initial image for correction"
+      ]
     }
   ],
   "generation_intent_summaries": {
     "L2-001": "Single plain gold ring in small adult hobbit palm; grey robe behind; no faces; photoreal 16:9; original hearth-lit room",
     "L2-003": "Same design reference; grey-robed figure retracts hand without accepting Ring; faces excluded",
-    "L2-004": "Wide room, small adult hobbit offers Ring to seated wanderer; corrected visible profile and scale; backs of heads"
+    "L2-004": "Wide room, small adult hobbit offers Ring to seated wanderer; corrected visible profile and scale; backs of heads",
+    "L2-002": "Close view, offered Ring and larger hand held back",
+    "L2-005": "High-angle view of Ring remaining in hobbit palm",
+    "L2-016": "Valley with dispersed ordinary communities",
+    "L2-017": "Ordinary messenger reaching settlement",
+    "L2-018": "Two groups traveling toward shared destination; corrected to obscure faces",
+    "L2-019": "Different practical travel packs side by side",
+    "L2-020": "Outdoor reciprocal counsel, corrected to remove counselor facial profile"
   },
   "qc_notes": [
     "Images opened for visual review. No formal rights or actor-similarity certification claimed.",
     "Initial L2-004 showed facial profile; corrected before owner review to hide it and reduce hobbit scale.",
     "Intent summaries are not verbatim prompt transcripts.",
     "No motion, voice, render, uploads or publication performed.",
-    "No image is marked owner approved."
-  ]
+    "Continuation: 7 new images plus 2 corrections, 9 image calls; opened all new retained files for visual review.",
+    "L2-018 correction changed facing poses to rear-facing travel; manifest composition updated accordingly.",
+    "L2-020 corrected to hide counselor profile. Generic listeners remain soft-focus; final likeness review still applies.",
+    "Initial look accepted by owner; seven new images are not yet owner approved.",
+    "No final resolution conversion, animation or audiovisual QC performed."
+  ],
+  "image_tool_calls_total": 13
 }

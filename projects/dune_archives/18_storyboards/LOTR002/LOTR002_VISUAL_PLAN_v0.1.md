@@ -97,3 +97,9 @@ The source-access request is in `25_sources/LOTR002_VERIFICATION_UPDATE_v0.2.md`
 Three retained opening candidates are in `19_batches/LOTR002/batch_01/`: `L2-001.png` (offer detail), `L2-003.png` (withdrawal), `L2-004.png` (wide relationship/scale). Review these as the initial look before more images are made. Four image-tool calls included one correction to the wide shot; only three assets count toward the 200-shot plan. No old shot was reused as a new image.
 
 The generation log records reference lineage, dimensions, hashes, design limits and review status. Source checking established the offer/refusal, not the invented room geometry or every visual detail. This first-look stage deliberately stops before the unchecked bridge/Orthanc/Gondor scenes in the original proposed ten-shot batch.
+
+## Batch 01 expanded after look acceptance
+
+The owner's “go on” accepted the initial look. Added seven images, bringing the retained total to **10 / 200**: L2-002 and L2-005 finish the checked Ring-offer compositions; L2-016–L2-020 illustrate the encouragement/cooperation theme supported by primary-checked C05. These five are conceptual visuals, not newly verified named locations or meetings. Their manifest source IDs now say C05 rather than implying the unchecked C02 passage was cleared.
+
+L2-018 was restaged as rear-facing travelers toward a shared destination to avoid unnecessary facial resemblance. L2-020 was corrected to obscure the counselor's profile. See `19_batches/LOTR002/batch_01/REVIEW.md` and the generation log. Seven new images remain pending owner review; initial style acceptance does not replace final edit/rights QC. Nine image calls in this continuation included two corrections, yielding seven new retained files. No audio or animation has been produced.
