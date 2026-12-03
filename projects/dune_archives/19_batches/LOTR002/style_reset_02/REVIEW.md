@@ -29,3 +29,7 @@ This round used the full standing allowance of ten image calls: eight initial at
 - Distinct planned shot IDs with generated candidates: **11 / 200**, unchanged by these replacements.
 - Next: repair the two held shots before expanding into additional scenes.
 - Voiceover, motion and final video have not been made; independent source, rights and final-quality gates remain open.
+
+## Subsequent repair status
+
+Round 03 supplies native-resolution L2-003 and an improved-scale/open-palm L2-004 as new review candidates. See `../style_reset_03/REVIEW.md`. The two files in this round remain historical proof/held attempts and are not promoted. Current manifest paths point to round 03; final QC remains open.

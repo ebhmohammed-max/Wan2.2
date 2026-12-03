@@ -113,3 +113,7 @@ Existing ten candidates are preserved on STYLE HOLD. The reset makes two replace
 ## Replacement round after style acceptance
 
 The restored three-sample direction was accepted with “go on.” See `19_batches/LOTR002/style_reset_02/REVIEW.md` for the eight legacy replacements. Six are visual-review candidates; L2-003 needs a native-resolution face-safe replacement and L2-004 needs scale/pose correction. Neither hold is cleared by style acceptance. No new shot IDs or scope increase in this round; remaining source and recording holds are unchanged.
+
+## Round 03 — repaired candidates and limited expansion
+
+Owner authorized continuation. `19_batches/LOTR002/style_reset_03/REVIEW.md` records native-resolution L2-003 and improved-scale/open-palm L2-004 candidates replacing the prior holds. These are ready for review, not final-approved. Four new conceptual journey/arrival candidates cover L2-010–013. Boat/hair/hat continuity remains open; do not present arrival inserts as a verified continuous historical event. Manifest now contains 200 planned IDs and 15 distinct IDs with candidate paths. Ten image calls included one failure and three QA exclusions. All source, rights, continuity and final-edit gates remain independent; no VO or video made. Earlier 11-ID and two-current-hold descriptions above are historical snapshots superseded by this update.

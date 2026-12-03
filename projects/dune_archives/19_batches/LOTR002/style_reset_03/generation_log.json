@@ -1,0 +1,150 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner yes go on: repair two holds, continue staged image production in accepted cinematic direction. Not blanket final approval.",
+  "image_tool_calls": 10,
+  "calls_in_order": [
+    {
+      "shot": "L2-003",
+      "attempt": "v3 initial",
+      "result": "generation failed; no file"
+    },
+    {
+      "shot": "L2-004",
+      "attempt": "v3",
+      "result": "scale/profile/rounded shelf fail; QA hold"
+    },
+    {
+      "shot": "L2-003",
+      "attempt": "v3 retry",
+      "result": "native-resolution face-free review candidate"
+    },
+    {
+      "shot": "L2-004",
+      "attempt": "v4 edit",
+      "result": "scale unchanged; QA hold"
+    },
+    {
+      "shot": "L2-004",
+      "attempt": "v5 fresh",
+      "result": "clearer small-figure scale and open-palm offer; review candidate"
+    },
+    {
+      "shot": "L2-010",
+      "attempt": "v1",
+      "result": "conceptual review candidate"
+    },
+    {
+      "shot": "L2-011",
+      "attempt": "v1",
+      "result": "conceptual review candidate; costume/hair continuity open"
+    },
+    {
+      "shot": "L2-012",
+      "attempt": "v1",
+      "result": "conceptual review candidate"
+    },
+    {
+      "shot": "L2-013",
+      "attempt": "v1",
+      "result": "extraneous horizontal stick; QA hold"
+    },
+    {
+      "shot": "L2-013",
+      "attempt": "v2",
+      "result": "single upright staff; review candidate"
+    }
+  ],
+  "references": [
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
+    "19_batches/LOTR002/style_reset_01/L2-001_v2.png"
+  ],
+  "new_shot_ids": [
+    "L2-010",
+    "L2-011",
+    "L2-012",
+    "L2-013"
+  ],
+  "replacement_ids": [
+    "L2-003",
+    "L2-004"
+  ],
+  "planned_count": 200,
+  "distinct_ids_with_candidates": 15,
+  "inspection": "All successful outputs visually inspected. CRC/dimensions/SHA256 checked. No resizing or cropping of selected images. No source-clearance promotion.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/style_reset_03/L2-003_v3.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2364831,
+      "sha256": "8b2f05e2c7bdb31a9accf0dc5f70eb963649c07da0012b5ac5f1e2b853abac5f",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN"
+    },
+    {
+      "file": "19_batches/LOTR002/style_reset_03/L2-004_v5.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3499697,
+      "sha256": "debd11b9050ef4c0f4ec6a4dd3b5b5d2a19a21d314660fa003901b40076f2aa5",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN"
+    },
+    {
+      "file": "19_batches/LOTR002/style_reset_03/L2-010_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2490967,
+      "sha256": "82ad6e95291ea8fdeea895b96e2ad440b74698ca4b6c4b09aee218064a996499",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN"
+    },
+    {
+      "file": "19_batches/LOTR002/style_reset_03/L2-011_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2433262,
+      "sha256": "7a7bbc10a60c11e958747faff047e03e7acda17c699af6d05bc4da8a7fbd1ccc",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN"
+    },
+    {
+      "file": "19_batches/LOTR002/style_reset_03/L2-012_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2622945,
+      "sha256": "633ccebd3cb15ed1d62f0ac422e0d64ad8cd72279bafe535157ba1de53089f1a",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN"
+    },
+    {
+      "file": "19_batches/LOTR002/style_reset_03/L2-013_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2675198,
+      "sha256": "1256a5301ea5cc98f5fc1d338a219359f8f3bb4aa7239f4fd42f440673d402f4",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN"
+    },
+    {
+      "file": "19_batches/LOTR002/style_reset_03/qa_hold/L2-004_v3.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2388220,
+      "sha256": "d7de85a33c7b0743de7f1f2e1fc681e9166e15280186949b60e7b201bca51928",
+      "status": "QA HOLD / NOT AN EDIT CANDIDATE"
+    },
+    {
+      "file": "19_batches/LOTR002/style_reset_03/qa_hold/L2-004_v4.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2301597,
+      "sha256": "0c12789fbd8f9699fd861a047d8c7bc5617c9630e4c2e6e3727180d9a179d306",
+      "status": "QA HOLD / NOT AN EDIT CANDIDATE"
+    },
+    {
+      "file": "19_batches/LOTR002/style_reset_03/qa_hold/L2-013_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2891041,
+      "sha256": "73d6ca8ab7bc321e8dcf420aa6c7510bffbefe4da27f77a5920e896e74d96aec",
+      "status": "QA HOLD / NOT AN EDIT CANDIDATE"
+    }
+  ]
+}
