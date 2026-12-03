@@ -1,8 +1,8 @@
 # LOTR002 — Research pack v0.1
 
-**Working title:** Why Gandalf Was Sent to Help—Not Rule  
-**Research date:** 23 November 2026 (UTC)  
-**Stage:** Research and outline only. No approved final script, images, voiceover or video.  
+**Working title:** Why Gandalf Was Sent to Help—Not Rule
+**Research date:** 23 November 2026 (UTC)
+**Stage:** Research and outline only. No approved final script, images, voiceover or video.
 **Companion:** `17_scripts/LOTR002_OUTLINE_v0.1.md`
 
 ## 1. Research question and provisional answer
@@ -154,3 +154,9 @@ The planned essay should use a small number of recognizable textual case studies
 7. Apply the saved channel originality, rights, disclosure and final-export checklist. Research approval is not publication approval or monetization clearance.
 
 No user credentials, new subscriptions, image generation, speech generation, video build, or uploads are required for this research stage.
+
+## 9. Full-draft continuation
+
+The owner approved the direction with “yes go on.” The full editorial draft now exists at `17_scripts/LOTR002_SCRIPT_v0.1.md`; see `25_sources/LOTR002_SCRIPT_REVIEW_v0.1.md` for additional consulted sources, C27–C28, section-to-claim mapping, word count and remaining gates.
+
+No primary-book status has been upgraded. The draft omits C07's optional letter hypothetical, C13–C14's precise Letter 156 explanation, C22's coronation bridge and C25's Narya tangent. Their source notes remain in this dossier for traceability, not as additional narrated claims. Outline approval authorized writing only; recording, assets and publication remain unapproved.

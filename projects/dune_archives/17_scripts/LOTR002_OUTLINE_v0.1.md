@@ -1,10 +1,10 @@
 # LOTR002 — Outline for approval v0.1
 
-**Working title:** Why Gandalf Was Sent to Help—Not Rule  
-**Prepared:** 23 November 2026 (UTC)  
-**Format:** Evidence-led narrative essay, not a life story or power ranking.  
-**Length:** Provisional 18–22 minutes; working spine below is 20 minutes. Shorten if the full draft cannot earn that time.  
-**Status:** OWNER REVIEW — research/outline only; no production authorization.  
+**Working title:** Why Gandalf Was Sent to Help—Not Rule
+**Prepared:** 23 November 2026 (UTC)
+**Format:** Evidence-led narrative essay, not a life story or power ranking.
+**Length:** Provisional 18–22 minutes; working spine below is 20 minutes. Shorten if the full draft cannot earn that time.
+**Status:** Direction approved by owner ("yes go on"); full-script drafting authorized. No image, voiceover or publication authorization.
 **Research:** `25_sources/LOTR002_RESEARCH_PACK_v0.1.md`
 
 ## The viewer promise
@@ -214,11 +214,11 @@ No assets have been generated or approved for LOTR002.
 
 ### Still open
 
-- [ ] Owner approves this argument, structure and provisional duration.
+- [x] Owner approved the research direction and outline with “yes go on”; actual runtime remains provisional.
 - [ ] Primary-book passages checked in context; Letter 156 checked or omitted/narrowed.
 - [ ] Full original script drafted and independently fact-checked.
 - [ ] Broader catalog similarity review completed; no claim that this already happened.
 - [ ] Final script and exact production scope/image budget approved.
 - [ ] Rights, disclosure, packaging and final audiovisual review completed later.
 
-**Requested decision now:** Approve or revise the research direction and outline. The next writing step is the full script, with the open evidence checks tracked—not images or narration.
+**Follow-up:** Full editorial draft is now in `17_scripts/LOTR002_SCRIPT_v0.1.md`. Script evidence/remaining gates are tracked in `25_sources/LOTR002_SCRIPT_REVIEW_v0.1.md`. Owner script approval and primary-text clearance remain open.
