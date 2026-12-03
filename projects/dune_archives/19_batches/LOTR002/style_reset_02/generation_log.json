@@ -1,0 +1,158 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on after style reset samples: restored style direction accepted, continue replacements. New replacements not yet approved.",
+  "image_tool_calls": 10,
+  "call_accounting": {
+    "initial_attempts": 8,
+    "failed_L2_002_attempt": 1,
+    "successful_L2_002_retry": 1,
+    "L2_004_correction": 1,
+    "note": "Initial attempts include the failure; 8 + 1 retry + 1 correction = 10 calls, 8 retained candidates."
+  },
+  "assets": [
+    {
+      "shot_id": "L2-002",
+      "file": "19_batches/LOTR002/style_reset_02/L2-002_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2389732,
+      "sha256": "b2bafc958b92adae6b23411237b0556923c3af3f27e766cfb45aebf77a52fde7",
+      "status": "REPLACEMENT CANDIDATE / OWNER REVIEW PENDING",
+      "references": [
+        "19_batches/LOTR002/style_reset_01/L2-001_v2.png"
+      ],
+      "prompt_intent_summary": "Side-on offered Ring and refusing elderly hand, richer warm/cool lighting",
+      "count_as_new_shot": false,
+      "evidence": "C06 event checked; visual details independently reconstructed"
+    },
+    {
+      "shot_id": "L2-003",
+      "file": "19_batches/LOTR002/style_reset_02/L2-003_v2.png",
+      "width": 1024,
+      "height": 576,
+      "bytes": 877019,
+      "sha256": "418e5239be299b5589459c5179d4fbb7f73b161787a4237c889f41ba5ce98d17",
+      "status": "FRAMING PROOF ONLY / HOLD FOR NATIVE RESOLUTION REPLACEMENT",
+      "references": [
+        "19_batches/LOTR002/style_reset_01/L2-001_v2.png"
+      ],
+      "prompt_intent_summary": "Withdrawn hand at chest and offered Ring; face-safe crop retained as framing proof",
+      "count_as_new_shot": false,
+      "evidence": "C06 event checked; visual details independently reconstructed"
+    },
+    {
+      "shot_id": "L2-004",
+      "file": "19_batches/LOTR002/style_reset_02/L2-004_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2548134,
+      "sha256": "3074f393c3c78d1d5622f40f21fe5ac75bed560163aece51120e1b3118a69b00",
+      "status": "QC HOLD / HOBBIT SCALE AND OFFER POSE NEED CORRECTION",
+      "references": [
+        "19_batches/LOTR002/style_reset_01/L2-001_v2.png",
+        "own initial result for correction"
+      ],
+      "prompt_intent_summary": "Comfortable home with upholstered chair and hobbit/counselor scale contrast; wide composition still requires correction",
+      "count_as_new_shot": false,
+      "evidence": "C06 event checked; visual details independently reconstructed"
+    },
+    {
+      "shot_id": "L2-005",
+      "file": "19_batches/LOTR002/style_reset_02/L2-005_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2471308,
+      "sha256": "d2a2edb5b8bf4751578a2336a643be0dbc176feefa30f2f3e118db7c38ae06cf",
+      "status": "REPLACEMENT CANDIDATE / OWNER REVIEW PENDING",
+      "references": [
+        "19_batches/LOTR002/style_reset_01/L2-001_v2.png"
+      ],
+      "prompt_intent_summary": "High-angle Ring remaining with hobbit, tactile gold and cloth",
+      "count_as_new_shot": false,
+      "evidence": "C06 event checked; visual details independently reconstructed"
+    },
+    {
+      "shot_id": "L2-017",
+      "file": "19_batches/LOTR002/style_reset_02/L2-017_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2816153,
+      "sha256": "b78ada143848e236f8b4f8ed34d8a9f70e48b6b8f2a371559ff465a0d23029c8",
+      "status": "REPLACEMENT CANDIDATE / OWNER REVIEW PENDING",
+      "references": [
+        "19_batches/LOTR002/style_reset_01/L2-016_v2.png"
+      ],
+      "prompt_intent_summary": "Back-facing messenger in luminous reconstructed settlement and valley",
+      "count_as_new_shot": false,
+      "evidence": "C05 letter context; conceptual cooperation visual, not a documented event or location"
+    },
+    {
+      "shot_id": "L2-018",
+      "file": "19_batches/LOTR002/style_reset_02/L2-018_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2683819,
+      "sha256": "8fcab57ebd80b105f5ffad5ad255ce3529474c4ccb0a878d27cdb18ade32ff6b",
+      "status": "REPLACEMENT CANDIDATE / OWNER REVIEW PENDING",
+      "references": [
+        "19_batches/LOTR002/style_reset_01/L2-016_v2.png"
+      ],
+      "prompt_intent_summary": "Two groups of back-facing travelers in dimensional reconstructed valley",
+      "count_as_new_shot": false,
+      "evidence": "C05 letter context; conceptual cooperation visual, not a documented event or location"
+    },
+    {
+      "shot_id": "L2-019",
+      "file": "19_batches/LOTR002/style_reset_02/L2-019_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2617355,
+      "sha256": "eee69a21a620a88c38e8db15f8de6bd3f6092ad6b952356df23102f80e8d4358",
+      "status": "REPLACEMENT CANDIDATE / OWNER REVIEW PENDING",
+      "references": [
+        "19_batches/LOTR002/style_reset_01/L2-016_v2.png"
+      ],
+      "prompt_intent_summary": "Travel packs, richly textured leather/wool/wicker and directional sunlight",
+      "count_as_new_shot": false,
+      "evidence": "C05 letter context; conceptual cooperation visual, not a documented event or location"
+    },
+    {
+      "shot_id": "L2-020",
+      "file": "19_batches/LOTR002/style_reset_02/L2-020_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2755273,
+      "sha256": "3eb417f71829452ac02d3ac9492294c6b73bb3f36109ab7d09b46bfe2b160ed6",
+      "status": "REPLACEMENT CANDIDATE / OWNER REVIEW PENDING",
+      "references": [
+        "19_batches/LOTR002/style_reset_01/L2-001_v2.png",
+        "19_batches/LOTR002/style_reset_01/L2-016_v2.png"
+      ],
+      "prompt_intent_summary": "Back-facing grey counselor with listeners in warm orchard light",
+      "count_as_new_shot": false,
+      "evidence": "C05 letter context; conceptual cooperation visual, not a documented event or location"
+    }
+  ],
+  "retained_candidates": 8,
+  "new_distinct_shot_ids": 0,
+  "replaces": "Eight remaining shot IDs from legacy batch_01",
+  "postprocessing": [
+    {
+      "shot_id": "L2-003",
+      "method": "ImageMagick face-safe crop only; not a new generation or quality upscale",
+      "crop": "1024x576+200+192",
+      "original": "qa_hold/L2-003_uncropped.png",
+      "result": "1024x576 framing proof, native-resolution replacement still required"
+    }
+  ],
+  "qc_notes": [
+    "All eight files opened for visual review; no image marked final-ready.",
+    "L2-004 generation correction obscured face but scale and offered-hand pose remain unresolved; hold.",
+    "L2-003 raw output included faces; cropped proof excludes them but loses resolution. Never use uncropped QA source in edit.",
+    "No complete rights, likeness or book-accuracy certification claimed.",
+    "Restored style does not clear remaining primary-text or recording gates.",
+    "Prompt intent summaries are not verbatim API prompt transcripts.",
+    "No motion, narration or final video generated."
+  ]
+}

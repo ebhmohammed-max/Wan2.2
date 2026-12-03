@@ -109,3 +109,7 @@ L2-018 was restaged as rear-facing travelers toward a shared destination to avoi
 The owner found the batch inferior to earlier book-accurate ultra-realistic 3D cinematic fantasy work. This supersedes previous look acceptance. Stop extending the flat pastoral direction. Use `worlds/middle_earth/LOTR002_VISUAL_DIRECTION.md` as the current episode art-direction brief and review the three files in `19_batches/LOTR002/style_reset_01/` before more generation.
 
 Existing ten candidates are preserved on STYLE HOLD. The reset makes two replacement candidates (L2-001, L2-016) and one new checked-scene candidate (L2-156). This is 11 distinct generated shot IDs, not 13 completed shots or any additional approved budget. None of the reset candidates is owner-approved yet. The manifest's candidate_path is not a production-selection flag.
+
+## Replacement round after style acceptance
+
+The restored three-sample direction was accepted with “go on.” See `19_batches/LOTR002/style_reset_02/REVIEW.md` for the eight legacy replacements. Six are visual-review candidates; L2-003 needs a native-resolution face-safe replacement and L2-004 needs scale/pose correction. Neither hold is cleared by style acceptance. No new shot IDs or scope increase in this round; remaining source and recording holds are unchanged.

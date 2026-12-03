@@ -19,7 +19,7 @@
         "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg",
         "19_batches/LOTR002/batch_01/L2-001.png"
       ],
-      "status": "STYLE RESET CANDIDATE / OWNER REVIEW PENDING",
+      "status": "STYLE SAMPLE ACCEPTED / FINAL EDIT QC OPEN",
       "count_as_new_shot": false,
       "source": "C06 checked refusal; visual details reconstructed"
     },
@@ -34,7 +34,7 @@
         "19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
         "19_batches/LOTR002/batch_01/L2-016.png"
       ],
-      "status": "STYLE RESET CANDIDATE / OWNER REVIEW PENDING",
+      "status": "STYLE SAMPLE ACCEPTED / FINAL EDIT QC OPEN",
       "count_as_new_shot": false,
       "source": "C05 context; conceptual landscape, no named geography"
     },
@@ -49,7 +49,7 @@
         "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE027_FORGE_UNDER_MOUNTAIN.jpg",
         "own initial result for two corrections"
       ],
-      "status": "STYLE RESET CANDIDATE / OWNER REVIEW PENDING",
+      "status": "STYLE SAMPLE ACCEPTED / FINAL EDIT QC OPEN",
       "count_as_new_shot": true,
       "source": "C20 primary gate passage checked; horse tack detail separately web-corroborated"
     }
@@ -72,8 +72,10 @@
   },
   "limitations": [
     "These references are internal earlier AI artwork, not evidence of book accuracy.",
-    "Images opened for review; no owner approval or legal/likeness certification claimed.",
     "Output is mixed-resolution source imagery, not 4K/1080p mastered deliverables.",
-    "No assets deleted, no motion, voiceover or final render made."
-  ]
+    "No assets deleted, no motion, voiceover or final render made.",
+    "Style/sample acceptance recorded; no legal/likeness certification or whole-episode approval implied."
+  ],
+  "owner_style_direction_accepted": true,
+  "acceptance_note": "Owner replied go on after corrected three-sample set. Treat as style/sample acceptance, not whole-episode source or final-export clearance."
 }

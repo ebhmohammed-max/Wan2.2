@@ -54,3 +54,9 @@ Then specify the actual subject, action, source context, framing, materials, mot
 Two replacements do **not** count as two additional shots. There are now 11 distinct planned shot IDs with generated candidates, but no new quality acceptance is assumed. The previous ten images are on STYLE HOLD, not silently approved for the final edit. The three new candidates require owner review before expanding or redoing the rest.
 
 The 200-shot budget is unchanged. Full-script source clearance, voiceover and final video remain on hold independently of this visual correction.
+
+## Corrected direction accepted; replacement round
+
+Owner replied “go on” after the three corrected samples. Their restored style is the accepted baseline. Eight remaining legacy shot IDs were regenerated under `19_batches/LOTR002/style_reset_02/`, without expanding the 200-shot budget. Six replacements are ready for owner visual review; L2-003 is a face-safe cropped framing proof pending native-resolution regeneration, and L2-004 remains on scale/pose QC hold. Do not promote those two simply because an image file exists.
+
+Ten image calls this round include one failure/retry and one generated correction. No additional image calls are permitted within this turn's standing ten-call cap. The current manifest continues to cover 200 planned IDs and 11 distinct IDs with candidates, not 19 completed shots.
