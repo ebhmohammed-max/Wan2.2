@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""GOT004 intro builder: 16s engaging hook (video-only), SFX + voiceover, then body.
+"""GOT004 intro builder: 16s engaging hook (16 images, 1 per second) + voiceover + SFX.
 
-Per user: remove the title card and the context card. The first 16s is an engaging hook
-(voiceover question + atmospheric visual + subtle SFX) to keep the audience watching, then
-the main video follows with no other intro cards.
+Per user: the first 16s is a visual hook — 16 images, one per second, each with a gentle
+zoom-in, over which the voiceover (hook_04, padded to exactly 16s) plays with a subtle SFX bed.
+The main video follows unchanged. NO title card, NO context card.
 
 Structure:
-  0.0-16.0s  HOOK: 16:9 AI-generated atmospheric background (frozen north / the Wall at night),
-             slow ZOOM-IN motion, VOICEOVER (hook_04, padded to exactly 16s) + subtle wind SFX.
-             NO title card, NO context card.
+  0.0-16.0s  HOOK: 16 images (hook_01..hook_16, one per second), each cover-filled to
+             1920x1080 with a slow push-in (zoom-in), VOICEOVER (hook_04_16s) + subtle
+             wind/boom SFX.
 Output: /tmp/intro.mp4 (1920x1080, 24fps, H.264/AAC 48k stereo) -> concatenates with the body.
 
   python tools/got004_intro.py
@@ -23,11 +23,13 @@ sys.path.insert(0, str(ROOT / 'data'))
 import imageio_ffmpeg  # noqa: E402
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 
-INTRO = ROOT / '19_batches/GOT004/intro'
+HOOK_DIR = ROOT / '19_batches/GOT004/hook_images'
 HOOK_AUDIO = ROOT / '22_edit/GOT004/hook_voiceover/hook_04_16s.mp3'
 W, H, FPS = 1920, 1080, 24
 SR = 48000
 HOOK_DUR = 16.0
+PER_IMG = 1.0          # 1 image per second
+ZOOM_FROM, ZOOM_TO = 1.00, 0.93   # gentle push-in crop window
 
 
 def ease(x):
@@ -45,21 +47,23 @@ def cover(im, w, h):
     return im.crop((x0, y0, x0 + w, y0 + h))
 
 
-def zoom_frames(path, dur):
-    """Load an AI image, cover-fill to 1920x1080, render a slow push-in (zoom-in)."""
-    base = cover(Image.open(path).convert('RGB'), W, H)
-    over = base.resize((int(W * 1.16), int(H * 1.16)), Image.LANCZOS)
-    n = int(dur * FPS)
-    for i in range(n):
-        t = i / FPS
-        p = ease(t / dur)
-        cw, ch = over.width, over.height
-        vw = cw * (1.0 - 0.10 * p)
-        vh = ch * (1.0 - 0.10 * p)
-        cx, cy = cw / 2, ch / 2
-        crop = over.crop((int(cx - vw / 2), int(cy - vh / 2),
-                          int(cx + vw / 2), int(cy + vh / 2)))
-        yield np.asarray(crop.resize((W, H), Image.LANCZOS))
+def hook_frames():
+    """Yield frames for the 16s hook: 16 images, one per second, gentle zoom-in each."""
+    files = [HOOK_DIR / f'hook_{i:02d}.jpg' for i in range(1, 17)]
+    n_per = int(PER_IMG * FPS)
+    for path in files:
+        base = cover(Image.open(path).convert('RGB'), W, H)
+        over = base.resize((int(W * 1.10), int(H * 1.10)), Image.LANCZOS)
+        for i in range(n_per):
+            t = i / n_per
+            p = ease(t)
+            cw, ch = over.width, over.height
+            vw = cw * (ZOOM_FROM - (ZOOM_FROM - ZOOM_TO) * p)
+            vh = ch * (ZOOM_FROM - (ZOOM_FROM - ZOOM_TO) * p)
+            cx, cy = cw / 2, ch / 2
+            crop = over.crop((int(cx - vw / 2), int(cy - vh / 2),
+                              int(cx + vw / 2), int(cy + vh / 2)))
+            yield np.asarray(crop.resize((W, H), Image.LANCZOS))
 
 
 # ---- SFX synthesis (reuse mix_music.sfx shapes) ----
@@ -125,15 +129,15 @@ def build_audio():
     # gentle fade in/out so it lands clean
     fin = int(0.25 * SR); bed[:fin] *= np.linspace(0, 1, fin)[:, None]
     fout = int(1.0 * SR); bed[-fout:] *= np.linspace(1, 0, fout)[:, None]
-    # normalize to -14 LUFS-ish target (peak normalize then scale)
+    # normalize
     mx = np.abs(bed).max() + 1e-9
     bed = bed / mx * 0.85
     return bed.astype(np.float32)
 
 
 def main():
-    print(f'rendering hook {HOOK_DUR}s (zoom-in, voiceover + SFX) ...')
-    fh = zoom_frames(INTRO / 'HOOK_BG.jpg', HOOK_DUR)
+    print(f'rendering hook {HOOK_DUR}s (16 images, 1/sec, gentle zoom-in, voiceover + SFX) ...')
+    fh = hook_frames()
     audio = build_audio()
 
     # write audio to a temp wav, feed video frames via stdin (OOM-safe streaming)
