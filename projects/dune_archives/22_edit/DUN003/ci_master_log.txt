@@ -1,0 +1,24 @@
+wrote /tmp/DUN003_MASTER_v1_1080p.mp4 frames 17555 duration 731.46
+-rw-r--r-- 1 runner runner 1820684948 Nov 23 19:22 /tmp/DUN003_MASTER_v1_1080p.mp4
+minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Duration: 00:12:11.46, start: 0.000000, bitrate: 19912 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 19601 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 306 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+At least one output file must be specified
+
+query: HTTP 200 status=active received=0
+209715200/1820684948
+419430400/1820684948
+629145600/1820684948
+838860800/1820684948
+1048576000/1820684948
+1258291200/1820684948
+1468006400/1820684948
+1677721600/1820684948

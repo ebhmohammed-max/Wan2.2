@@ -1,0 +1,172 @@
+{
+ "episode": "GOT004",
+ "batch": "BATCH003",
+ "max_batch_size": 10,
+ "status": "PASS",
+ "style": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band.",
+ "palette": "cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees.",
+ "images": [
+  {
+   "scene_id": "GOT004_SCENE021",
+   "key": "B003S021",
+   "file": "GOT004_BATCH003_SCENE021_PROLOGUE_FOREST_BEGIN.png",
+   "chapter": "P",
+   "shot_type": "EST",
+   "cast": [],
+   "motion_recipe": "PUSH_IN",
+   "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. a dark haunted northern forest of black bare trees and deep snow, the story begins here, cold blue mist, ominous, NO people. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: establishing shot, 35mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
+   "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
+   "refs": [],
+   "qc": "PASS",
+   "status": "PASS"
+  },
+  {
+   "scene_id": "GOT004_SCENE022",
+   "key": "B003S022",
+   "file": "GOT004_BATCH003_SCENE022_PROLOGUE_THREE_RIDE.png",
+   "chapter": "P",
+   "shot_type": "EW",
+   "cast": [],
+   "motion_recipe": "PAN_LR",
+   "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. three men of the Night Watch on horses riding north through deep snow, black wool and fur cloaks, a cold forest, seen from behind and far away, NO faces close up. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: epic wide shot, low horizon, 24mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
+   "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
+   "refs": [
+    "B001S003"
+   ],
+   "qc": "PASS",
+   "status": "PASS"
+  },
+  {
+   "scene_id": "GOT004_SCENE023",
+   "key": "B003S023",
+   "file": "GOT004_BATCH003_SCENE023_PROLOGUE_WAYMAR_GARED_WILL.png",
+   "chapter": "P",
+   "shot_type": "MS",
+   "cast": [
+    "WAYMAR",
+    "GARED",
+    "WILL"
+   ],
+   "motion_recipe": "PUSH_IN",
+   "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. Ser Waymar Royce, an eighteen-year-old northern lord's son, a handsome serious youth with brown hair, an invented original face, in a cloak of sable fur, a knight with a steel sword, brave and proud; Gared, a veteran of the Night's Watch who lost both his ears to the frost long ago, an older hard weathered man with a scarred, frozen face, an invented original face, in black wool and fur of the Watch; Will, a former poacher who knows the woods, a lean wiry man in patched dark clothes, an invented original face, hard eyes, carrying a bow, three rangers of the Night Watch in black wool and fur, one a young lord in sable fur, one an older earless veteran, one a lean poacher with a bow, an invented original faces, snow, restrained. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: medium shot, 50mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
+   "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
+   "refs": [
+    "B001S003"
+   ],
+   "qc": "PASS",
+   "status": "PASS"
+  },
+  {
+   "scene_id": "GOT004_SCENE024",
+   "key": "B003S024",
+   "file": "GOT004_BATCH003_SCENE024_PROLOGUE_BODIES_SNOW.png",
+   "chapter": "P",
+   "shot_type": "EW",
+   "cast": [],
+   "motion_recipe": "PUSH_IN",
+   "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. the bodies of two wildlings lying frozen and still in the snow in a northern forest, snow falling, cold blue light, quiet, NO gore. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: epic wide shot, low horizon, 24mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
+   "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
+   "refs": [],
+   "qc": "PASS",
+   "status": "PASS"
+  },
+  {
+   "scene_id": "GOT004_SCENE025",
+   "key": "B003S025",
+   "file": "GOT004_BATCH003_SCENE025_PROLOGUE_BODIES_GONE.png",
+   "chapter": "P",
+   "shot_type": "EST",
+   "cast": [],
+   "motion_recipe": "PUSH_IN",
+   "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. a clearing in a snowy northern forest where the bodies were, only trampled snow and empty space left, snow falling, cold, unsettling. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: establishing shot, 35mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
+   "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
+   "refs": [],
+   "qc": "PASS",
+   "status": "PASS"
+  },
+  {
+   "scene_id": "GOT004_SCENE026",
+   "key": "B003S026",
+   "file": "GOT004_BATCH003_SCENE026_PROLOGUE_HORSES_FEAR.png",
+   "chapter": "P",
+   "shot_type": "MS",
+   "cast": [],
+   "motion_recipe": "PUSH_IN",
+   "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. horses rolling their eyes and backing away in the snow, sensing a cold that should not be, fearful, a dark forest behind, no people. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: medium shot, 50mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
+   "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
+   "refs": [],
+   "qc": "PASS",
+   "status": "PASS"
+  },
+  {
+   "scene_id": "GOT004_SCENE027",
+   "key": "B003S027",
+   "file": "GOT004_BATCH003_SCENE027_PROLOGUE_WILL_TREE.png",
+   "chapter": "P",
+   "shot_type": "EW",
+   "cast": [],
+   "motion_recipe": "PUSH_IN",
+   "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. a lean man climbing a tall bare tree in a snowy forest to watch, seen from below, black trees and falling snow, cold blue light, ominous. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: epic wide shot, low horizon, 24mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
+   "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
+   "refs": [],
+   "qc": "PASS",
+   "status": "PASS"
+  },
+  {
+   "scene_id": "GOT004_SCENE028",
+   "key": "B003S028",
+   "file": "GOT004_BATCH003_SCENE028_PROLOGUE_OTHERS_COME.png",
+   "chapter": "P",
+   "shot_type": "EW",
+   "cast": [
+    "OTHER"
+   ],
+   "motion_recipe": "PUSH_IN",
+   "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. The Others as described in the books: tall and gaunt, milk-pale, smooth flawless skin like polished bone, ageless, NOT wrinkled, NOT skeletal, NO plate armour; armor that shifts color as they move, white as snow then black as shadow; a sword of blue crystal, nearly invisible edge-on; cold, silent, patient, tall gaunt Others stepping out from the dark between black tree trunks, making no sound, milk-pale, smooth flawless skin, shifting armor, snow falling, the only figures, cold and silent. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: epic wide shot, low horizon, 24mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
+   "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
+   "refs": [
+    "B001S001"
+   ],
+   "qc": "PASS",
+   "status": "PASS"
+  },
+  {
+   "scene_id": "GOT004_SCENE029",
+   "key": "B003S029",
+   "file": "GOT004_BATCH003_SCENE029_PROLOGUE_OTHER_NAME.png",
+   "chapter": "P",
+   "shot_type": "CU",
+   "cast": [
+    "OTHER"
+   ],
+   "motion_recipe": "PUSH_IN",
+   "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. The Others as described in the books: tall and gaunt, milk-pale, smooth flawless skin like polished bone, ageless, NOT wrinkled, NOT skeletal, NO plate armour; armor that shifts color as they move, white as snow then black as shadow; a sword of blue crystal, nearly invisible edge-on; cold, silent, patient, a tall pale Other stepping forward, smooth flawless skin like polished bone, ageless, a blue crystal sword, cold unnatural eyes, the only figure, dark forest. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: portrait close-up, 85mm lens, shallow depth of field. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
+   "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
+   "refs": [
+    "B001S001"
+   ],
+   "qc": "PASS",
+   "status": "PASS"
+  },
+  {
+   "scene_id": "GOT004_SCENE030",
+   "key": "B003S030",
+   "file": "GOT004_BATCH003_SCENE030_PROLOGUE_WAYMAR_DUEL.png",
+   "chapter": "P",
+   "shot_type": "MS",
+   "cast": [
+    "WAYMAR",
+    "OTHER"
+   ],
+   "motion_recipe": "PAN_LR",
+   "prompt": "ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting, fine film grain, full-bleed wide 16:9 cinematic frame, NO black bars, important action in the central band. Ser Waymar Royce, an eighteen-year-old northern lord's son, a handsome serious youth with brown hair, an invented original face, in a cloak of sable fur, a knight with a steel sword, brave and proud; The Others as described in the books: tall and gaunt, milk-pale, smooth flawless skin like polished bone, ageless, NOT wrinkled, NOT skeletal, NO plate armour; armor that shifts color as they move, white as snow then black as shadow; a sword of blue crystal, nearly invisible edge-on; cold, silent, patient, a young knight in a sable fur cloak dueling a tall pale Other with a blue crystal blade, a fair fight for a moment, steel against crystal, snow, an invented original face for the knight, restrained, NO gore. cold northern palette: deep blue-black night, snow white and pale ice blue, milk-pale bone, faint unnatural violet-blue glow, black ash and frozen grey stone; volumetric mist, drifting snow, cold volumetric light through black trees. Camera: medium shot, 50mm lens. Texture: fine film grain, atmospheric mist, tactile materials. Book-accurate original design, NOT the HBO TV design. Every face is an invented unknown person who must NOT resemble any actor or celebrity, especially the casts of Game of Thrones, House of the Dragon or A Knight of the Seven Kingdoms. NO arches, NO columns unless stated. No text, letters, runes, logos or symbols anywhere in the image.",
+   "negative": "text, letters, runes, words, watermark, logo, caption, actor likeness, celebrity, TV still, cosplay wig, cartoon, anime, illustration, oversaturated, neon, gore, blood, wounds, extra fingers, deformed hands, black bars",
+   "refs": [
+    "B001S003",
+    "B001S001"
+   ],
+   "qc": "PASS",
+   "status": "PASS"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "episode": "GOT001",
+ "timeline": "voice-14 VO, programme 624.99 s",
+ "bed_lufs": -23.0,
+ "notes": "start/end = programme seconds; offset = seconds into the source track. Kevin MacLeod (incompetech.com), CC BY 4.0.",
+ "cues": [
+  {
+   "cue": "M1",
+   "name": "King of the Dead (hook)",
+   "track": "Phantasm",
+   "start": 0.0,
+   "end": 36.52,
+   "offset": 14.0,
+   "fade_in": 0.0,
+   "fade_out": 2.5,
+   "gain_db": -2,
+   "hp": 110
+  },
+  {
+   "cue": "M2",
+   "name": "Archive (ident)",
+   "track": "Deliberate_Thought",
+   "start": 34.12,
+   "end": 41.92,
+   "offset": 30.0,
+   "fade_in": 1.2,
+   "fade_out": 2.5,
+   "gain_db": -1
+  },
+  {
+   "cue": "M3",
+   "name": "Castle of Ghosts",
+   "track": "Ossuary_6_Air",
+   "start": 39.52,
+   "end": 87.55,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M4",
+   "name": "The Thirteenth Lord Commander",
+   "track": "Lightless_Dawn",
+   "start": 86.55,
+   "end": 144.78,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M5",
+   "name": "The Corpse Queen",
+   "track": "Long_Note_Two",
+   "start": 143.78,
+   "end": 205.01,
+   "offset": 34.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M2b",
+   "name": "Subscribe (archive theme)",
+   "track": "Deliberate_Thought",
+   "start": 203.81,
+   "end": 215.46,
+   "offset": 30.0,
+   "fade_in": 1.0,
+   "fade_out": 2.0,
+   "gain_db": -1
+  },
+  {
+   "cue": "M6",
+   "name": "Two Kings Against One",
+   "track": "Dark_Times",
+   "start": 214.26,
+   "end": 270.32,
+   "offset": 3.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M7",
+   "name": "A Stark of Winterfell",
+   "track": "Private_Reflection",
+   "start": 269.32,
+   "end": 338.51,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M8",
+   "name": "The Black Gate",
+   "track": "Night_Vigil",
+   "start": 337.51,
+   "end": 398.82,
+   "offset": 60.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M9",
+   "name": "The King of the Dead",
+   "track": "Crypto",
+   "start": 397.82,
+   "end": 462.11,
+   "offset": 2.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": -1
+  },
+  {
+   "cue": "M10",
+   "name": "The Legend in the Books",
+   "track": "Lightless_Dawn",
+   "start": 461.11,
+   "end": 518.59,
+   "offset": 170.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M11",
+   "name": "The Ranger with Cold Hands",
+   "track": "Unwritten_Return",
+   "start": 517.59,
+   "end": 599.52,
+   "offset": 12.0,
+   "fade_in": 1.5,
+   "fade_out": 3.5,
+   "gain_db": -1
+  },
+  {
+   "cue": "M12",
+   "name": "Outro (archive theme)",
+   "track": "Deliberate_Thought",
+   "start": 597.32,
+   "end": 624.99,
+   "offset": 30.0,
+   "fade_in": 2.0,
+   "fade_out": 3.0,
+   "gain_db": -2
+  }
+ ],
+ "sfx": [
+  {
+   "type": "wind",
+   "start": 0.0,
+   "end": 20.0,
+   "level_db": -38,
+   "note": "cold wind under the hook"
+  }
+ ],
+ "silences": []
+}

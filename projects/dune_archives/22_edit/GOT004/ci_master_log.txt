@@ -1,0 +1,92 @@
+OK Angevin 280.555102s sha256(src)=425f5febc62aee69761f16eae09158c35fd922a72c0fe8165af51c3a1f8818bf ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3
+OK Dark_Times 183.695986s sha256(src)=8c05efb338ee645a1f630c7d2aafbb64ac04ad1fee79c6325eafe22f3ad7f15f ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3
+OK Deliberate_Thought 177.455986s sha256(src)=243d5543c930bf54e95868bab9da860e67ce8835e3698881fda287bc58cc343f ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deliberate%20Thought.mp3
+OK Despair_and_Triumph 285.727347s sha256(src)=957526b21ae4859557c5b1082a81ace57c6d01cac7055c0a0f63e4f3ea82c46c ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Despair%20and%20Triumph.mp3
+OK Lost_Frontier 264.933878s sha256(src)=aa26ceb895a64387c5ba8565c4a23045caf10725c1dacb7a17b5d3d28240991c ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Frontier.mp3
+OK Night_Vigil 288.262290s sha256(src)=315009fda5154a093570b9f49c1d98202ab5ba4906078713380d130710ada442 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20Vigil.mp3
+OK Oppressive_Gloom 199.392653s sha256(src)=d630686bde6c92f832fb0cb16f6ce9009bf502c7db701139329af2a7683b1020 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3
+OK Sovereign 371.565714s sha256(src)=7275fef7af71ec59a9b1c4924d23f9be4769a1f5577284119b42a996d8952d60 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sovereign.mp3
+OK Teller_of_the_Tales 212.375510s sha256(src)=320b37a09fc37ec5962c975563541bee9bcbf1208b0181789248780286f4c1d4 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3
+OK Virtutes_Instrumenti 262.060408s sha256(src)=46e4569b5f515917e5a879f52f1db1a83b5ea912d26f0b67f7779027a39ce670 ct=application/octet-stream url=https://incompetech.com/music/royalty-free/mp3-royaltyfree/Virtutes%20Instrumenti.mp3
+total 50124
+drwxr-xr-x 2 runner runner    4096 Dec  2 15:42 .
+drwxr-xr-x 3 runner runner    4096 Dec  2 15:41 ..
+-rw-r--r-- 1 runner runner 5612637 Dec  2 15:41 Angevin.mp3
+-rw-r--r-- 1 runner runner 3675882 Dec  2 15:41 Dark_Times.mp3
+-rw-r--r-- 1 runner runner 3754763 Dec  2 15:42 Deliberate_Thought.mp3
+-rw-r--r-- 1 runner runner 5716097 Dec  2 15:42 Despair_and_Triumph.mp3
+-rw-r--r-- 1 runner runner 5300200 Dec  2 15:42 Lost_Frontier.mp3
+-rw-r--r-- 1 runner runner 6162131 Dec  2 15:42 Night_Vigil.mp3
+-rw-r--r-- 1 runner runner 3989399 Dec  2 15:42 Oppressive_Gloom.mp3
+-rw-r--r-- 1 runner runner 7594741 Dec  2 15:42 Sovereign.mp3
+-rw-r--r-- 1 runner runner 4249081 Dec  2 15:42 Teller_of_the_Tales.mp3
+-rw-r--r-- 1 runner runner 5242723 Dec  2 15:42 Virtutes_Instrumenti.mp3
+-rw-r--r-- 1 runner runner    2196 Dec  2 15:42 _fetch_log.txt
+c07    script  242 words, matched  239 (99%)
+c08    script  250 words, matched  246 (98%)
+c10    script  284 words, matched  271 (95%)
+c11    script  258 words, matched  251 (97%)
+c12    script  105 words, matched  104 (99%)
+c13    script  246 words, matched  243 (99%)
+programme 1261.99 s (21:01), shots 212 (dropped short: [('B003S027', 0.06), ('B005S042', 0.06), ('B005S045', 0.42), ('B006S052', 0.43), ('B006S059', 0.5), ('B008S074', 0.44)]), graphics 32
+0:00 Prologue: The Haunted Forest
+4:17 I. The Long Night
+6:57 II. The Forgetting
+9:10 III. The Dead Walk
+11:14 IV. Three Blasts
+13:23 V. Sam the Slayer
+15:27 VI. What They Are
+18:18 VII. The Wall Holds
+M1    Lost_Frontier           0.00-  92.21 src@   0.0s  measured  -28.0 LUFS -> gain  +3.0 dB
+M2    Deliberate_Thought     89.81-  97.61 src@  30.0s  measured  -15.6 LUFS -> gain  -8.4 dB
+M3    Teller_of_the_Tales    95.21- 258.51 src@   0.0s  measured  -23.1 LUFS -> gain  +0.1 dB
+M4    Oppressive_Gloom      257.51- 417.95 src@   0.0s  measured  -17.9 LUFS -> gain  -5.1 dB
+M5    Virtutes_Instrumenti  416.95- 528.15 src@   0.0s  measured  -18.4 LUFS -> gain  -4.6 dB
+M2b   Deliberate_Thought    527.35- 551.11 src@  30.0s  measured  -17.2 LUFS -> gain  -6.8 dB
+M6    Dark_Times            549.91- 675.55 src@   0.0s  measured  -23.7 LUFS -> gain  +0.7 dB
+M7    Night_Vigil           674.55- 804.11 src@   0.0s  measured  -15.0 LUFS -> gain  -8.0 dB
+M8    Despair_and_Triumph   803.11- 928.13 src@   0.0s  measured  -28.6 LUFS -> gain  +5.6 dB
+M9    Angevin               927.13-1099.32 src@   0.0s  measured  -15.9 LUFS -> gain  -7.1 dB
+M10   Sovereign            1098.32-1220.88 src@   0.0s  measured  -28.4 LUFS -> gain  +5.4 dB
+M99   Deliberate_Thought   1219.68-1261.99 src@  30.0s  measured  -17.4 LUFS -> gain  -7.6 dB
+pre-norm: I=-17.05 LUFS TP=-0.90 LRA=6.60  -> -14 LUFS / -1 dBTP
+wrote /tmp/mix.wav 1261.99s
+M01 GOT004_M01_wall_and_north.mp4 3.3s
+M02 GOT004_M02_the_long_night.mp4 6.5s
+M03 GOT004_M03_great_ranging.mp4 2.7s
+M04 GOT004_M04_three_blast_horn.mp4 1.3s
+M05 GOT004_M05_hardhome_east.mp4 17.8s
+K01 GOT004_K01_slayer_ledger.mp4 1.6s
+K02 GOT004_K02_weapons_that_kill.mp4 4.3s
+K03 GOT004_K03_old_nans_tale.mp4 3.4s
+K04 GOT004_K04_ranger_log.mp4 1.7s
+K05 GOT004_K05_watch_oath.mp4 1.9s
+K06 GOT004_K06_great_houses.mp4 12.0s
+rendering hook 16.0s (zoom-in, voiceover + SFX) ...
+wrote /tmp/intro.mp4 frames 384 duration 16.00 s
+  Duration: 00:00:16.00, start: 0.000000, bitrate: 2761 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 2560 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 195 kb/s (default)
+wrote /tmp/GOT004_body.mp4 shots 212 duration 1261.54
+-rw-r--r-- 1 runner runner 822654497 Dec  2 16:09 /tmp/GOT004_body.mp4
+wrote /tmp/GOT004_MASTER_1080p.mp4
+-rw-r--r-- 1 runner runner 828176341 Dec  2 16:09 /tmp/GOT004_MASTER_1080p.mp4
+  Duration: 00:21:17.56, start: 0.000000, bitrate: 5185 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4884 kb/s, 24 fps, 24 tbr, 12288 tbn, start 0.021322 (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 296 kb/s (default)
+    Threshold: -24.7 LUFS
+
+  Loudness range:
+    LRA:         6.4 LU
+    Threshold: -34.8 LUFS
+    LRA low:   -18.5 LUFS
+    LRA high:  -12.1 LUFS
+
+  True peak:
+    Peak:       -0.8 dBFS
+[out#0/null @ 0x5dfdf3597900] video:0KiB audio:239544KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:21:17.54 bitrate=N/A speed= 322x elapsed=0:00:03.96    
+query: HTTP 200 status=active received=0
+209715200/828176341
+419430400/828176341
+629145600/828176341

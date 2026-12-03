@@ -1,0 +1,151 @@
+{
+ "episode": "GOT004",
+ "timeline": "voice-14/15 VO, programme 1265.802 s",
+ "bed_lufs": -23.0,
+ "notes": "start/end = programme seconds; offset = seconds into the source track. Kevin MacLeod (incompetech.com), CC BY 4.0. Provisional palette; the CI mix check validates it.",
+ "cues": [
+  {
+   "cue": "M1",
+   "name": "The Cold (hook)",
+   "track": "Lost_Frontier",
+   "start": 0.0,
+   "end": 96.92,
+   "offset": 0.0,
+   "fade_in": 0.0,
+   "fade_out": 2.5,
+   "gain_db": -2,
+   "hp": 110
+  },
+  {
+   "cue": "M2",
+   "name": "Archive (ident)",
+   "track": "Deliberate_Thought",
+   "start": 94.52,
+   "end": 102.32,
+   "offset": 30.0,
+   "fade_in": 1.2,
+   "fade_out": 2.5,
+   "gain_db": -1
+  },
+  {
+   "cue": "M3",
+   "name": "P (Teller_of_the_Tales)",
+   "track": "Teller_of_the_Tales",
+   "start": 99.92,
+   "end": 264.34,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M4",
+   "name": "I (Oppressive_Gloom)",
+   "track": "Oppressive_Gloom",
+   "start": 263.34,
+   "end": 423.43,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M5",
+   "name": "II (Virtutes_Instrumenti)",
+   "track": "Virtutes_Instrumenti",
+   "start": 422.43,
+   "end": 542.8,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M2b",
+   "name": "Subscribe (archive theme)",
+   "track": "Deliberate_Thought",
+   "start": 542.0,
+   "end": 564.95,
+   "offset": 30.0,
+   "fade_in": 1.0,
+   "fade_out": 2.0,
+   "gain_db": -1
+  },
+  {
+   "cue": "M6",
+   "name": "III (Dark_Times)",
+   "track": "Dark_Times",
+   "start": 563.75,
+   "end": 687.65,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M7",
+   "name": "IV (Night_Vigil)",
+   "track": "Night_Vigil",
+   "start": 686.65,
+   "end": 815.45,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M8",
+   "name": "V (Despair_and_Triumph)",
+   "track": "Despair_and_Triumph",
+   "start": 814.45,
+   "end": 928.67,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M9",
+   "name": "VI (Angevin)",
+   "track": "Angevin",
+   "start": 927.67,
+   "end": 1099.18,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M10",
+   "name": "VII (Sovereign)",
+   "track": "Sovereign",
+   "start": 1098.18,
+   "end": 1225.72,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M99",
+   "name": "Outro (archive theme)",
+   "track": "Deliberate_Thought",
+   "start": 1224.53,
+   "end": 1265.8,
+   "offset": 30.0,
+   "fade_in": 2.0,
+   "fade_out": 3.0,
+   "gain_db": -2
+  }
+ ],
+ "sfx": [
+  {
+   "type": "wind",
+   "start": 0.0,
+   "end": 20.0,
+   "level_db": -38,
+   "note": "low wind under the hook (the cold beyond the Wall)"
+  }
+ ],
+ "silences": []
+}

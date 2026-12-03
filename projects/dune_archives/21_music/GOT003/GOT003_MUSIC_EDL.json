@@ -1,0 +1,250 @@
+{
+ "episode": "GOT003",
+ "timeline": "voice-14 VO, programme 2813.539 s",
+ "bed_lufs": -23.0,
+ "notes": "start/end = programme seconds; offset = seconds into the source track. Kevin MacLeod (incompetech.com), CC BY 4.0. Provisional palette; the CI mix check validates it.",
+ "cues": [
+  {
+   "cue": "M1",
+   "name": "The Doom (hook)",
+   "track": "Lost_Frontier",
+   "start": 0.0,
+   "end": 64.9,
+   "offset": 0.0,
+   "fade_in": 0.0,
+   "fade_out": 2.5,
+   "gain_db": -2,
+   "hp": 110
+  },
+  {
+   "cue": "M2",
+   "name": "Archive (ident)",
+   "track": "Deliberate_Thought",
+   "start": 62.5,
+   "end": 70.3,
+   "offset": 30.0,
+   "fade_in": 1.2,
+   "fade_out": 2.5,
+   "gain_db": -1
+  },
+  {
+   "cue": "M3",
+   "name": "P (Teller_of_the_Tales)",
+   "track": "Teller_of_the_Tales",
+   "start": 67.9,
+   "end": 212.8,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M4",
+   "name": "P (Lightless_Dawn)",
+   "track": "Lightless_Dawn",
+   "start": 210.8,
+   "end": 276.88,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M5",
+   "name": "I (Lord_of_the_Land)",
+   "track": "Lord_of_the_Land",
+   "start": 275.88,
+   "end": 437.88,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M6",
+   "name": "I (Angevin)",
+   "track": "Angevin",
+   "start": 435.88,
+   "end": 539.11,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M7",
+   "name": "II (Crusade)",
+   "track": "Crusade",
+   "start": 538.11,
+   "end": 661.16,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M8",
+   "name": "II (Despair_and_Triumph)",
+   "track": "Despair_and_Triumph",
+   "start": 659.16,
+   "end": 928.08,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M2b",
+   "name": "Subscribe (archive theme)",
+   "track": "Deliberate_Thought",
+   "start": 927.28,
+   "end": 946.1,
+   "offset": 30.0,
+   "fade_in": 1.0,
+   "fade_out": 2.0,
+   "gain_db": -1
+  },
+  {
+   "cue": "M9",
+   "name": "III (Oppressive_Gloom)",
+   "track": "Oppressive_Gloom",
+   "start": 944.9,
+   "end": 1094.61,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M10",
+   "name": "IV (Virtutes_Instrumenti)",
+   "track": "Virtutes_Instrumenti",
+   "start": 1093.61,
+   "end": 1262.19,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M11",
+   "name": "V (Dark_Times)",
+   "track": "Dark_Times",
+   "start": 1261.19,
+   "end": 1387.04,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M12",
+   "name": "V (Interloper)",
+   "track": "Interloper",
+   "start": 1385.04,
+   "end": 1639.87,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M13",
+   "name": "VI (Angevin)",
+   "track": "Angevin",
+   "start": 1638.87,
+   "end": 1860.8,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M14",
+   "name": "VII (Mysterioso_March)",
+   "track": "Mysterioso_March",
+   "start": 1859.8,
+   "end": 1938.71,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M15",
+   "name": "VII (Phantasm)",
+   "track": "Phantasm",
+   "start": 1936.71,
+   "end": 2067.07,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M16",
+   "name": "VIII (Night_Vigil)",
+   "track": "Night_Vigil",
+   "start": 2066.07,
+   "end": 2313.14,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M17",
+   "name": "IX (Oppressive_Gloom)",
+   "track": "Oppressive_Gloom",
+   "start": 2312.14,
+   "end": 2488.51,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M18",
+   "name": "IX (Long_Note_Two)",
+   "track": "Long_Note_Two",
+   "start": 2486.51,
+   "end": 2538.31,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M19",
+   "name": "X (Sovereign)",
+   "track": "Sovereign",
+   "start": 2537.31,
+   "end": 2779.12,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "gain_db": 0
+  },
+  {
+   "cue": "M99",
+   "name": "Outro (archive theme)",
+   "track": "Deliberate_Thought",
+   "start": 2777.92,
+   "end": 2813.54,
+   "offset": 30.0,
+   "fade_in": 2.0,
+   "fade_out": 3.0,
+   "gain_db": -2
+  }
+ ],
+ "sfx": [
+  {
+   "type": "wind",
+   "start": 0.0,
+   "end": 20.0,
+   "level_db": -38,
+   "note": "low wind under the hook (the Doom)"
+  }
+ ],
+ "silences": []
+}

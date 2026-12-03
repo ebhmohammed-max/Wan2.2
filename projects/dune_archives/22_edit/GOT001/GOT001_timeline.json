@@ -1,0 +1,10038 @@
+{
+"episode": "GOT001",
+"version": "v2",
+"duration": 624.99,
+"fps": 24,
+"ident": [
+35.32,
+39.92
+],
+"sections": {
+"H": {
+"gap_start": 0.45,
+"start": 0.45,
+"end": 34.27,
+"last_word_end": 33.92,
+"num": null,
+"name": "Hook"
+},
+"P": {
+"gap_start": 39.92,
+"start": 39.92,
+"end": 86.95,
+"last_word_end": 86.6,
+"num": null,
+"name": "Prologue: The Castle of Ghosts"
+},
+"I": {
+"gap_start": 86.95,
+"start": 89.35,
+"end": 144.18,
+"last_word_end": 143.84,
+"num": "I",
+"name": "The Thirteenth Lord Commander"
+},
+"II": {
+"gap_start": 144.18,
+"start": 146.58,
+"end": 204.01,
+"last_word_end": 203.66,
+"num": "II",
+"name": "The Corpse Queen"
+},
+"CA": {
+"gap_start": 204.01,
+"start": 205.01,
+"end": 214.06,
+"last_word_end": 213.71,
+"num": null,
+"name": "Subscribe"
+},
+"III": {
+"gap_start": 214.66,
+"start": 217.06,
+"end": 269.72,
+"last_word_end": 269.37,
+"num": "III",
+"name": "Two Kings Against One"
+},
+"IV": {
+"gap_start": 269.72,
+"start": 272.12,
+"end": 337.91,
+"last_word_end": 337.56,
+"num": "IV",
+"name": "A Stark of Winterfell"
+},
+"V": {
+"gap_start": 337.91,
+"start": 340.31,
+"end": 398.22,
+"last_word_end": 397.87,
+"num": "V",
+"name": "The Black Gate"
+},
+"VI": {
+"gap_start": 398.22,
+"start": 400.62,
+"end": 461.51,
+"last_word_end": 461.16,
+"num": "VI",
+"name": "The King of the Dead"
+},
+"VII": {
+"gap_start": 461.51,
+"start": 463.91,
+"end": 517.99,
+"last_word_end": 517.64,
+"num": "VII",
+"name": "The Legend in the Books"
+},
+"VIII": {
+"gap_start": 517.99,
+"start": 520.39,
+"end": 597.92,
+"last_word_end": 597.57,
+"num": "VIII",
+"name": "The Ranger with Cold Hands"
+},
+"CB": {
+"gap_start": 597.92,
+"start": 599.12,
+"end": 619.34,
+"last_word_end": 618.99,
+"num": null,
+"name": "Outro"
+}
+},
+"shots": [
+{
+"t0": 0.0,
+"key": "B002S011",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "H",
+"anchor": "On television",
+"t1": 3.78
+},
+{
+"t0": 3.78,
+"key": "B002S012",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "H",
+"anchor": "A crown",
+"t1": 6.46
+},
+{
+"t0": 6.46,
+"key": "B002S013",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "H",
+"anchor": "He raises",
+"t1": 9.3
+},
+{
+"t0": 9.3,
+"key": "B002S014",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "H",
+"anchor": "and when",
+"t1": 13.6
+},
+{
+"t0": 13.6,
+"key": "B002S015",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "H",
+"anchor": "But the books",
+"t1": 17.24
+},
+{
+"t0": 17.24,
+"key": "B001S001",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "H",
+"anchor": "In the books",
+"t1": 20.3
+},
+{
+"t0": 20.3,
+"key": "B002S016",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "H",
+"anchor": "A brother",
+"t1": 23.52
+},
+{
+"t0": 23.52,
+"key": "B001S002",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "H",
+"anchor": "whose skin",
+"t1": 28.94
+},
+{
+"t0": 28.94,
+"key": "B002S017",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "H",
+"anchor": "When it",
+"t1": 32.66
+},
+{
+"t0": 32.66,
+"key": "B002S018",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "H",
+"anchor": "So who",
+"t1": 35.32
+},
+{
+"t0": 35.32,
+"key": "B015S141",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IDENT",
+"anchor": "(ident)",
+"t1": 39.92
+},
+{
+"t0": 39.92,
+"key": "B001S009",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "On the Wall",
+"t1": 45.28
+},
+{
+"t0": 45.28,
+"key": "B002S019",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "They call",
+"t1": 47.69
+},
+{
+"t0": 47.69,
+"key": "B002S020",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "Its towers",
+"t1": 49.49
+},
+{
+"t0": 49.49,
+"key": "B003S021",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "Its halls",
+"t1": 52.71
+},
+{
+"t0": 52.71,
+"key": "B003S022",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "For two",
+"t1": 56.66
+},
+{
+"t0": 56.66,
+"key": "B003S023",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "When young",
+"t1": 59.82
+},
+{
+"t0": 59.82,
+"key": "B001S004",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "he remembers",
+"t1": 64.38
+},
+{
+"t0": 64.38,
+"key": "B003S024",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "Here, the Rat",
+"t1": 70.22
+},
+{
+"t0": 70.22,
+"key": "B003S025",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "Here, the seventy-nine",
+"t1": 75.32
+},
+{
+"t0": 75.32,
+"key": "B015S143",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "and still",
+"t1": 79.04
+},
+{
+"t0": 79.04,
+"key": "B003S026",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "And here",
+"t1": 83.24
+},
+{
+"t0": 83.24,
+"key": "B003S027",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "P",
+"anchor": "until his",
+"t1": 86.95
+},
+{
+"t0": 86.95,
+"key": "B003S028",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "The story",
+"t1": 94.97
+},
+{
+"t0": 94.97,
+"key": "B003S029",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "When the darkness",
+"t1": 100.89
+},
+{
+"t0": 100.89,
+"key": "B003S030",
+"recipe": "PAN_RL",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "Legend says",
+"t1": 106.63
+},
+{
+"t0": 106.63,
+"key": "B004S031",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "and the children",
+"t1": 108.88
+},
+{
+"t0": 108.88,
+"key": "B004S032",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "And they",
+"t1": 112.26
+},
+{
+"t0": 112.26,
+"key": "B004S033",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "The Night's Watch:",
+"t1": 120.8
+},
+{
+"t0": 120.8,
+"key": "B004S034",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "The Night's King",
+"t1": 124.78
+},
+{
+"t0": 124.78,
+"key": "B001S003",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "Old Nan",
+"t1": 128.28
+},
+{
+"t0": 128.28,
+"key": "B004S035",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "\"And that",
+"t1": 134.32
+},
+{
+"t0": 134.32,
+"key": "B004S036",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "Fear is",
+"t1": 138.92
+},
+{
+"t0": 138.92,
+"key": "B004S037",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "I",
+"anchor": "A man who",
+"t1": 144.18
+},
+{
+"t0": 144.18,
+"key": "B004S038",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "One night",
+"t1": 149.88
+},
+{
+"t0": 149.88,
+"key": "B004S039",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "A woman",
+"t1": 152.89
+},
+{
+"t0": 152.89,
+"key": "B015S147",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "eyes like",
+"t1": 155.17
+},
+{
+"t0": 155.17,
+"key": "B004S040",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "Fearing nothing",
+"t1": 157.33
+},
+{
+"t0": 157.33,
+"key": "B005S041",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "and caught",
+"t1": 162.49
+},
+{
+"t0": 162.49,
+"key": "B005S042",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "And with",
+"t1": 167.47
+},
+{
+"t0": 167.47,
+"key": "B005S043",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "The books",
+"t1": 170.23
+},
+{
+"t0": 170.23,
+"key": "B005S044",
+"recipe": "PAN_RL",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "But skin",
+"t1": 175.77
+},
+{
+"t0": 175.77,
+"key": "B005S045",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "And the tales",
+"t1": 179.67
+},
+{
+"t0": 179.67,
+"key": "B005S046",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "He brought",
+"t1": 182.75
+},
+{
+"t0": 182.75,
+"key": "B005S047",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "and proclaimed",
+"t1": 187.63
+},
+{
+"t0": 187.63,
+"key": "B005S048",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "With strange",
+"t1": 192.39
+},
+{
+"t0": 192.39,
+"key": "B005S049",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "The men",
+"t1": 196.81
+},
+{
+"t0": 196.81,
+"key": "B005S050",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "II",
+"anchor": "For thirteen",
+"t1": 204.01
+},
+{
+"t0": 204.01,
+"key": "B006S051",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "CA",
+"anchor": "Before we",
+"t1": 209.75
+},
+{
+"t0": 209.75,
+"key": "B015S146",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "CA",
+"anchor": "if you want",
+"t1": 214.66
+},
+{
+"t0": 214.66,
+"key": "B006S052",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "His fall",
+"t1": 221.12
+},
+{
+"t0": 221.12,
+"key": "B006S053",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "an alliance",
+"t1": 223.82
+},
+{
+"t0": 223.82,
+"key": "B001S008",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "The King",
+"t1": 226.22
+},
+{
+"t0": 226.22,
+"key": "B001S007",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "and Joramun",
+"t1": 232.38
+},
+{
+"t0": 232.38,
+"key": "B006S054",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "and woke",
+"t1": 235.2
+},
+{
+"t0": 235.2,
+"key": "B006S055",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "A Stark",
+"t1": 237.84
+},
+{
+"t0": 237.84,
+"key": "B015S148",
+"recipe": "PAN_RL",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "Men who",
+"t1": 240.58
+},
+{
+"t0": 240.58,
+"key": "B006S056",
+"recipe": "PAN_RL",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "now marching",
+"t1": 243.94
+},
+{
+"t0": 243.94,
+"key": "B006S057",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "They broke",
+"t1": 249.02
+},
+{
+"t0": 249.02,
+"key": "B006S058",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "Then they",
+"t1": 252.9
+},
+{
+"t0": 252.9,
+"key": "B006S059",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "He had",
+"t1": 255.96
+},
+{
+"t0": 255.96,
+"key": "B006S060",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "So every",
+"t1": 259.13
+},
+{
+"t0": 259.13,
+"key": "B007S061",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "His deeds",
+"t1": 262.05
+},
+{
+"t0": 262.05,
+"key": "B002S017",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "Even his",
+"t1": 264.35
+},
+{
+"t0": 264.35,
+"key": "B007S062",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "III",
+"anchor": "That is why",
+"t1": 269.72
+},
+{
+"t0": 269.72,
+"key": "B007S063",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "But Old",
+"t1": 274.32
+},
+{
+"t0": 274.32,
+"key": "B007S064",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "She always",
+"t1": 277.46
+},
+{
+"t0": 277.46,
+"key": "B007S065",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "\"Some say",
+"t1": 279.26
+},
+{
+"t0": 279.26,
+"key": "B007S066",
+"recipe": "PAN_RL",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "Some say a",
+"t1": 284.38
+},
+{
+"t0": 284.38,
+"key": "B007S067",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "Some would",
+"t1": 289.54
+},
+{
+"t0": 289.54,
+"key": "B007S068",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "\"He never",
+"t1": 291.69
+},
+{
+"t0": 291.69,
+"key": "B007S069",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "\"He was a Stark, the",
+"t1": 296.03
+},
+{
+"t0": 296.03,
+"key": "B007S070",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "Then she",
+"t1": 298.35
+},
+{
+"t0": 298.35,
+"key": "B008S071",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "\"He was a Stark of",
+"t1": 301.64
+},
+{
+"t0": 301.64,
+"key": "B008S072",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "Mayhaps",
+"t1": 304.2
+},
+{
+"t0": 304.2,
+"key": "B008S073",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "She said",
+"t1": 307.26
+},
+{
+"t0": 307.26,
+"key": "B008S074",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "\"Night's King",
+"t1": 310.35
+},
+{
+"t0": 310.35,
+"key": "B008S075",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "But the night",
+"t1": 313.43
+},
+{
+"t0": 313.43,
+"key": "B008S076",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "It is not",
+"t1": 315.63
+},
+{
+"t0": 315.63,
+"key": "B015S149",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "House Stark",
+"t1": 318.06
+},
+{
+"t0": 318.06,
+"key": "B003S030",
+"recipe": "PAN_RL",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "Brandon the Builder.",
+"t1": 319.7
+},
+{
+"t0": 319.7,
+"key": "B008S077",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "Brandon the Shipwright",
+"t1": 323.14
+},
+{
+"t0": 323.14,
+"key": "B008S078",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "Brandon the Burner.",
+"t1": 324.65
+},
+{
+"t0": 324.65,
+"key": "B008S079",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "Bran's own",
+"t1": 327.45
+},
+{
+"t0": 327.45,
+"key": "B008S080",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "A Stark brother",
+"t1": 331.7
+},
+{
+"t0": 331.7,
+"key": "B009S081",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "IV",
+"anchor": "The family",
+"t1": 337.91
+},
+{
+"t0": 337.91,
+"key": "B009S082",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "The Nightfort",
+"t1": 343.05
+},
+{
+"t0": 343.05,
+"key": "B009S083",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "In its",
+"t1": 346.93
+},
+{
+"t0": 346.93,
+"key": "B009S084",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "there is a door",
+"t1": 348.83
+},
+{
+"t0": 348.83,
+"key": "B001S010",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "The Watch",
+"t1": 351.69
+},
+{
+"t0": 351.69,
+"key": "B009S085",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "But it",
+"t1": 353.55
+},
+{
+"t0": 353.55,
+"key": "B015S144",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "It is pale",
+"t1": 357.6
+},
+{
+"t0": 357.6,
+"key": "B009S086",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "and it has",
+"t1": 359.56
+},
+{
+"t0": 359.56,
+"key": "B009S087",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "When Bran's",
+"t1": 361.4
+},
+{
+"t0": 361.4,
+"key": "B009S088",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "the face",
+"t1": 363.56
+},
+{
+"t0": 363.56,
+"key": "B009S089",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "\"Who are",
+"t1": 366.03
+},
+{
+"t0": 366.03,
+"key": "B001S005",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "A brother",
+"t1": 368.63
+},
+{
+"t0": 368.63,
+"key": "B009S090",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "answers",
+"t1": 371.59
+},
+{
+"t0": 371.59,
+"key": "B010S091",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "\"I am the sword",
+"t1": 373.68
+},
+{
+"t0": 373.68,
+"key": "B010S092",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "I am the watcher",
+"t1": 375.57
+},
+{
+"t0": 375.57,
+"key": "B010S093",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "I am the shield",
+"t1": 378.75
+},
+{
+"t0": 378.75,
+"key": "B010S094",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "\"Then pass",
+"t1": 383.23
+},
+{
+"t0": 383.23,
+"key": "B010S095",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "and they walk",
+"t1": 387.19
+},
+{
+"t0": 387.19,
+"key": "B010S096",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "A secret",
+"t1": 393.47
+},
+{
+"t0": 393.47,
+"key": "B010S097",
+"recipe": "HOLD",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "The books",
+"t1": 396.11
+},
+{
+"t0": 396.11,
+"key": "B010S098",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "V",
+"anchor": "But it is",
+"t1": 398.22
+},
+{
+"t0": 398.22,
+"key": "B010S099",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "Then, in",
+"t1": 404.86
+},
+{
+"t0": 404.86,
+"key": "B010S100",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "In the fourth",
+"t1": 409.12
+},
+{
+"t0": 409.12,
+"key": "B011S101",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "to an altar",
+"t1": 411.0
+},
+{
+"t0": 411.0,
+"key": "B002S012",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "A crown",
+"t1": 414.34
+},
+{
+"t0": 414.34,
+"key": "B011S102",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "He touches",
+"t1": 418.75
+},
+{
+"t0": 418.75,
+"key": "B015S145",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "HBO's",
+"t1": 422.59
+},
+{
+"t0": 422.59,
+"key": "B011S103",
+"recipe": "HOLD",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "then quietly",
+"t1": 424.78
+},
+{
+"t0": 424.78,
+"key": "B002S011",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "The show's",
+"t1": 427.58
+},
+{
+"t0": 427.58,
+"key": "B011S104",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "At Hardhome",
+"t1": 429.76
+},
+{
+"t0": 429.76,
+"key": "B015S142",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "and the dead",
+"t1": 432.06
+},
+{
+"t0": 432.06,
+"key": "B011S105",
+"recipe": "PAN_RL",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "Beyond the",
+"t1": 437.4
+},
+{
+"t0": 437.4,
+"key": "B011S106",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "In the sixth",
+"t1": 440.66
+},
+{
+"t0": 440.66,
+"key": "B011S107",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "Long ago",
+"t1": 448.5
+},
+{
+"t0": 448.5,
+"key": "B011S108",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "He became",
+"t1": 450.89
+},
+{
+"t0": 450.89,
+"key": "B011S109",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "At Winterfell",
+"t1": 457.13
+},
+{
+"t0": 457.13,
+"key": "B011S110",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "and his entire",
+"t1": 459.78
+},
+{
+"t0": 459.78,
+"key": "B012S111",
+"recipe": "HOLD",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VI",
+"anchor": "None of",
+"t1": 461.51
+},
+{
+"t0": 461.51,
+"key": "B012S112",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "So are",
+"t1": 465.59
+},
+{
+"t0": 465.59,
+"key": "B002S015",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "and the book's",
+"t1": 468.91
+},
+{
+"t0": 468.91,
+"key": "B012S113",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "In the books",
+"t1": 472.17
+},
+{
+"t0": 472.17,
+"key": "B001S001",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "There, the",
+"t1": 476.17
+},
+{
+"t0": 476.17,
+"key": "B012S114",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "like Lann",
+"t1": 477.33
+},
+{
+"t0": 477.33,
+"key": "B003S030",
+"recipe": "PAN_RL",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "and Brandon",
+"t1": 479.27
+},
+{
+"t0": 479.27,
+"key": "B012S115",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "and no more",
+"t1": 483.2
+},
+{
+"t0": 483.2,
+"key": "B012S116",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "A legend, like",
+"t1": 486.8
+},
+{
+"t0": 486.8,
+"key": "B003S029",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "and the builder",
+"t1": 489.94
+},
+{
+"t0": 489.94,
+"key": "B012S117",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "He may",
+"t1": 492.74
+},
+{
+"t0": 492.74,
+"key": "B012S118",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "Notice",
+"t1": 494.62
+},
+{
+"t0": 494.62,
+"key": "B004S034",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "The books call",
+"t1": 500.9
+},
+{
+"t0": 500.9,
+"key": "B012S119",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "And the books",
+"t1": 504.68
+},
+{
+"t0": 504.68,
+"key": "B012S120",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "No one in",
+"t1": 509.9
+},
+{
+"t0": 509.9,
+"key": "B013S121",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "No one knows",
+"t1": 512.26
+},
+{
+"t0": 512.26,
+"key": "B013S122",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VII",
+"anchor": "The children",
+"t1": 517.99
+},
+{
+"t0": 517.99,
+"key": "B013S123",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "But the books",
+"t1": 524.79
+},
+{
+"t0": 524.79,
+"key": "B013S124",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "In the last",
+"t1": 529.19
+},
+{
+"t0": 529.19,
+"key": "B001S006",
+"recipe": "PAN_LR",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "He wears",
+"t1": 536.13
+},
+{
+"t0": 536.13,
+"key": "B013S125",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "His hands",
+"t1": 539.25
+},
+{
+"t0": 539.25,
+"key": "B013S126",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "He cannot",
+"t1": 541.43
+},
+{
+"t0": 541.43,
+"key": "B013S127",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "\"There are",
+"t1": 546.21
+},
+{
+"t0": 546.21,
+"key": "B013S128",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "The children",
+"t1": 552.25
+},
+{
+"t0": 552.25,
+"key": "B013S129",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "Readers",
+"t1": 554.33
+},
+{
+"t0": 554.33,
+"key": "B013S130",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "Some believe",
+"t1": 557.67
+},
+{
+"t0": 557.67,
+"key": "B014S131",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "A few",
+"t1": 560.45
+},
+{
+"t0": 560.45,
+"key": "B014S132",
+"recipe": "PAN_RL",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "And beyond",
+"t1": 564.53
+},
+{
+"t0": 564.53,
+"key": "B014S133",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "\"We opened",
+"t1": 566.67
+},
+{
+"t0": 566.67,
+"key": "B014S134",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "the wildling",
+"t1": 571.51
+},
+{
+"t0": 571.51,
+"key": "B001S007",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "The horn",
+"t1": 575.0
+},
+{
+"t0": 575.0,
+"key": "B014S135",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "The books explain",
+"t1": 577.82
+},
+{
+"t0": 577.82,
+"key": "B014S136",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "The Winds",
+"t1": 586.35
+},
+{
+"t0": 586.35,
+"key": "B014S137",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "So for now",
+"t1": 590.88
+},
+{
+"t0": 590.88,
+"key": "B008S074",
+"recipe": "DRIFT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "A man by",
+"t1": 592.47
+},
+{
+"t0": 592.47,
+"key": "B014S138",
+"recipe": "TILT_UP",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "A legend",
+"t1": 594.09
+},
+{
+"t0": 594.09,
+"key": "B014S139",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "VIII",
+"anchor": "And a Stark",
+"t1": 597.92
+},
+{
+"t0": 597.92,
+"key": "B014S140",
+"recipe": "PUSH_IN",
+"focus": [
+0.5,
+0.5
+],
+"sid": "CB",
+"anchor": "So, was",
+"t1": 617.13
+},
+{
+"t0": 617.13,
+"key": "B015S150",
+"recipe": "PULL_OUT",
+"focus": [
+0.5,
+0.5
+],
+"sid": "CB",
+"anchor": "The archive",
+"t1": 624.99
+}
+],
+"graphics": [
+{
+"kind": "TITLE",
+"t0": 32.67,
+"t1": 35.67,
+"p": {
+"kicker": "THE MYTHIC ARCHIVES PRESENTS",
+"title": "THE NIGHT KING",
+"sub": "Who Was He Really?"
+}
+},
+{
+"kind": "IDENT",
+"t0": 35.32,
+"t1": 39.92,
+"p": {
+"title": "THE MYTHIC ARCHIVES",
+"tag": "WESTEROS  \u2022  ARRAKIS  \u2022  MIDDLE-EARTH",
+"sub": "A MYTHIC ARCHIVES PRODUCTION  \u00b7  WESTEROS  \u00b7  RECORD 001"
+}
+},
+{
+"kind": "PLACE",
+"t0": 39.87,
+"t1": 43.87,
+"p": {
+"place": "THE NIGHTFORT",
+"sub": "The Wall \u00b7 abandoned two hundred years"
+}
+},
+{
+"kind": "NAME",
+"t0": 56.67,
+"t1": 60.07,
+"p": {
+"name": "BRAN STARK",
+"role": "Heir of Winterfell"
+}
+},
+{
+"kind": "CHAPTER",
+"t0": 86.95,
+"t1": 90.25,
+"p": {
+"num": "I",
+"title": "The Thirteenth Lord Commander"
+}
+},
+{
+"kind": "STAT",
+"t0": 98.28,
+"t1": 101.68,
+"p": {
+"value": 700,
+"label": "FEET OF ICE",
+"sub": "The Wall"
+}
+},
+{
+"kind": "NAME",
+"t0": 100.9,
+"t1": 104.5,
+"p": {
+"name": "BRANDON THE BUILDER",
+"role": "First King of Winter \u00b7 legend"
+}
+},
+{
+"kind": "NAME",
+"t0": 122.35,
+"t1": 124.74,
+"p": {
+"name": "THE NIGHT'S KING",
+"role": "13th Lord Commander of the Night's Watch"
+}
+},
+{
+"kind": "NAME",
+"t0": 124.79,
+"t1": 127.99,
+"p": {
+"name": "OLD NAN",
+"role": "Storyteller of Winterfell"
+}
+},
+{
+"kind": "CHAPTER",
+"t0": 144.18,
+"t1": 147.48,
+"p": {
+"num": "II",
+"title": "The Corpse Queen"
+}
+},
+{
+"kind": "NAME",
+"t0": 177.96,
+"t1": 181.56,
+"p": {
+"name": "THE CORPSE QUEEN",
+"role": "Skin white as the moon \u00b7 eyes like blue stars"
+}
+},
+{
+"kind": "STAT",
+"t0": 198.71,
+"t1": 202.11,
+"p": {
+"value": 13,
+"label": "YEARS OF THE NIGHT'S KING",
+"sub": ""
+}
+},
+{
+"kind": "SUB",
+"t0": 209.76,
+"t1": 214.21,
+"p": {
+"click_at": 2.73
+}
+},
+{
+"kind": "CHAPTER",
+"t0": 214.66,
+"t1": 217.96,
+"p": {
+"num": "III",
+"title": "Two Kings Against One"
+}
+},
+{
+"kind": "NAME",
+"t0": 223.83,
+"t1": 226.18,
+"p": {
+"name": "THE KING OF WINTER",
+"role": "House Stark of Winterfell"
+}
+},
+{
+"kind": "NAME",
+"t0": 226.23,
+"t1": 229.63,
+"p": {
+"name": "JORAMUN",
+"role": "King-beyond-the-Wall"
+}
+},
+{
+"kind": "STAT",
+"t0": 265.5,
+"t1": 268.9,
+"p": {
+"value": 8000,
+"label": "YEARS OF SILENCE",
+"sub": ""
+}
+},
+{
+"kind": "CHAPTER",
+"t0": 269.72,
+"t1": 273.02,
+"p": {
+"num": "IV",
+"title": "A Stark of Winterfell"
+}
+},
+{
+"kind": "CHAPTER",
+"t0": 337.91,
+"t1": 341.21,
+"p": {
+"num": "V",
+"title": "The Black Gate"
+}
+},
+{
+"kind": "PLACE",
+"t0": 348.84,
+"t1": 352.44,
+"p": {
+"place": "THE BLACK GATE",
+"sub": "Beneath the Nightfort"
+}
+},
+{
+"kind": "NAME",
+"t0": 367.72,
+"t1": 370.92,
+"p": {
+"name": "SAMWELL TARLY",
+"role": "Brother of the Night's Watch"
+}
+},
+{
+"kind": "CHAPTER",
+"t0": 398.22,
+"t1": 401.52,
+"p": {
+"num": "VI",
+"title": "The King of the Dead"
+}
+},
+{
+"kind": "NOTE",
+"t0": 400.57,
+"t1": 405.17,
+"p": {
+"head": "THE SHOW",
+"body": "Everything in this chapter appears only in the HBO series, not in the books."
+}
+},
+{
+"kind": "CHAPTER",
+"t0": 461.51,
+"t1": 464.81,
+"p": {
+"num": "VII",
+"title": "The Legend in the Books"
+}
+},
+{
+"kind": "NOTE",
+"t0": 472.18,
+"t1": 483.68,
+"p": {
+"head": "IN THE BOOKS",
+"body": "A figure of legend, like Lann the Clever and Brandon the Builder \u2014 no more likely to have survived to the present day than they have."
+}
+},
+{
+"kind": "NOTE",
+"t0": 494.63,
+"t1": 500.23,
+"p": {
+"head": "NIGHT'S KING",
+"body": "The books' spelling: a title, like King in the North. The show's spelling: Night King."
+}
+},
+{
+"kind": "CHAPTER",
+"t0": 517.99,
+"t1": 521.29,
+"p": {
+"num": "VIII",
+"title": "The Ranger with Cold Hands"
+}
+},
+{
+"kind": "NAME",
+"t0": 552.26,
+"t1": 555.46,
+"p": {
+"name": "COLDHANDS",
+"role": "A Dance with Dragons"
+}
+},
+{
+"kind": "END",
+"t0": 599.07,
+"t1": 624.99,
+"p": {
+"kicker": "WATCH NEXT",
+"title": "BEFORE THE FIRST MEN",
+"brand": "A MYTHIC ARCHIVES PRODUCTION",
+"sub": "The Ancient World of Westeros  \u00b7  coming to the archive",
+"q": "TRAITOR \u2014 OR PROPHET?",
+"q_at": 0.05,
+"comment_at": 11.09,
+"like_at": 15.03,
+"sub_at": 15.65
+}
+}
+],
+"words": [
+[
+"On",
+0.45,
+0.65
+],
+[
+"television,",
+0.65,
+1.11
+],
+[
+"he",
+1.81,
+1.89
+],
+[
+"is",
+1.89,
+2.09
+],
+[
+"the",
+2.09,
+2.29
+],
+[
+"king",
+2.29,
+2.57
+],
+[
+"of",
+2.57,
+2.83
+],
+[
+"the",
+2.83,
+2.95
+],
+[
+"dead.",
+2.95,
+3.29
+],
+[
+"A",
+3.84,
+4.02
+],
+[
+"crown",
+4.02,
+4.26
+],
+[
+"of",
+4.26,
+4.46
+],
+[
+"ice",
+4.46,
+4.72
+],
+[
+"grows",
+4.72,
+5.04
+],
+[
+"from",
+5.04,
+5.34
+],
+[
+"his",
+5.34,
+5.52
+],
+[
+"skull.",
+5.52,
+5.9
+],
+[
+"He",
+6.52,
+6.74
+],
+[
+"raises",
+6.74,
+7.1
+],
+[
+"armies",
+7.1,
+7.52
+],
+[
+"with",
+7.52,
+7.8
+],
+[
+"a",
+7.8,
+7.96
+],
+[
+"lift",
+7.96,
+8.18
+],
+[
+"of",
+8.18,
+8.38
+],
+[
+"his",
+8.38,
+8.52
+],
+[
+"arms,",
+8.52,
+8.9
+],
+[
+"and",
+9.36,
+9.54
+],
+[
+"when",
+9.54,
+9.68
+],
+[
+"he",
+9.68,
+9.86
+],
+[
+"finally",
+9.86,
+10.14
+],
+[
+"falls,",
+10.14,
+10.66
+],
+[
+"every",
+11.28,
+11.32
+],
+[
+"dead",
+11.32,
+11.56
+],
+[
+"thing",
+11.56,
+11.78
+],
+[
+"in",
+11.78,
+11.92
+],
+[
+"the",
+11.92,
+12.02
+],
+[
+"world",
+12.02,
+12.24
+],
+[
+"falls",
+12.24,
+12.56
+],
+[
+"with",
+12.56,
+12.84
+],
+[
+"him.",
+12.84,
+13.1
+],
+[
+"But",
+13.66,
+13.92
+],
+[
+"the",
+13.92,
+14.16
+],
+[
+"books",
+14.16,
+14.52
+],
+[
+"tell",
+14.52,
+15.04
+],
+[
+"a",
+15.04,
+15.2
+],
+[
+"very",
+15.2,
+15.5
+],
+[
+"different",
+15.5,
+15.82
+],
+[
+"story.",
+15.82,
+16.36
+],
+[
+"In",
+17.3,
+17.54
+],
+[
+"the",
+17.54,
+17.68
+],
+[
+"books,",
+17.68,
+18.0
+],
+[
+"the",
+18.28,
+18.44
+],
+[
+"Night's",
+18.44,
+18.82
+],
+[
+"King",
+18.82,
+18.96
+],
+[
+"was",
+18.96,
+19.22
+],
+[
+"a",
+19.22,
+19.38
+],
+[
+"man.",
+19.38,
+19.68
+],
+[
+"A",
+20.36,
+20.54
+],
+[
+"brother",
+20.54,
+20.76
+],
+[
+"of",
+20.76,
+21.06
+],
+[
+"the",
+21.06,
+21.2
+],
+[
+"Night's",
+21.2,
+21.64
+],
+[
+"Watch,",
+21.64,
+21.86
+],
+[
+"who",
+22.26,
+22.38
+],
+[
+"fell",
+22.38,
+22.62
+],
+[
+"in",
+22.62,
+22.82
+],
+[
+"love",
+22.82,
+23.0
+],
+[
+"with",
+23.0,
+23.2
+],
+[
+"a",
+23.2,
+23.36
+],
+[
+"woman",
+23.36,
+23.58
+],
+[
+"whose",
+23.58,
+23.88
+],
+[
+"skin",
+23.88,
+24.32
+],
+[
+"was",
+24.32,
+24.56
+],
+[
+"white",
+24.56,
+24.86
+],
+[
+"as",
+24.86,
+25.08
+],
+[
+"the",
+25.08,
+25.26
+],
+[
+"moon,",
+25.26,
+25.58
+],
+[
+"and",
+25.58,
+26.22
+],
+[
+"whose",
+26.22,
+26.42
+],
+[
+"eyes",
+26.42,
+26.84
+],
+[
+"were",
+26.84,
+27.12
+],
+[
+"like",
+27.12,
+27.32
+],
+[
+"blue",
+27.32,
+27.68
+],
+[
+"stars.",
+27.68,
+28.28
+],
+[
+"When",
+29.0,
+29.26
+],
+[
+"it",
+29.26,
+29.38
+],
+[
+"was",
+29.38,
+29.52
+],
+[
+"over,",
+29.52,
+29.88
+],
+[
+"his",
+30.2,
+30.3
+],
+[
+"name",
+30.3,
+30.6
+],
+[
+"was",
+30.6,
+30.82
+],
+[
+"erased",
+30.82,
+31.22
+],
+[
+"from",
+31.22,
+31.58
+],
+[
+"history.",
+31.58,
+32.04
+],
+[
+"So",
+32.72,
+32.94
+],
+[
+"who",
+32.94,
+33.18
+],
+[
+"was",
+33.18,
+33.44
+],
+[
+"he",
+33.44,
+33.68
+],
+[
+"really?",
+33.7,
+33.92
+],
+[
+"On",
+39.92,
+40.16
+],
+[
+"the",
+40.16,
+40.34
+],
+[
+"Wall",
+40.34,
+40.7
+],
+[
+"stands",
+40.7,
+41.08
+],
+[
+"the",
+41.08,
+41.44
+],
+[
+"oldest",
+41.44,
+41.9
+],
+[
+"castle",
+41.9,
+42.32
+],
+[
+"of",
+42.32,
+42.62
+],
+[
+"the",
+42.62,
+42.78
+],
+[
+"Night's",
+42.78,
+43.2
+],
+[
+"Watch,",
+43.2,
+43.4
+],
+[
+"and",
+44.0,
+44.28
+],
+[
+"the",
+44.28,
+44.44
+],
+[
+"largest.",
+44.44,
+44.82
+],
+[
+"They",
+45.34,
+45.61
+],
+[
+"call",
+45.61,
+45.89
+],
+[
+"it",
+45.89,
+46.13
+],
+[
+"the",
+46.13,
+46.39
+],
+[
+"Nightfort.",
+46.39,
+46.93
+],
+[
+"Its",
+47.75,
+47.95
+],
+[
+"towers",
+47.95,
+48.35
+],
+[
+"are",
+48.35,
+48.65
+],
+[
+"broken.",
+48.65,
+48.99
+],
+[
+"Its",
+49.55,
+49.71
+],
+[
+"halls",
+49.71,
+50.11
+],
+[
+"are",
+50.11,
+50.49
+],
+[
+"full",
+50.49,
+50.85
+],
+[
+"of",
+50.85,
+51.17
+],
+[
+"rats",
+51.17,
+51.55
+],
+[
+"and",
+51.55,
+51.89
+],
+[
+"dust.",
+51.89,
+52.23
+],
+[
+"For",
+52.77,
+52.98
+],
+[
+"two",
+52.98,
+53.22
+],
+[
+"hundred",
+53.22,
+53.54
+],
+[
+"years,",
+53.54,
+53.98
+],
+[
+"no",
+54.3,
+54.62
+],
+[
+"brother",
+54.62,
+54.94
+],
+[
+"has",
+54.94,
+55.26
+],
+[
+"lived",
+55.26,
+55.5
+],
+[
+"there.",
+55.5,
+55.84
+],
+[
+"When",
+56.72,
+56.88
+],
+[
+"young",
+56.88,
+57.16
+],
+[
+"Bran",
+57.16,
+57.5
+],
+[
+"Stark",
+57.5,
+57.96
+],
+[
+"shelters",
+57.96,
+58.28
+],
+[
+"inside",
+58.28,
+58.88
+],
+[
+"its",
+58.88,
+59.12
+],
+[
+"walls,",
+59.12,
+59.42
+],
+[
+"he",
+59.88,
+60.12
+],
+[
+"remembers",
+60.12,
+60.54
+],
+[
+"the",
+60.54,
+60.9
+],
+[
+"stories",
+60.9,
+61.24
+],
+[
+"his",
+61.24,
+61.52
+],
+[
+"old",
+61.52,
+61.86
+],
+[
+"nurse",
+61.86,
+62.2
+],
+[
+"told",
+62.2,
+62.52
+],
+[
+"him",
+62.52,
+62.74
+],
+[
+"about",
+62.74,
+62.96
+],
+[
+"this",
+62.96,
+63.2
+],
+[
+"place.",
+63.2,
+63.54
+],
+[
+"Here,",
+64.44,
+64.78
+],
+[
+"the",
+65.34,
+65.56
+],
+[
+"Rat",
+65.56,
+65.88
+],
+[
+"Cook",
+65.88,
+66.26
+],
+[
+"served",
+66.26,
+66.86
+],
+[
+"a",
+66.86,
+67.12
+],
+[
+"king",
+67.12,
+67.42
+],
+[
+"a",
+67.42,
+67.68
+],
+[
+"pie",
+67.68,
+67.98
+],
+[
+"made",
+67.98,
+68.3
+],
+[
+"from",
+68.3,
+68.56
+],
+[
+"the",
+68.56,
+68.7
+],
+[
+"king's",
+68.7,
+69.08
+],
+[
+"own",
+69.08,
+69.2
+],
+[
+"son.",
+69.2,
+69.58
+],
+[
+"Here,",
+70.28,
+70.68
+],
+[
+"the",
+71.2,
+71.28
+],
+[
+"seventy-nine",
+71.28,
+72.02
+],
+[
+"sentinels",
+72.02,
+72.66
+],
+[
+"were",
+72.66,
+72.9
+],
+[
+"sealed",
+72.9,
+73.32
+],
+[
+"into",
+73.32,
+73.64
+],
+[
+"the",
+73.64,
+73.84
+],
+[
+"ice",
+73.84,
+74.1
+],
+[
+"for",
+74.1,
+74.4
+],
+[
+"deserting,",
+74.4,
+75.06
+],
+[
+"and",
+75.38,
+75.7
+],
+[
+"still",
+75.7,
+76.12
+],
+[
+"stand",
+76.12,
+76.56
+],
+[
+"watch,",
+76.56,
+77.02
+],
+[
+"facing",
+77.42,
+77.76
+],
+[
+"north.",
+77.76,
+78.16
+],
+[
+"And",
+79.1,
+79.28
+],
+[
+"here,",
+79.28,
+79.74
+],
+[
+"before",
+80.1,
+80.38
+],
+[
+"all",
+80.38,
+80.7
+],
+[
+"of",
+80.7,
+80.84
+],
+[
+"them,",
+80.84,
+81.1
+],
+[
+"Night's",
+81.62,
+81.96
+],
+[
+"King",
+81.96,
+82.16
+],
+[
+"had",
+82.16,
+82.48
+],
+[
+"reigned,",
+82.48,
+83.04
+],
+[
+"until",
+83.3,
+83.7
+],
+[
+"his",
+83.7,
+83.96
+],
+[
+"name",
+83.96,
+84.38
+],
+[
+"was",
+84.38,
+84.76
+],
+[
+"wiped",
+84.76,
+85.16
+],
+[
+"from",
+85.16,
+85.52
+],
+[
+"the",
+85.52,
+85.68
+],
+[
+"memory",
+85.68,
+85.98
+],
+[
+"of",
+85.98,
+86.26
+],
+[
+"man.",
+86.26,
+86.6
+],
+[
+"The",
+89.35,
+89.49
+],
+[
+"story",
+89.49,
+89.77
+],
+[
+"begins",
+89.77,
+90.19
+],
+[
+"at",
+90.19,
+90.49
+],
+[
+"the",
+90.49,
+90.65
+],
+[
+"end",
+90.65,
+90.89
+],
+[
+"of",
+90.89,
+91.05
+],
+[
+"the",
+91.05,
+91.19
+],
+[
+"Long",
+91.19,
+91.45
+],
+[
+"Night,",
+91.45,
+91.77
+],
+[
+"a",
+92.15,
+92.27
+],
+[
+"winter",
+92.27,
+92.61
+],
+[
+"that",
+92.61,
+93.03
+],
+[
+"lasted",
+93.03,
+93.35
+],
+[
+"a",
+93.35,
+93.61
+],
+[
+"generation.",
+93.61,
+94.07
+],
+[
+"When",
+95.03,
+95.21
+],
+[
+"the",
+95.21,
+95.37
+],
+[
+"darkness",
+95.37,
+95.75
+],
+[
+"finally",
+95.75,
+96.21
+],
+[
+"broke,",
+96.21,
+96.65
+],
+[
+"men",
+97.09,
+97.17
+],
+[
+"raised",
+97.17,
+97.53
+],
+[
+"a",
+97.53,
+97.71
+],
+[
+"Wall",
+97.71,
+97.93
+],
+[
+"of",
+97.93,
+98.13
+],
+[
+"ice",
+98.13,
+98.33
+],
+[
+"seven",
+98.33,
+98.79
+],
+[
+"hundred",
+98.79,
+99.33
+],
+[
+"feet",
+99.33,
+99.67
+],
+[
+"high.",
+99.67,
+100.09
+],
+[
+"Legend",
+100.95,
+101.09
+],
+[
+"says",
+101.09,
+101.51
+],
+[
+"it",
+101.51,
+101.69
+],
+[
+"was",
+101.69,
+101.83
+],
+[
+"built",
+101.83,
+102.17
+],
+[
+"by",
+102.17,
+102.47
+],
+[
+"Brandon",
+102.47,
+102.97
+],
+[
+"the",
+102.97,
+103.25
+],
+[
+"Builder,",
+103.25,
+103.51
+],
+[
+"the",
+103.95,
+104.03
+],
+[
+"first",
+104.03,
+104.43
+],
+[
+"Stark",
+104.43,
+104.89
+],
+[
+"king,",
+104.89,
+105.31
+],
+[
+"with",
+105.61,
+105.83
+],
+[
+"the",
+105.83,
+105.95
+],
+[
+"help",
+105.95,
+106.11
+],
+[
+"of",
+106.11,
+106.45
+],
+[
+"giants",
+106.45,
+106.69
+],
+[
+"and",
+106.69,
+107.21
+],
+[
+"the",
+107.21,
+107.37
+],
+[
+"children",
+107.37,
+107.65
+],
+[
+"of",
+107.65,
+107.93
+],
+[
+"the",
+107.93,
+108.11
+],
+[
+"forest.",
+108.11,
+108.39
+],
+[
+"And",
+108.94,
+109.26
+],
+[
+"they",
+109.26,
+109.4
+],
+[
+"founded",
+109.4,
+109.68
+],
+[
+"a",
+109.68,
+109.92
+],
+[
+"brotherhood",
+109.92,
+110.52
+],
+[
+"to",
+110.52,
+110.86
+],
+[
+"guard",
+110.86,
+111.1
+],
+[
+"it.",
+111.1,
+111.56
+],
+[
+"The",
+112.32,
+112.6
+],
+[
+"Night's",
+112.6,
+113.14
+],
+[
+"Watch:",
+113.14,
+113.54
+],
+[
+"men",
+114.12,
+114.28
+],
+[
+"who",
+114.28,
+114.54
+],
+[
+"took",
+114.54,
+114.72
+],
+[
+"no",
+114.72,
+115.04
+],
+[
+"wives,",
+115.04,
+115.5
+],
+[
+"held",
+115.9,
+116.08
+],
+[
+"no",
+116.08,
+116.34
+],
+[
+"lands,",
+116.34,
+116.72
+],
+[
+"and",
+117.28,
+117.48
+],
+[
+"fathered",
+117.48,
+118.02
+],
+[
+"no",
+118.02,
+118.58
+],
+[
+"children.",
+118.58,
+119.16
+],
+[
+"The",
+120.86,
+121.24
+],
+[
+"Night's",
+121.24,
+121.76
+],
+[
+"King",
+121.76,
+121.92
+],
+[
+"was",
+121.92,
+122.16
+],
+[
+"the",
+122.16,
+122.4
+],
+[
+"thirteenth",
+122.4,
+122.94
+],
+[
+"man",
+122.94,
+123.26
+],
+[
+"to",
+123.26,
+123.5
+],
+[
+"lead",
+123.5,
+123.7
+],
+[
+"them.",
+123.7,
+124.08
+],
+[
+"Old",
+124.84,
+125.06
+],
+[
+"Nan",
+125.06,
+125.3
+],
+[
+"said",
+125.3,
+125.58
+],
+[
+"he",
+125.58,
+125.76
+],
+[
+"was",
+125.76,
+125.88
+],
+[
+"a",
+125.88,
+126.14
+],
+[
+"warrior",
+126.14,
+126.4
+],
+[
+"who",
+126.4,
+126.72
+],
+[
+"knew",
+126.72,
+126.98
+],
+[
+"no",
+126.98,
+127.26
+],
+[
+"fear.",
+127.26,
+127.7
+],
+[
+"\"And",
+128.34,
+128.6
+],
+[
+"that",
+128.6,
+128.8
+],
+[
+"was",
+128.8,
+129.0
+],
+[
+"the",
+129.0,
+129.18
+],
+[
+"fault",
+129.18,
+129.38
+],
+[
+"in",
+129.38,
+129.64
+],
+[
+"him,\"",
+129.64,
+130.0
+],
+[
+"she",
+130.12,
+130.34
+],
+[
+"would",
+130.34,
+130.48
+],
+[
+"add,",
+130.48,
+130.76
+],
+[
+"\"for",
+130.98,
+131.16
+],
+[
+"all",
+131.16,
+131.46
+],
+[
+"men",
+131.46,
+131.8
+],
+[
+"must",
+131.8,
+132.1
+],
+[
+"know",
+132.1,
+132.46
+],
+[
+"fear.\"",
+132.46,
+132.9
+],
+[
+"Fear",
+134.38,
+134.66
+],
+[
+"is",
+134.66,
+134.96
+],
+[
+"what",
+134.96,
+135.16
+],
+[
+"keeps",
+135.16,
+135.4
+],
+[
+"a",
+135.4,
+135.62
+],
+[
+"man",
+135.62,
+135.82
+],
+[
+"on",
+135.82,
+136.16
+],
+[
+"top",
+136.16,
+136.46
+],
+[
+"of",
+136.46,
+136.68
+],
+[
+"the",
+136.68,
+136.76
+],
+[
+"Wall,",
+136.76,
+137.14
+],
+[
+"watching",
+137.52,
+137.72
+],
+[
+"the",
+137.72,
+137.96
+],
+[
+"dark.",
+137.96,
+138.24
+],
+[
+"A",
+138.98,
+139.2
+],
+[
+"man",
+139.2,
+139.46
+],
+[
+"who",
+139.46,
+139.66
+],
+[
+"fears",
+139.66,
+140.04
+],
+[
+"nothing",
+140.04,
+140.62
+],
+[
+"might",
+140.62,
+141.06
+],
+[
+"look",
+141.06,
+141.32
+],
+[
+"at",
+141.32,
+141.5
+],
+[
+"the",
+141.5,
+141.62
+],
+[
+"dark",
+141.62,
+141.9
+],
+[
+"and",
+141.9,
+142.4
+],
+[
+"want",
+142.4,
+142.7
+],
+[
+"to",
+142.7,
+142.96
+],
+[
+"walk",
+142.96,
+143.22
+],
+[
+"into",
+143.22,
+143.54
+],
+[
+"it.",
+143.54,
+143.84
+],
+[
+"One",
+146.58,
+146.88
+],
+[
+"night,",
+146.88,
+147.24
+],
+[
+"from",
+147.52,
+147.7
+],
+[
+"the",
+147.7,
+147.86
+],
+[
+"top",
+147.86,
+148.06
+],
+[
+"of",
+148.06,
+148.2
+],
+[
+"the",
+148.2,
+148.3
+],
+[
+"Wall,",
+148.3,
+148.6
+],
+[
+"he",
+148.82,
+148.94
+],
+[
+"saw",
+148.94,
+149.22
+],
+[
+"her.",
+149.22,
+149.52
+],
+[
+"A",
+149.94,
+150.31
+],
+[
+"woman",
+150.31,
+150.49
+],
+[
+"with",
+150.49,
+150.79
+],
+[
+"skin",
+150.79,
+151.21
+],
+[
+"as",
+151.21,
+151.51
+],
+[
+"white",
+151.51,
+151.81
+],
+[
+"as",
+151.81,
+151.99
+],
+[
+"the",
+151.99,
+152.15
+],
+[
+"moon",
+152.15,
+152.51
+],
+[
+"and",
+152.51,
+152.95
+],
+[
+"eyes",
+152.95,
+153.45
+],
+[
+"like",
+153.45,
+153.77
+],
+[
+"blue",
+153.77,
+154.05
+],
+[
+"stars.",
+154.05,
+154.55
+],
+[
+"Fearing",
+155.23,
+155.57
+],
+[
+"nothing,",
+155.57,
+155.93
+],
+[
+"he",
+156.55,
+156.73
+],
+[
+"chased",
+156.73,
+157.07
+],
+[
+"her,",
+157.07,
+157.39
+],
+[
+"and",
+157.39,
+157.77
+],
+[
+"caught",
+157.77,
+158.09
+],
+[
+"her,",
+158.09,
+158.39
+],
+[
+"and",
+158.39,
+158.61
+],
+[
+"loved",
+158.61,
+158.85
+],
+[
+"her,",
+158.85,
+159.31
+],
+[
+"though",
+159.57,
+159.83
+],
+[
+"her",
+159.83,
+160.03
+],
+[
+"skin",
+160.03,
+160.43
+],
+[
+"was",
+160.43,
+160.67
+],
+[
+"cold",
+160.67,
+161.11
+],
+[
+"as",
+161.11,
+161.39
+],
+[
+"ice.",
+161.39,
+161.71
+],
+[
+"And",
+162.55,
+162.81
+],
+[
+"with",
+162.81,
+162.99
+],
+[
+"his",
+162.99,
+163.21
+],
+[
+"love,",
+163.21,
+163.61
+],
+[
+"Old",
+164.15,
+164.25
+],
+[
+"Nan",
+164.25,
+164.53
+],
+[
+"said,",
+164.53,
+164.95
+],
+[
+"he",
+165.39,
+165.59
+],
+[
+"gave",
+165.59,
+165.81
+],
+[
+"her",
+165.81,
+166.03
+],
+[
+"his",
+166.03,
+166.23
+],
+[
+"soul.",
+166.23,
+166.63
+],
+[
+"The",
+167.53,
+167.83
+],
+[
+"books",
+167.83,
+168.09
+],
+[
+"never",
+168.09,
+168.55
+],
+[
+"say",
+168.55,
+168.87
+],
+[
+"what",
+168.87,
+169.09
+],
+[
+"she",
+169.09,
+169.31
+],
+[
+"was.",
+169.31,
+169.67
+],
+[
+"But",
+170.29,
+170.49
+],
+[
+"skin",
+170.49,
+170.89
+],
+[
+"like",
+170.89,
+171.17
+],
+[
+"that",
+171.17,
+171.49
+],
+[
+"and",
+171.49,
+171.77
+],
+[
+"eyes",
+171.77,
+172.13
+],
+[
+"like",
+172.13,
+172.45
+],
+[
+"blue",
+172.45,
+172.71
+],
+[
+"stars",
+172.71,
+173.27
+],
+[
+"are",
+173.27,
+173.77
+],
+[
+"what",
+173.77,
+174.03
+],
+[
+"the",
+174.03,
+174.25
+],
+[
+"Others",
+174.25,
+174.59
+],
+[
+"look",
+174.59,
+174.87
+],
+[
+"like.",
+174.87,
+175.25
+],
+[
+"And",
+175.83,
+176.09
+],
+[
+"the",
+176.09,
+176.25
+],
+[
+"tales",
+176.25,
+176.77
+],
+[
+"call",
+176.77,
+177.47
+],
+[
+"her",
+177.47,
+177.75
+],
+[
+"the",
+177.75,
+178.01
+],
+[
+"corpse",
+178.01,
+178.29
+],
+[
+"queen.",
+178.29,
+178.73
+],
+[
+"He",
+179.73,
+180.01
+],
+[
+"brought",
+180.01,
+180.29
+],
+[
+"her",
+180.29,
+180.55
+],
+[
+"back",
+180.55,
+180.87
+],
+[
+"through",
+180.87,
+181.43
+],
+[
+"the",
+181.43,
+181.67
+],
+[
+"Wall",
+181.67,
+181.93
+],
+[
+"to",
+181.93,
+182.17
+],
+[
+"the",
+182.17,
+182.33
+],
+[
+"Nightfort,",
+182.33,
+182.81
+],
+[
+"and",
+182.81,
+183.49
+],
+[
+"proclaimed",
+183.49,
+184.07
+],
+[
+"her",
+184.07,
+184.43
+],
+[
+"a",
+184.43,
+184.63
+],
+[
+"queen,",
+184.63,
+184.97
+],
+[
+"and",
+184.97,
+185.57
+],
+[
+"himself",
+185.57,
+186.01
+],
+[
+"her",
+186.01,
+186.31
+],
+[
+"king.",
+186.31,
+186.61
+],
+[
+"With",
+187.69,
+187.93
+],
+[
+"strange",
+187.93,
+188.51
+],
+[
+"sorceries,",
+188.51,
+189.27
+],
+[
+"he",
+189.59,
+189.63
+],
+[
+"bound",
+189.63,
+189.99
+],
+[
+"his",
+189.99,
+190.27
+],
+[
+"sworn",
+190.27,
+190.63
+],
+[
+"brothers",
+190.63,
+191.03
+],
+[
+"to",
+191.03,
+191.31
+],
+[
+"his",
+191.31,
+191.49
+],
+[
+"will.",
+191.49,
+191.75
+],
+[
+"The",
+192.45,
+192.65
+],
+[
+"men",
+192.65,
+192.87
+],
+[
+"who",
+192.87,
+193.11
+],
+[
+"swore",
+193.11,
+193.35
+],
+[
+"to",
+193.35,
+193.61
+],
+[
+"guard",
+193.61,
+193.87
+],
+[
+"the",
+193.87,
+194.11
+],
+[
+"realms",
+194.11,
+194.37
+],
+[
+"of",
+194.37,
+194.63
+],
+[
+"men",
+194.63,
+194.95
+],
+[
+"now",
+194.95,
+195.45
+],
+[
+"served",
+195.45,
+195.87
+],
+[
+"a",
+195.87,
+196.07
+],
+[
+"king",
+196.07,
+196.25
+],
+[
+"of",
+196.25,
+196.49
+],
+[
+"the",
+196.49,
+196.67
+],
+[
+"night.",
+196.67,
+196.87
+],
+[
+"For",
+196.87,
+198.76
+],
+[
+"thirteen",
+198.76,
+199.48
+],
+[
+"years,",
+199.48,
+200.14
+],
+[
+"Night's",
+200.78,
+201.08
+],
+[
+"King",
+201.08,
+201.28
+],
+[
+"and",
+201.28,
+201.66
+],
+[
+"his",
+201.66,
+201.9
+],
+[
+"corpse",
+201.9,
+202.24
+],
+[
+"queen",
+202.24,
+202.68
+],
+[
+"ruled",
+202.68,
+203.14
+],
+[
+"the",
+203.14,
+203.36
+],
+[
+"Wall.",
+203.36,
+203.66
+],
+[
+"Before",
+205.01,
+205.37
+],
+[
+"we",
+205.37,
+205.55
+],
+[
+"find",
+205.55,
+205.77
+],
+[
+"out",
+205.77,
+205.95
+],
+[
+"who",
+205.95,
+206.33
+],
+[
+"brought",
+206.33,
+206.63
+],
+[
+"him",
+206.63,
+206.85
+],
+[
+"down,",
+206.85,
+207.17
+],
+[
+"and",
+207.71,
+207.85
+],
+[
+"what",
+207.85,
+208.01
+],
+[
+"they",
+208.01,
+208.19
+],
+[
+"found",
+208.19,
+208.53
+],
+[
+"when",
+208.53,
+208.77
+],
+[
+"they",
+208.77,
+208.97
+],
+[
+"did:",
+208.97,
+209.31
+],
+[
+"if",
+209.81,
+210.05
+],
+[
+"you",
+210.05,
+210.19
+],
+[
+"want",
+210.19,
+210.45
+],
+[
+"Westeros",
+210.45,
+211.01
+],
+[
+"the",
+211.01,
+211.15
+],
+[
+"way",
+211.15,
+211.31
+],
+[
+"it",
+211.31,
+211.41
+],
+[
+"is",
+211.41,
+211.55
+],
+[
+"in",
+211.55,
+211.65
+],
+[
+"the",
+211.65,
+211.75
+],
+[
+"books,",
+211.75,
+212.03
+],
+[
+"subscribe",
+212.49,
+212.83
+],
+[
+"to",
+212.83,
+213.05
+],
+[
+"the",
+213.05,
+213.15
+],
+[
+"Mythic",
+213.15,
+213.41
+],
+[
+"Archives.",
+213.41,
+213.71
+],
+[
+"His",
+217.06,
+217.28
+],
+[
+"fall",
+217.28,
+217.72
+],
+[
+"took",
+217.72,
+218.0
+],
+[
+"something",
+218.0,
+218.46
+],
+[
+"the",
+218.46,
+218.74
+],
+[
+"North",
+218.74,
+219.02
+],
+[
+"had",
+219.02,
+219.32
+],
+[
+"never",
+219.32,
+219.74
+],
+[
+"seen",
+219.74,
+220.1
+],
+[
+"before:",
+220.1,
+220.66
+],
+[
+"an",
+221.18,
+221.32
+],
+[
+"alliance",
+221.32,
+221.78
+],
+[
+"between",
+221.78,
+222.38
+],
+[
+"enemies.",
+222.38,
+222.92
+],
+[
+"The",
+223.88,
+224.04
+],
+[
+"King",
+224.04,
+224.24
+],
+[
+"of",
+224.24,
+224.42
+],
+[
+"Winter",
+224.42,
+224.76
+],
+[
+"in",
+224.76,
+225.04
+],
+[
+"Winterfell,",
+225.04,
+225.62
+],
+[
+"and",
+226.28,
+226.38
+],
+[
+"Joramun,",
+226.38,
+226.92
+],
+[
+"King-beyond-the-Wall,",
+227.2,
+228.16
+],
+[
+"the",
+228.8,
+228.88
+],
+[
+"wildling",
+228.88,
+229.5
+],
+[
+"who,",
+229.5,
+229.8
+],
+[
+"legends",
+229.98,
+230.2
+],
+[
+"say,",
+230.2,
+230.74
+],
+[
+"blew",
+231.22,
+231.48
+],
+[
+"the",
+231.48,
+231.76
+],
+[
+"Horn",
+231.76,
+231.92
+],
+[
+"of",
+231.92,
+232.1
+],
+[
+"Winter",
+232.1,
+232.44
+],
+[
+"and",
+232.44,
+232.82
+],
+[
+"woke",
+232.82,
+233.14
+],
+[
+"giants",
+233.14,
+233.8
+],
+[
+"from",
+233.8,
+234.12
+],
+[
+"the",
+234.12,
+234.32
+],
+[
+"earth.",
+234.32,
+234.6
+],
+[
+"A",
+235.26,
+235.42
+],
+[
+"Stark",
+235.42,
+235.82
+],
+[
+"and",
+235.82,
+236.28
+],
+[
+"a",
+236.28,
+236.4
+],
+[
+"wildling.",
+236.4,
+237.08
+],
+[
+"Men",
+237.9,
+238.08
+],
+[
+"who",
+238.08,
+238.34
+],
+[
+"had",
+238.34,
+238.48
+],
+[
+"fought",
+238.48,
+238.74
+],
+[
+"each",
+238.74,
+239.0
+],
+[
+"other",
+239.0,
+239.12
+],
+[
+"for",
+239.12,
+239.4
+],
+[
+"generations,",
+239.4,
+240.1
+],
+[
+"now",
+240.64,
+240.9
+],
+[
+"marching",
+240.9,
+241.28
+],
+[
+"together",
+241.28,
+241.76
+],
+[
+"against",
+241.76,
+242.16
+],
+[
+"the",
+242.16,
+242.48
+],
+[
+"Watch",
+242.48,
+242.7
+],
+[
+"itself.",
+242.7,
+243.18
+],
+[
+"They",
+244.0,
+244.32
+],
+[
+"broke",
+244.32,
+244.76
+],
+[
+"the",
+244.76,
+245.04
+],
+[
+"Night's",
+245.04,
+245.42
+],
+[
+"King,",
+245.42,
+245.62
+],
+[
+"and",
+245.62,
+245.98
+],
+[
+"freed",
+245.98,
+246.32
+],
+[
+"his",
+246.32,
+246.58
+],
+[
+"brothers",
+246.58,
+246.9
+],
+[
+"from",
+246.9,
+247.24
+],
+[
+"their",
+247.24,
+247.46
+],
+[
+"bondage.",
+247.46,
+247.86
+],
+[
+"Then",
+249.08,
+249.36
+],
+[
+"they",
+249.36,
+249.56
+],
+[
+"discovered",
+249.56,
+250.0
+],
+[
+"what",
+250.0,
+250.42
+],
+[
+"he",
+250.42,
+250.6
+],
+[
+"had",
+250.6,
+250.68
+],
+[
+"been",
+250.68,
+250.84
+],
+[
+"doing",
+250.84,
+251.18
+],
+[
+"all",
+251.18,
+251.64
+],
+[
+"those",
+251.64,
+251.96
+],
+[
+"years.",
+251.96,
+252.34
+],
+[
+"He",
+252.96,
+253.16
+],
+[
+"had",
+253.16,
+253.28
+],
+[
+"been",
+253.28,
+253.46
+],
+[
+"making",
+253.46,
+253.78
+],
+[
+"sacrifices",
+253.78,
+254.58
+],
+[
+"to",
+254.58,
+255.02
+],
+[
+"the",
+255.02,
+255.18
+],
+[
+"Others.",
+255.18,
+255.48
+],
+[
+"So",
+256.02,
+256.31
+],
+[
+"every",
+256.31,
+256.83
+],
+[
+"record",
+256.83,
+257.15
+],
+[
+"of",
+257.15,
+257.35
+],
+[
+"him",
+257.35,
+257.57
+],
+[
+"was",
+257.57,
+257.81
+],
+[
+"destroyed.",
+257.81,
+258.39
+],
+[
+"His",
+259.19,
+259.39
+],
+[
+"deeds",
+259.39,
+259.83
+],
+[
+"were",
+259.83,
+260.19
+],
+[
+"struck",
+260.19,
+260.55
+],
+[
+"from",
+260.55,
+260.81
+],
+[
+"the",
+260.81,
+261.01
+],
+[
+"histories.",
+261.01,
+261.41
+],
+[
+"Even",
+262.11,
+262.31
+],
+[
+"his",
+262.31,
+262.57
+],
+[
+"name",
+262.57,
+262.93
+],
+[
+"was",
+262.93,
+263.23
+],
+[
+"forbidden.",
+263.23,
+263.61
+],
+[
+"That",
+264.41,
+264.75
+],
+[
+"is",
+264.75,
+264.89
+],
+[
+"why,",
+264.89,
+265.27
+],
+[
+"eight",
+265.55,
+265.69
+],
+[
+"thousand",
+265.69,
+266.11
+],
+[
+"years",
+266.11,
+266.47
+],
+[
+"later,",
+266.47,
+266.87
+],
+[
+"nobody",
+267.23,
+267.41
+],
+[
+"in",
+267.41,
+267.71
+],
+[
+"Westeros",
+267.71,
+268.23
+],
+[
+"knows",
+268.23,
+268.49
+],
+[
+"what",
+268.49,
+268.75
+],
+[
+"he",
+268.75,
+268.91
+],
+[
+"was",
+268.91,
+269.07
+],
+[
+"called.",
+269.07,
+269.37
+],
+[
+"But",
+272.12,
+272.3
+],
+[
+"Old",
+272.3,
+272.58
+],
+[
+"Nan",
+272.58,
+272.92
+],
+[
+"had",
+272.92,
+273.24
+],
+[
+"an",
+273.24,
+273.4
+],
+[
+"idea.",
+273.4,
+273.8
+],
+[
+"She",
+274.38,
+274.6
+],
+[
+"always",
+274.6,
+275.02
+],
+[
+"ended",
+275.02,
+275.46
+],
+[
+"the",
+275.46,
+275.68
+],
+[
+"story",
+275.68,
+275.94
+],
+[
+"the",
+275.94,
+276.14
+],
+[
+"same",
+276.14,
+276.42
+],
+[
+"way.",
+276.42,
+276.76
+],
+[
+"\"Some",
+277.52,
+277.76
+],
+[
+"say",
+277.76,
+278.02
+],
+[
+"he",
+278.02,
+278.2
+],
+[
+"was",
+278.2,
+278.34
+],
+[
+"a",
+278.34,
+278.5
+],
+[
+"Bolton.",
+278.5,
+278.76
+],
+[
+"Some",
+279.32,
+279.5
+],
+[
+"say",
+279.5,
+279.72
+],
+[
+"a",
+279.72,
+279.88
+],
+[
+"Magnar",
+279.88,
+280.32
+],
+[
+"out",
+280.32,
+280.52
+],
+[
+"of",
+280.52,
+280.7
+],
+[
+"Skagos,",
+280.7,
+281.12
+],
+[
+"some",
+281.72,
+281.78
+],
+[
+"say",
+281.78,
+282.1
+],
+[
+"Umber,",
+282.1,
+282.56
+],
+[
+"Flint,",
+282.94,
+283.02
+],
+[
+"or",
+283.28,
+283.4
+],
+[
+"Norrey.",
+283.4,
+283.86
+],
+[
+"Some",
+284.44,
+284.68
+],
+[
+"would",
+284.68,
+284.84
+],
+[
+"have",
+284.84,
+284.96
+],
+[
+"you",
+284.96,
+285.14
+],
+[
+"think",
+285.14,
+285.5
+],
+[
+"he",
+285.5,
+285.74
+],
+[
+"was",
+285.74,
+285.88
+],
+[
+"a",
+285.88,
+286.1
+],
+[
+"Woodfoot,",
+286.1,
+286.56
+],
+[
+"from",
+286.56,
+287.08
+],
+[
+"them",
+287.08,
+287.38
+],
+[
+"who",
+287.38,
+287.64
+],
+[
+"ruled",
+287.64,
+287.94
+],
+[
+"Bear",
+287.94,
+288.2
+],
+[
+"Island.\"",
+288.2,
+288.58
+],
+[
+"\"He",
+289.6,
+289.92
+],
+[
+"never",
+289.92,
+290.16
+],
+[
+"was,\"",
+290.16,
+290.56
+],
+[
+"she",
+290.72,
+290.9
+],
+[
+"said.",
+290.9,
+291.2
+],
+[
+"\"He",
+291.75,
+291.99
+],
+[
+"was",
+291.99,
+292.13
+],
+[
+"a",
+292.13,
+292.47
+],
+[
+"Stark,",
+292.47,
+292.61
+],
+[
+"the",
+293.03,
+293.25
+],
+[
+"brother",
+293.25,
+293.53
+],
+[
+"of",
+293.53,
+293.85
+],
+[
+"the",
+293.85,
+293.99
+],
+[
+"man",
+293.99,
+294.21
+],
+[
+"who",
+294.21,
+294.41
+],
+[
+"brought",
+294.41,
+294.59
+],
+[
+"him",
+294.59,
+294.81
+],
+[
+"down.\"",
+294.81,
+295.13
+],
+[
+"Then",
+296.09,
+296.33
+],
+[
+"she",
+296.33,
+296.55
+],
+[
+"pinched",
+296.55,
+296.93
+],
+[
+"little",
+296.93,
+297.11
+],
+[
+"Bran's",
+297.11,
+297.57
+],
+[
+"nose.",
+297.57,
+297.81
+],
+[
+"\"He",
+298.41,
+298.65
+],
+[
+"was",
+298.65,
+298.79
+],
+[
+"a",
+298.79,
+298.97
+],
+[
+"Stark",
+298.97,
+299.25
+],
+[
+"of",
+299.25,
+299.45
+],
+[
+"Winterfell,",
+299.45,
+300.03
+],
+[
+"and",
+300.21,
+300.35
+],
+[
+"who",
+300.35,
+300.59
+],
+[
+"can",
+300.59,
+300.79
+],
+[
+"say?",
+300.79,
+301.15
+],
+[
+"Mayhaps",
+301.7,
+302.1
+],
+[
+"his",
+302.1,
+302.32
+],
+[
+"name",
+302.32,
+302.56
+],
+[
+"was",
+302.56,
+302.82
+],
+[
+"Brandon.\"",
+302.82,
+303.26
+],
+[
+"She",
+304.26,
+304.64
+],
+[
+"said",
+304.64,
+304.84
+],
+[
+"one",
+304.84,
+305.06
+],
+[
+"more",
+305.06,
+305.24
+],
+[
+"thing,",
+305.24,
+305.5
+],
+[
+"which",
+305.5,
+305.8
+],
+[
+"Bran",
+305.8,
+306.02
+],
+[
+"never",
+306.02,
+306.3
+],
+[
+"forgot.",
+306.3,
+306.74
+],
+[
+"\"Night's",
+307.32,
+307.66
+],
+[
+"King",
+307.66,
+307.82
+],
+[
+"was",
+307.82,
+308.06
+],
+[
+"only",
+308.06,
+308.4
+],
+[
+"a",
+308.4,
+308.58
+],
+[
+"man",
+308.58,
+308.8
+],
+[
+"by",
+308.8,
+309.1
+],
+[
+"light",
+309.1,
+309.36
+],
+[
+"of",
+309.36,
+309.56
+],
+[
+"day.",
+309.56,
+309.86
+],
+[
+"But",
+310.41,
+310.65
+],
+[
+"the",
+310.65,
+310.85
+],
+[
+"night",
+310.85,
+311.13
+],
+[
+"was",
+311.13,
+311.57
+],
+[
+"his",
+311.57,
+311.87
+],
+[
+"to",
+311.87,
+312.23
+],
+[
+"rule.\"",
+312.23,
+312.57
+],
+[
+"It",
+313.49,
+313.75
+],
+[
+"is",
+313.75,
+313.87
+],
+[
+"not",
+313.87,
+314.09
+],
+[
+"a",
+314.09,
+314.25
+],
+[
+"strange",
+314.25,
+314.61
+],
+[
+"guess.",
+314.61,
+315.03
+],
+[
+"House",
+315.69,
+315.79
+],
+[
+"Stark",
+315.79,
+316.15
+],
+[
+"has",
+316.15,
+316.39
+],
+[
+"always",
+316.39,
+316.79
+],
+[
+"loved",
+316.79,
+317.11
+],
+[
+"the",
+317.11,
+317.31
+],
+[
+"name.",
+317.31,
+317.57
+],
+[
+"Brandon",
+318.12,
+318.5
+],
+[
+"the",
+318.5,
+318.72
+],
+[
+"Builder.",
+318.72,
+319.02
+],
+[
+"Brandon",
+319.76,
+319.92
+],
+[
+"the",
+319.92,
+320.2
+],
+[
+"Shipwright,",
+320.2,
+320.66
+],
+[
+"who",
+320.92,
+321.0
+],
+[
+"sailed",
+321.0,
+321.3
+],
+[
+"west",
+321.3,
+321.6
+],
+[
+"and",
+321.6,
+321.86
+],
+[
+"never",
+321.86,
+322.04
+],
+[
+"returned.",
+322.04,
+322.54
+],
+[
+"Brandon",
+323.2,
+323.46
+],
+[
+"the",
+323.46,
+323.76
+],
+[
+"Burner.",
+323.76,
+324.71
+],
+[
+"Bran's",
+324.71,
+325.61
+],
+[
+"own",
+325.61,
+325.89
+],
+[
+"uncle",
+325.89,
+326.33
+],
+[
+"Brandon.",
+326.33,
+326.79
+],
+[
+"A",
+327.51,
+327.65
+],
+[
+"Stark",
+327.65,
+328.05
+],
+[
+"brother",
+328.05,
+328.53
+],
+[
+"bringing",
+328.53,
+329.19
+],
+[
+"down",
+329.19,
+329.77
+],
+[
+"a",
+329.77,
+330.23
+],
+[
+"Stark",
+330.23,
+330.67
+],
+[
+"brother.",
+330.67,
+331.21
+],
+[
+"The",
+331.76,
+332.08
+],
+[
+"family",
+332.08,
+332.4
+],
+[
+"whose",
+332.4,
+332.8
+],
+[
+"words",
+332.8,
+333.22
+],
+[
+"are",
+333.22,
+333.5
+],
+[
+"\"Winter",
+333.5,
+333.78
+],
+[
+"is",
+333.78,
+334.1
+],
+[
+"coming\"",
+334.1,
+334.5
+],
+[
+"may",
+334.5,
+335.14
+],
+[
+"have",
+335.14,
+335.32
+],
+[
+"given",
+335.32,
+335.62
+],
+[
+"the",
+335.62,
+335.82
+],
+[
+"Others",
+335.82,
+336.12
+],
+[
+"their",
+336.12,
+336.44
+],
+[
+"greatest",
+336.44,
+336.98
+],
+[
+"ally.",
+336.98,
+337.56
+],
+[
+"The",
+340.31,
+340.45
+],
+[
+"Nightfort",
+340.45,
+340.93
+],
+[
+"still",
+340.93,
+341.33
+],
+[
+"has",
+341.33,
+341.61
+],
+[
+"one",
+341.61,
+341.97
+],
+[
+"secret.",
+341.97,
+342.47
+],
+[
+"In",
+343.11,
+343.43
+],
+[
+"its",
+343.43,
+343.61
+],
+[
+"kitchens",
+343.61,
+344.01
+],
+[
+"there",
+344.01,
+344.35
+],
+[
+"is",
+344.35,
+344.49
+],
+[
+"an",
+344.49,
+344.65
+],
+[
+"old",
+344.65,
+345.03
+],
+[
+"well,",
+345.03,
+345.31
+],
+[
+"and",
+345.83,
+345.97
+],
+[
+"at",
+345.97,
+346.09
+],
+[
+"the",
+346.09,
+346.23
+],
+[
+"bottom",
+346.23,
+346.45
+],
+[
+"of",
+346.45,
+346.63
+],
+[
+"the",
+346.63,
+346.77
+],
+[
+"well,",
+346.77,
+346.99
+],
+[
+"there",
+346.99,
+347.47
+],
+[
+"is",
+347.47,
+347.61
+],
+[
+"a",
+347.61,
+347.79
+],
+[
+"door.",
+347.79,
+348.07
+],
+[
+"The",
+348.89,
+349.05
+],
+[
+"Watch",
+349.05,
+349.33
+],
+[
+"calls",
+349.33,
+349.63
+],
+[
+"it",
+349.63,
+349.85
+],
+[
+"the",
+349.85,
+350.07
+],
+[
+"Black",
+350.07,
+350.41
+],
+[
+"Gate.",
+350.41,
+350.77
+],
+[
+"But",
+351.75,
+352.03
+],
+[
+"it",
+352.03,
+352.15
+],
+[
+"isn't",
+352.15,
+352.47
+],
+[
+"black",
+352.47,
+352.69
+],
+[
+"at",
+352.69,
+352.85
+],
+[
+"all.",
+352.85,
+353.15
+],
+[
+"It",
+353.61,
+353.88
+],
+[
+"is",
+353.88,
+354.1
+],
+[
+"pale",
+354.1,
+354.42
+],
+[
+"white",
+354.42,
+354.78
+],
+[
+"weirwood,",
+354.78,
+355.44
+],
+[
+"glowing",
+355.8,
+356.0
+],
+[
+"like",
+356.0,
+356.32
+],
+[
+"milk",
+356.32,
+356.64
+],
+[
+"and",
+356.64,
+356.88
+],
+[
+"moonlight,",
+356.88,
+357.38
+],
+[
+"and",
+357.66,
+357.98
+],
+[
+"it",
+357.98,
+358.08
+],
+[
+"has",
+358.08,
+358.24
+],
+[
+"a",
+358.24,
+358.42
+],
+[
+"face.",
+358.42,
+358.72
+],
+[
+"When",
+359.62,
+359.84
+],
+[
+"Bran's",
+359.84,
+360.26
+],
+[
+"party",
+360.26,
+360.52
+],
+[
+"reaches",
+360.52,
+360.86
+],
+[
+"it,",
+360.86,
+361.2
+],
+[
+"the",
+361.46,
+361.58
+],
+[
+"face",
+361.58,
+361.86
+],
+[
+"opens",
+361.86,
+362.26
+],
+[
+"its",
+362.26,
+362.46
+],
+[
+"eyes.",
+362.46,
+362.86
+],
+[
+"\"Who",
+363.62,
+363.88
+],
+[
+"are",
+363.88,
+364.1
+],
+[
+"you?\"",
+364.1,
+364.42
+],
+[
+"it",
+364.97,
+365.07
+],
+[
+"asks.",
+365.07,
+365.43
+],
+[
+"A",
+366.09,
+366.33
+],
+[
+"brother",
+366.33,
+366.55
+],
+[
+"of",
+366.55,
+366.79
+],
+[
+"the",
+366.79,
+366.93
+],
+[
+"Watch,",
+366.93,
+367.27
+],
+[
+"Samwell",
+367.77,
+368.15
+],
+[
+"Tarly,",
+368.15,
+368.69
+],
+[
+"answers",
+368.69,
+369.37
+],
+[
+"with",
+369.37,
+369.67
+],
+[
+"the",
+369.67,
+369.85
+],
+[
+"words",
+369.85,
+370.11
+],
+[
+"of",
+370.11,
+370.33
+],
+[
+"his",
+370.33,
+370.49
+],
+[
+"oath.",
+370.49,
+370.85
+],
+[
+"\"I",
+371.65,
+371.99
+],
+[
+"am",
+371.99,
+372.11
+],
+[
+"the",
+372.11,
+372.29
+],
+[
+"sword",
+372.29,
+372.53
+],
+[
+"in",
+372.53,
+372.71
+],
+[
+"the",
+372.71,
+372.83
+],
+[
+"darkness.",
+372.83,
+373.19
+],
+[
+"I",
+373.74,
+373.82
+],
+[
+"am",
+373.82,
+373.94
+],
+[
+"the",
+373.94,
+374.1
+],
+[
+"watcher",
+374.1,
+374.48
+],
+[
+"on",
+374.48,
+374.64
+],
+[
+"the",
+374.64,
+374.78
+],
+[
+"walls.",
+374.78,
+375.08
+],
+[
+"I",
+375.63,
+375.75
+],
+[
+"am",
+375.75,
+375.87
+],
+[
+"the",
+375.87,
+376.09
+],
+[
+"shield",
+376.09,
+376.35
+],
+[
+"that",
+376.35,
+376.73
+],
+[
+"guards",
+376.73,
+377.03
+],
+[
+"the",
+377.03,
+377.33
+],
+[
+"realms",
+377.33,
+377.53
+],
+[
+"of",
+377.53,
+377.81
+],
+[
+"men.\"",
+377.81,
+378.09
+],
+[
+"\"Then",
+378.81,
+379.13
+],
+[
+"pass,\"",
+379.13,
+379.59
+],
+[
+"the",
+379.91,
+380.07
+],
+[
+"door",
+380.07,
+380.27
+],
+[
+"says.",
+380.27,
+380.59
+],
+[
+"Its",
+381.39,
+381.65
+],
+[
+"mouth",
+381.65,
+381.93
+],
+[
+"opens",
+381.93,
+382.39
+],
+[
+"wide,",
+382.39,
+382.83
+],
+[
+"and",
+383.29,
+383.51
+],
+[
+"they",
+383.51,
+383.63
+],
+[
+"walk",
+383.63,
+383.87
+],
+[
+"through,",
+383.87,
+384.27
+],
+[
+"under",
+384.47,
+384.73
+],
+[
+"the",
+384.73,
+384.89
+],
+[
+"Wall,",
+384.89,
+385.21
+],
+[
+"into",
+385.55,
+385.69
+],
+[
+"the",
+385.69,
+385.91
+],
+[
+"North.",
+385.91,
+386.15
+],
+[
+"A",
+387.25,
+387.59
+],
+[
+"secret",
+387.59,
+387.91
+],
+[
+"door",
+387.91,
+388.19
+],
+[
+"through",
+388.19,
+388.49
+],
+[
+"the",
+388.49,
+388.67
+],
+[
+"Wall,",
+388.67,
+388.99
+],
+[
+"in",
+389.29,
+389.41
+],
+[
+"the",
+389.41,
+389.61
+],
+[
+"castle",
+389.61,
+389.93
+],
+[
+"where",
+389.93,
+390.27
+],
+[
+"a",
+390.27,
+390.41
+],
+[
+"Lord",
+390.41,
+390.61
+],
+[
+"Commander",
+390.61,
+390.99
+],
+[
+"once",
+390.99,
+391.43
+],
+[
+"let",
+391.43,
+391.67
+],
+[
+"the",
+391.67,
+391.85
+],
+[
+"cold",
+391.85,
+392.13
+],
+[
+"inside.",
+392.13,
+392.69
+],
+[
+"The",
+393.53,
+393.85
+],
+[
+"books",
+393.85,
+394.09
+],
+[
+"never",
+394.09,
+394.53
+],
+[
+"connect",
+394.53,
+394.93
+],
+[
+"the",
+394.93,
+395.13
+],
+[
+"two.",
+395.13,
+395.37
+],
+[
+"But",
+396.17,
+396.45
+],
+[
+"it",
+396.45,
+396.57
+],
+[
+"is",
+396.57,
+396.71
+],
+[
+"hard",
+396.71,
+397.07
+],
+[
+"not",
+397.07,
+397.37
+],
+[
+"to",
+397.37,
+397.57
+],
+[
+"wonder.",
+397.57,
+397.87
+],
+[
+"Then,",
+400.62,
+400.88
+],
+[
+"in",
+400.98,
+401.12
+],
+[
+"2014,",
+401.12,
+401.7
+],
+[
+"the",
+402.42,
+402.52
+],
+[
+"show",
+402.52,
+402.72
+],
+[
+"gave",
+402.72,
+402.94
+],
+[
+"the",
+402.94,
+403.16
+],
+[
+"name",
+403.16,
+403.36
+],
+[
+"to",
+403.36,
+403.6
+],
+[
+"someone",
+403.6,
+403.92
+],
+[
+"new.",
+403.92,
+404.26
+],
+[
+"In",
+404.92,
+405.04
+],
+[
+"the",
+405.04,
+405.18
+],
+[
+"fourth",
+405.18,
+405.42
+],
+[
+"season,",
+405.42,
+405.92
+],
+[
+"a",
+406.28,
+406.38
+],
+[
+"White",
+406.38,
+406.6
+],
+[
+"Walker",
+406.6,
+406.98
+],
+[
+"rides",
+406.98,
+407.44
+],
+[
+"through",
+407.44,
+407.7
+],
+[
+"the",
+407.7,
+407.86
+],
+[
+"snow",
+407.86,
+408.22
+],
+[
+"carrying",
+408.22,
+408.68
+],
+[
+"a",
+408.68,
+408.92
+],
+[
+"baby",
+408.92,
+409.18
+],
+[
+"to",
+409.18,
+409.42
+],
+[
+"an",
+409.42,
+409.56
+],
+[
+"altar",
+409.56,
+409.86
+],
+[
+"of",
+409.86,
+410.16
+],
+[
+"ice.",
+410.16,
+410.4
+],
+[
+"A",
+411.06,
+411.24
+],
+[
+"crown",
+411.24,
+411.62
+],
+[
+"of",
+411.62,
+411.94
+],
+[
+"icy",
+411.94,
+412.3
+],
+[
+"horns",
+412.3,
+412.74
+],
+[
+"rises",
+412.74,
+413.2
+],
+[
+"from",
+413.2,
+413.5
+],
+[
+"his",
+413.5,
+413.66
+],
+[
+"head.",
+413.66,
+413.96
+],
+[
+"He",
+414.4,
+414.69
+],
+[
+"touches",
+414.69,
+415.01
+],
+[
+"the",
+415.01,
+415.29
+],
+[
+"child's",
+415.29,
+415.75
+],
+[
+"cheek,",
+415.75,
+416.03
+],
+[
+"and",
+416.35,
+416.45
+],
+[
+"its",
+416.45,
+416.61
+],
+[
+"eyes",
+416.61,
+416.91
+],
+[
+"turn",
+416.91,
+417.27
+],
+[
+"blue.",
+417.27,
+417.69
+],
+[
+"HBO's",
+418.81,
+419.41
+],
+[
+"official",
+419.41,
+419.67
+],
+[
+"guide",
+419.67,
+420.07
+],
+[
+"briefly",
+420.07,
+420.55
+],
+[
+"named",
+420.55,
+420.99
+],
+[
+"him",
+420.99,
+421.21
+],
+[
+"the",
+421.21,
+421.49
+],
+[
+"Night's",
+421.49,
+421.95
+],
+[
+"King,",
+421.95,
+422.19
+],
+[
+"then",
+422.65,
+422.95
+],
+[
+"quietly",
+422.95,
+423.37
+],
+[
+"removed",
+423.37,
+423.85
+],
+[
+"the",
+423.85,
+424.07
+],
+[
+"name.",
+424.07,
+424.29
+],
+[
+"The",
+424.84,
+425.04
+],
+[
+"show's",
+425.04,
+425.38
+],
+[
+"version",
+425.38,
+425.76
+],
+[
+"became",
+425.76,
+426.14
+],
+[
+"its",
+426.14,
+426.36
+],
+[
+"great",
+426.36,
+426.64
+],
+[
+"villain.",
+426.64,
+427.02
+],
+[
+"At",
+427.64,
+427.9
+],
+[
+"Hardhome,",
+427.9,
+428.5
+],
+[
+"he",
+428.92,
+429.0
+],
+[
+"lifts",
+429.0,
+429.26
+],
+[
+"his",
+429.26,
+429.54
+],
+[
+"arms",
+429.54,
+429.82
+],
+[
+"and",
+429.82,
+430.08
+],
+[
+"the",
+430.08,
+430.2
+],
+[
+"dead",
+430.2,
+430.42
+],
+[
+"rise",
+430.42,
+430.7
+],
+[
+"to",
+430.7,
+430.96
+],
+[
+"join",
+430.96,
+431.2
+],
+[
+"him.",
+431.2,
+431.5
+],
+[
+"Beyond",
+432.12,
+432.46
+],
+[
+"the",
+432.46,
+432.66
+],
+[
+"Wall,",
+432.66,
+432.94
+],
+[
+"he",
+433.16,
+433.32
+],
+[
+"brings",
+433.32,
+433.56
+],
+[
+"down",
+433.56,
+433.82
+],
+[
+"one",
+433.82,
+434.0
+],
+[
+"of",
+434.0,
+434.2
+],
+[
+"Daenerys's",
+434.2,
+434.54
+],
+[
+"dragons",
+434.72,
+435.04
+],
+[
+"and",
+435.04,
+435.52
+],
+[
+"raises",
+435.52,
+435.84
+],
+[
+"it",
+435.84,
+436.06
+],
+[
+"as",
+436.06,
+436.2
+],
+[
+"his",
+436.2,
+436.34
+],
+[
+"own.",
+436.34,
+436.66
+],
+[
+"In",
+437.46,
+437.62
+],
+[
+"the",
+437.62,
+437.78
+],
+[
+"sixth",
+437.78,
+438.02
+],
+[
+"season,",
+438.02,
+438.36
+],
+[
+"the",
+438.58,
+438.62
+],
+[
+"show",
+438.62,
+438.8
+],
+[
+"reveals",
+438.8,
+439.22
+],
+[
+"his",
+439.22,
+439.48
+],
+[
+"origin.",
+439.48,
+439.86
+],
+[
+"Long",
+440.72,
+440.9
+],
+[
+"ago,",
+440.9,
+441.22
+],
+[
+"the",
+441.36,
+441.46
+],
+[
+"children",
+441.46,
+441.68
+],
+[
+"of",
+441.68,
+441.9
+],
+[
+"the",
+441.9,
+442.08
+],
+[
+"forest",
+442.08,
+442.4
+],
+[
+"bound",
+442.4,
+442.8
+],
+[
+"a",
+442.8,
+443.02
+],
+[
+"man",
+443.02,
+443.24
+],
+[
+"of",
+443.24,
+443.46
+],
+[
+"the",
+443.46,
+443.6
+],
+[
+"First",
+443.6,
+443.84
+],
+[
+"Men",
+443.84,
+444.12
+],
+[
+"to",
+444.12,
+444.34
+],
+[
+"a",
+444.34,
+444.5
+],
+[
+"weirwood",
+444.5,
+444.84
+],
+[
+"tree",
+444.84,
+445.14
+],
+[
+"and",
+445.14,
+445.58
+],
+[
+"drove",
+445.58,
+445.86
+],
+[
+"a",
+445.86,
+446.12
+],
+[
+"blade",
+446.12,
+446.36
+],
+[
+"of",
+446.36,
+446.58
+],
+[
+"dragonglass",
+446.58,
+447.24
+],
+[
+"into",
+447.24,
+447.54
+],
+[
+"his",
+447.54,
+447.74
+],
+[
+"heart.",
+447.74,
+448.04
+],
+[
+"He",
+448.56,
+448.79
+],
+[
+"became",
+448.79,
+449.09
+],
+[
+"the",
+449.09,
+449.31
+],
+[
+"first",
+449.31,
+449.61
+],
+[
+"White",
+449.61,
+449.85
+],
+[
+"Walker.",
+449.85,
+450.17
+],
+[
+"At",
+450.95,
+451.51
+],
+[
+"Winterfell,",
+451.51,
+452.07
+],
+[
+"in",
+452.31,
+452.33
+],
+[
+"the",
+452.33,
+452.47
+],
+[
+"final",
+452.47,
+452.75
+],
+[
+"season,",
+452.75,
+453.27
+],
+[
+"Arya",
+453.93,
+454.17
+],
+[
+"Stark",
+454.17,
+454.45
+],
+[
+"kills",
+454.45,
+454.89
+],
+[
+"him",
+454.89,
+455.17
+],
+[
+"with",
+455.17,
+455.35
+],
+[
+"a",
+455.35,
+455.49
+],
+[
+"Valyrian",
+455.49,
+456.01
+],
+[
+"steel",
+456.01,
+456.33
+],
+[
+"dagger,",
+456.33,
+456.79
+],
+[
+"and",
+457.19,
+457.27
+],
+[
+"his",
+457.27,
+457.43
+],
+[
+"entire",
+457.43,
+457.89
+],
+[
+"army",
+457.89,
+458.35
+],
+[
+"falls",
+458.35,
+458.73
+],
+[
+"with",
+458.73,
+459.01
+],
+[
+"him.",
+459.01,
+459.29
+],
+[
+"None",
+459.84,
+459.92
+],
+[
+"of",
+459.92,
+460.08
+],
+[
+"that",
+460.08,
+460.28
+],
+[
+"happens",
+460.28,
+460.62
+],
+[
+"in",
+460.62,
+460.86
+],
+[
+"the",
+460.86,
+460.94
+],
+[
+"books.",
+460.94,
+461.16
+],
+[
+"So",
+463.91,
+464.19
+],
+[
+"are",
+464.19,
+464.43
+],
+[
+"the",
+464.43,
+464.65
+],
+[
+"show's",
+464.65,
+464.97
+],
+[
+"Night",
+464.97,
+465.31
+],
+[
+"King",
+465.31,
+465.65
+],
+[
+"and",
+465.65,
+466.13
+],
+[
+"the",
+466.13,
+466.27
+],
+[
+"book's",
+466.27,
+466.51
+],
+[
+"Night's",
+466.51,
+467.01
+],
+[
+"King",
+467.01,
+467.17
+],
+[
+"the",
+467.17,
+467.39
+],
+[
+"same",
+467.39,
+467.67
+],
+[
+"person?",
+467.67,
+467.97
+],
+[
+"In",
+468.97,
+469.29
+],
+[
+"the",
+469.29,
+469.43
+],
+[
+"books,",
+469.43,
+469.69
+],
+[
+"the",
+469.97,
+469.99
+],
+[
+"answer",
+469.99,
+470.29
+],
+[
+"is",
+470.29,
+470.65
+],
+[
+"no.",
+470.65,
+471.03
+],
+[
+"There,",
+472.23,
+472.63
+],
+[
+"the",
+473.27,
+473.33
+],
+[
+"Night's",
+473.33,
+473.71
+],
+[
+"King",
+473.71,
+473.93
+],
+[
+"is",
+473.93,
+474.25
+],
+[
+"a",
+474.25,
+474.51
+],
+[
+"legendary",
+474.51,
+475.01
+],
+[
+"figure,",
+475.01,
+475.71
+],
+[
+"like",
+476.23,
+476.49
+],
+[
+"Lann",
+476.49,
+476.87
+],
+[
+"the",
+476.87,
+477.15
+],
+[
+"Clever",
+477.15,
+477.39
+],
+[
+"and",
+477.39,
+477.93
+],
+[
+"Brandon",
+477.93,
+478.29
+],
+[
+"the",
+478.29,
+478.51
+],
+[
+"Builder,",
+478.51,
+478.77
+],
+[
+"and",
+479.33,
+479.51
+],
+[
+"no",
+479.51,
+479.77
+],
+[
+"more",
+479.77,
+479.97
+],
+[
+"likely",
+479.97,
+480.29
+],
+[
+"to",
+480.29,
+480.57
+],
+[
+"have",
+480.57,
+480.71
+],
+[
+"survived",
+480.71,
+481.09
+],
+[
+"to",
+481.09,
+481.31
+],
+[
+"the",
+481.31,
+481.45
+],
+[
+"present",
+481.45,
+481.71
+],
+[
+"day",
+481.71,
+482.01
+],
+[
+"than",
+482.01,
+482.17
+],
+[
+"they",
+482.17,
+482.35
+],
+[
+"have.",
+482.35,
+482.71
+],
+[
+"A",
+483.26,
+483.48
+],
+[
+"legend,",
+483.48,
+483.84
+],
+[
+"like",
+484.42,
+484.64
+],
+[
+"the",
+484.64,
+484.86
+],
+[
+"trickster",
+484.86,
+485.38
+],
+[
+"who",
+485.38,
+485.66
+],
+[
+"stole",
+485.66,
+486.0
+],
+[
+"Casterly",
+486.0,
+486.62
+],
+[
+"Rock,",
+486.62,
+486.86
+],
+[
+"and",
+486.86,
+487.62
+],
+[
+"the",
+487.62,
+487.78
+],
+[
+"builder",
+487.78,
+488.02
+],
+[
+"of",
+488.02,
+488.26
+],
+[
+"the",
+488.26,
+488.46
+],
+[
+"Wall.",
+488.46,
+488.76
+],
+[
+"He",
+490.0,
+490.6
+],
+[
+"may",
+490.6,
+490.78
+],
+[
+"never",
+490.78,
+491.12
+],
+[
+"even",
+491.12,
+491.42
+],
+[
+"have",
+491.42,
+491.62
+],
+[
+"existed.",
+491.62,
+492.16
+],
+[
+"Notice",
+492.8,
+493.14
+],
+[
+"the",
+493.14,
+493.38
+],
+[
+"name,",
+493.38,
+493.6
+],
+[
+"too.",
+493.76,
+493.96
+],
+[
+"The",
+494.68,
+494.88
+],
+[
+"books",
+494.88,
+495.12
+],
+[
+"call",
+495.12,
+495.4
+],
+[
+"him",
+495.4,
+495.6
+],
+[
+"Night's",
+495.6,
+496.0
+],
+[
+"King,",
+496.0,
+496.22
+],
+[
+"with",
+496.22,
+496.68
+],
+[
+"an",
+496.68,
+496.84
+],
+[
+"S,",
+496.84,
+497.14
+],
+[
+"like",
+497.52,
+497.7
+],
+[
+"a",
+497.7,
+497.84
+],
+[
+"title.",
+497.84,
+498.18
+],
+[
+"The",
+498.88,
+499.04
+],
+[
+"show",
+499.04,
+499.24
+],
+[
+"dropped",
+499.24,
+499.48
+],
+[
+"the",
+499.48,
+499.74
+],
+[
+"S.",
+499.74,
+500.02
+],
+[
+"And",
+500.96,
+501.26
+],
+[
+"the",
+501.26,
+501.4
+],
+[
+"books",
+501.4,
+501.66
+],
+[
+"have",
+501.66,
+501.96
+],
+[
+"no",
+501.96,
+502.42
+],
+[
+"Night",
+502.42,
+502.74
+],
+[
+"King",
+502.74,
+503.08
+],
+[
+"at",
+503.08,
+503.42
+],
+[
+"all.",
+503.42,
+503.78
+],
+[
+"No",
+504.74,
+505.06
+],
+[
+"one",
+505.06,
+505.26
+],
+[
+"in",
+505.26,
+505.42
+],
+[
+"the",
+505.42,
+505.62
+],
+[
+"novels",
+505.62,
+505.96
+],
+[
+"knows",
+505.96,
+506.36
+],
+[
+"who",
+506.36,
+506.78
+],
+[
+"leads",
+506.78,
+507.12
+],
+[
+"the",
+507.12,
+507.38
+],
+[
+"Others,",
+507.38,
+507.66
+],
+[
+"or",
+507.66,
+508.16
+],
+[
+"whether",
+508.16,
+508.42
+],
+[
+"anyone",
+508.42,
+508.86
+],
+[
+"does.",
+508.86,
+509.22
+],
+[
+"No",
+509.96,
+510.24
+],
+[
+"one",
+510.24,
+510.42
+],
+[
+"knows",
+510.42,
+510.68
+],
+[
+"where",
+510.68,
+510.94
+],
+[
+"they",
+510.94,
+511.14
+],
+[
+"came",
+511.14,
+511.42
+],
+[
+"from.",
+511.42,
+511.72
+],
+[
+"The",
+512.32,
+512.54
+],
+[
+"children",
+512.54,
+512.8
+],
+[
+"of",
+512.8,
+513.1
+],
+[
+"the",
+513.1,
+513.28
+],
+[
+"forest",
+513.28,
+513.66
+],
+[
+"creating",
+513.66,
+514.22
+],
+[
+"them",
+514.22,
+514.68
+],
+[
+"is",
+514.68,
+515.32
+],
+[
+"the",
+515.32,
+515.56
+],
+[
+"show's",
+515.56,
+516.0
+],
+[
+"idea,",
+516.0,
+516.4
+],
+[
+"not",
+516.88,
+517.16
+],
+[
+"the",
+517.16,
+517.4
+],
+[
+"books'.",
+517.4,
+517.64
+],
+[
+"But",
+520.39,
+520.55
+],
+[
+"the",
+520.55,
+520.69
+],
+[
+"books",
+520.69,
+521.01
+],
+[
+"are",
+521.01,
+521.33
+],
+[
+"full",
+521.33,
+521.65
+],
+[
+"of",
+521.65,
+521.89
+],
+[
+"legends",
+521.89,
+522.25
+],
+[
+"that",
+522.25,
+522.59
+],
+[
+"turn",
+522.59,
+522.89
+],
+[
+"out",
+522.89,
+523.13
+],
+[
+"to",
+523.13,
+523.29
+],
+[
+"be",
+523.29,
+523.49
+],
+[
+"real.",
+523.49,
+523.79
+],
+[
+"In",
+524.85,
+524.93
+],
+[
+"the",
+524.93,
+525.03
+],
+[
+"last",
+525.03,
+525.35
+],
+[
+"published",
+525.35,
+525.79
+],
+[
+"novel,",
+525.79,
+526.23
+],
+[
+"a",
+526.49,
+526.57
+],
+[
+"strange",
+526.57,
+527.07
+],
+[
+"rider",
+527.07,
+527.51
+],
+[
+"guides",
+527.51,
+527.97
+],
+[
+"Bran",
+527.97,
+528.29
+],
+[
+"north.",
+528.29,
+528.67
+],
+[
+"He",
+529.25,
+529.47
+],
+[
+"wears",
+529.47,
+529.75
+],
+[
+"the",
+529.75,
+530.03
+],
+[
+"black",
+530.03,
+530.25
+],
+[
+"of",
+530.25,
+530.43
+],
+[
+"the",
+530.43,
+530.55
+],
+[
+"Night's",
+530.55,
+530.91
+],
+[
+"Watch,",
+530.91,
+531.13
+],
+[
+"rides",
+531.87,
+532.01
+],
+[
+"a",
+532.01,
+532.23
+],
+[
+"great",
+532.23,
+532.49
+],
+[
+"elk,",
+532.49,
+532.87
+],
+[
+"and",
+533.13,
+533.27
+],
+[
+"hides",
+533.27,
+533.63
+],
+[
+"his",
+533.63,
+533.91
+],
+[
+"face",
+533.91,
+534.17
+],
+[
+"behind",
+534.17,
+534.57
+],
+[
+"a",
+534.57,
+534.77
+],
+[
+"scarf.",
+534.77,
+535.13
+],
+[
+"His",
+536.19,
+536.39
+],
+[
+"hands",
+536.39,
+536.77
+],
+[
+"are",
+536.77,
+536.99
+],
+[
+"black,",
+536.99,
+537.33
+],
+[
+"and",
+537.33,
+537.83
+],
+[
+"cold",
+537.83,
+538.15
+],
+[
+"as",
+538.15,
+538.41
+],
+[
+"iron.",
+538.41,
+538.75
+],
+[
+"He",
+539.31,
+539.47
+],
+[
+"cannot",
+539.47,
+539.77
+],
+[
+"cross",
+539.77,
+540.15
+],
+[
+"the",
+540.15,
+540.41
+],
+[
+"Wall.",
+540.41,
+540.73
+],
+[
+"\"There",
+541.49,
+541.69
+],
+[
+"are",
+541.69,
+541.89
+],
+[
+"spells",
+541.89,
+542.31
+],
+[
+"woven",
+542.31,
+542.63
+],
+[
+"into",
+542.63,
+543.07
+],
+[
+"it,\"",
+543.07,
+543.31
+],
+[
+"he",
+543.33,
+543.43
+],
+[
+"says,",
+543.43,
+543.73
+],
+[
+"\"old",
+544.23,
+544.53
+],
+[
+"ones,",
+544.53,
+544.87
+],
+[
+"and",
+544.87,
+545.17
+],
+[
+"strong.\"",
+545.17,
+545.65
+],
+[
+"The",
+546.27,
+546.83
+],
+[
+"children",
+546.83,
+547.11
+],
+[
+"of",
+547.11,
+547.35
+],
+[
+"the",
+547.35,
+547.49
+],
+[
+"forest",
+547.49,
+547.85
+],
+[
+"put",
+547.85,
+548.11
+],
+[
+"it",
+548.11,
+548.23
+],
+[
+"more",
+548.23,
+548.39
+],
+[
+"simply:",
+548.39,
+548.89
+],
+[
+"\"They",
+549.53,
+549.77
+],
+[
+"killed",
+549.77,
+550.07
+],
+[
+"him",
+550.07,
+550.37
+],
+[
+"long",
+550.37,
+550.69
+],
+[
+"ago.\"",
+550.69,
+551.13
+],
+[
+"Readers",
+552.31,
+552.31
+],
+[
+"call",
+552.31,
+552.67
+],
+[
+"him",
+552.67,
+552.91
+],
+[
+"Coldhands.",
+552.91,
+553.63
+],
+[
+"Some",
+554.39,
+554.51
+],
+[
+"believe",
+554.51,
+554.89
+],
+[
+"he",
+554.89,
+555.15
+],
+[
+"is",
+555.15,
+555.27
+],
+[
+"a",
+555.27,
+555.39
+],
+[
+"forgotten",
+555.39,
+555.83
+],
+[
+"brother",
+555.83,
+556.15
+],
+[
+"of",
+556.15,
+556.43
+],
+[
+"the",
+556.43,
+556.59
+],
+[
+"Watch.",
+556.59,
+556.89
+],
+[
+"A",
+557.73,
+557.87
+],
+[
+"few",
+557.87,
+558.09
+],
+[
+"wonder",
+558.09,
+558.47
+],
+[
+"if",
+558.47,
+558.69
+],
+[
+"he",
+558.69,
+558.81
+],
+[
+"is",
+558.81,
+558.95
+],
+[
+"something",
+558.95,
+559.27
+],
+[
+"older.",
+559.27,
+559.71
+],
+[
+"And",
+560.51,
+560.77
+],
+[
+"beyond",
+560.77,
+561.13
+],
+[
+"the",
+561.13,
+561.37
+],
+[
+"Wall,",
+561.37,
+561.65
+],
+[
+"the",
+561.89,
+561.95
+],
+[
+"wildlings",
+561.95,
+562.51
+],
+[
+"have",
+562.51,
+562.77
+],
+[
+"been",
+562.77,
+562.95
+],
+[
+"searching",
+562.95,
+563.29
+],
+[
+"for",
+563.29,
+563.59
+],
+[
+"something.",
+563.59,
+563.99
+],
+[
+"\"We",
+564.59,
+564.87
+],
+[
+"opened",
+564.87,
+565.17
+],
+[
+"half",
+565.17,
+565.47
+],
+[
+"a",
+565.47,
+565.61
+],
+[
+"hundred",
+565.61,
+565.89
+],
+[
+"graves,\"",
+565.89,
+566.29
+],
+[
+"the",
+566.73,
+566.93
+],
+[
+"wildling",
+566.93,
+567.41
+],
+[
+"girl",
+567.41,
+567.67
+],
+[
+"Ygritte",
+567.67,
+568.17
+],
+[
+"cries,",
+568.17,
+568.53
+],
+[
+"\"and",
+569.05,
+569.31
+],
+[
+"never",
+569.31,
+569.59
+],
+[
+"found",
+569.59,
+569.89
+],
+[
+"the",
+569.89,
+570.09
+],
+[
+"Horn",
+570.09,
+570.29
+],
+[
+"of",
+570.29,
+570.53
+],
+[
+"Joramun.\"",
+570.53,
+571.03
+],
+[
+"The",
+571.57,
+571.74
+],
+[
+"horn",
+571.74,
+571.96
+],
+[
+"of",
+571.96,
+572.14
+],
+[
+"the",
+572.14,
+572.28
+],
+[
+"very",
+572.28,
+572.52
+],
+[
+"king",
+572.52,
+572.9
+],
+[
+"who",
+572.9,
+573.2
+],
+[
+"brought",
+573.2,
+573.38
+],
+[
+"down",
+573.38,
+573.66
+],
+[
+"the",
+573.66,
+573.84
+],
+[
+"Night's",
+573.84,
+574.2
+],
+[
+"King.",
+574.2,
+574.4
+],
+[
+"The",
+575.06,
+575.38
+],
+[
+"books",
+575.38,
+575.7
+],
+[
+"explain",
+575.7,
+576.38
+],
+[
+"none",
+576.38,
+576.78
+],
+[
+"of",
+576.78,
+576.94
+],
+[
+"it,",
+576.94,
+577.28
+],
+[
+"yet.",
+577.56,
+577.88
+],
+[
+"The",
+577.88,
+579.13
+],
+[
+"Winds",
+579.13,
+579.35
+],
+[
+"of",
+579.35,
+579.61
+],
+[
+"Winter,",
+579.61,
+580.01
+],
+[
+"the",
+580.43,
+580.57
+],
+[
+"book",
+580.57,
+580.77
+],
+[
+"that",
+580.77,
+580.99
+],
+[
+"should",
+580.99,
+581.19
+],
+[
+"bring",
+581.19,
+581.43
+],
+[
+"the",
+581.43,
+581.61
+],
+[
+"Long",
+581.61,
+581.83
+],
+[
+"Night,",
+581.83,
+582.13
+],
+[
+"is",
+582.35,
+582.49
+],
+[
+"still",
+582.49,
+582.93
+],
+[
+"unpublished,",
+582.93,
+583.63
+],
+[
+"fifteen",
+584.07,
+584.35
+],
+[
+"years",
+584.35,
+584.71
+],
+[
+"after",
+584.71,
+585.03
+],
+[
+"the",
+585.03,
+585.23
+],
+[
+"last.",
+585.23,
+585.55
+],
+[
+"So",
+586.41,
+586.67
+],
+[
+"for",
+586.67,
+586.87
+],
+[
+"now,",
+586.87,
+587.25
+],
+[
+"the",
+587.61,
+587.67
+],
+[
+"Night's",
+587.67,
+588.11
+],
+[
+"King",
+588.11,
+588.37
+],
+[
+"remains",
+588.37,
+588.91
+],
+[
+"what",
+588.91,
+589.25
+],
+[
+"Old",
+589.25,
+589.55
+],
+[
+"Nan",
+589.55,
+589.85
+],
+[
+"made",
+589.85,
+590.13
+],
+[
+"him.",
+590.13,
+590.39
+],
+[
+"A",
+590.94,
+591.1
+],
+[
+"man",
+591.1,
+591.36
+],
+[
+"by",
+591.36,
+591.64
+],
+[
+"day.",
+591.64,
+591.98
+],
+[
+"A",
+592.53,
+592.61
+],
+[
+"legend",
+592.61,
+592.87
+],
+[
+"by",
+592.87,
+593.27
+],
+[
+"night.",
+593.27,
+593.57
+],
+[
+"And",
+594.15,
+594.47
+],
+[
+"a",
+594.47,
+594.69
+],
+[
+"Stark,",
+594.69,
+595.07
+],
+[
+"perhaps,",
+595.37,
+595.71
+],
+[
+"whose",
+596.35,
+596.47
+],
+[
+"name",
+596.47,
+596.83
+],
+[
+"was",
+596.83,
+597.15
+],
+[
+"Brandon.",
+597.15,
+597.57
+],
+[
+"So,",
+599.12,
+599.54
+],
+[
+"was",
+600.06,
+600.26
+],
+[
+"the",
+600.26,
+600.52
+],
+[
+"Night's",
+600.52,
+600.96
+],
+[
+"King",
+600.96,
+601.12
+],
+[
+"a",
+601.12,
+601.46
+],
+[
+"traitor",
+601.46,
+601.84
+],
+[
+"who",
+601.84,
+602.2
+],
+[
+"gave",
+602.2,
+602.4
+],
+[
+"his",
+602.4,
+602.64
+],
+[
+"soul",
+602.64,
+602.98
+],
+[
+"to",
+602.98,
+603.26
+],
+[
+"the",
+603.26,
+603.42
+],
+[
+"enemy,",
+603.42,
+603.76
+],
+[
+"or",
+604.42,
+604.6
+],
+[
+"a",
+604.6,
+604.78
+],
+[
+"man",
+604.78,
+605.0
+],
+[
+"who",
+605.0,
+605.24
+],
+[
+"saw",
+605.24,
+605.5
+],
+[
+"the",
+605.5,
+605.72
+],
+[
+"truth",
+605.72,
+606.0
+],
+[
+"about",
+606.0,
+606.3
+],
+[
+"the",
+606.3,
+606.5
+],
+[
+"Others",
+606.5,
+606.78
+],
+[
+"before",
+606.78,
+607.26
+],
+[
+"anyone",
+607.26,
+607.7
+],
+[
+"else?",
+607.7,
+608.02
+],
+[
+"Tell",
+609.0,
+609.18
+],
+[
+"us",
+609.18,
+609.34
+],
+[
+"what",
+609.34,
+609.5
+],
+[
+"you",
+609.5,
+609.66
+],
+[
+"think",
+609.66,
+609.86
+],
+[
+"in",
+609.86,
+610.0
+],
+[
+"the",
+610.0,
+610.16
+],
+[
+"comments.",
+610.16,
+610.46
+],
+[
+"If",
+611.14,
+611.3
+],
+[
+"this",
+611.3,
+611.52
+],
+[
+"story",
+611.52,
+611.84
+],
+[
+"stayed",
+611.84,
+612.22
+],
+[
+"with",
+612.22,
+612.48
+],
+[
+"you,",
+612.48,
+612.78
+],
+[
+"give",
+613.16,
+613.34
+],
+[
+"the",
+613.34,
+613.56
+],
+[
+"video",
+613.56,
+613.86
+],
+[
+"a",
+613.86,
+614.1
+],
+[
+"like,",
+614.1,
+614.38
+],
+[
+"and",
+614.38,
+614.72
+],
+[
+"subscribe",
+614.72,
+615.3
+],
+[
+"to",
+615.3,
+615.64
+],
+[
+"the",
+615.64,
+615.78
+],
+[
+"Mythic",
+615.78,
+616.2
+],
+[
+"Archives.",
+616.2,
+616.64
+],
+[
+"The",
+617.19,
+617.33
+],
+[
+"archive",
+617.33,
+617.83
+],
+[
+"is",
+617.83,
+618.07
+],
+[
+"always",
+618.07,
+618.59
+],
+[
+"open.",
+618.59,
+618.99
+]
+]
+}

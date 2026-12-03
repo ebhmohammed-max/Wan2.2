@@ -1,0 +1,13 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+CA.mp3 31 words 2.4 s
+CB.mp3 57 words 3.3 s
+H.mp3 99 words 6.3 s
+I.mp3 145 words 9.4 s
+II.mp3 144 words 10.0 s
+III.mp3 127 words 8.0 s
+IV.mp3 169 words 10.8 s
+P.mp3 112 words 7.5 s
+V.mp3 156 words 8.9 s
+VI.mp3 170 words 11.1 s
+VII.mp3 137 words 8.2 s
+VIII.mp3 201 words 12.9 s
