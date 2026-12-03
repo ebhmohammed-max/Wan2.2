@@ -1,1 +1,1 @@
-master 11 2026-12-02T15:40:00Z v6: 16s voiceover hook, video only (title+context cards removed)
+master 12 2026-12-03T05:32:00Z v6b: 16s hook = 16 images (1/sec) + voiceover 04 + SFX
