@@ -1,4 +1,4 @@
-# LOTR002 — Visual plan for approval v0.1
+# LOTR002 — Visual plan v0.1 with quality-direction correction
 
 Date: 23 November 2026 (UTC)
 
@@ -103,3 +103,9 @@ The generation log records reference lineage, dimensions, hashes, design limits 
 The owner's “go on” accepted the initial look. Added seven images, bringing the retained total to **10 / 200**: L2-002 and L2-005 finish the checked Ring-offer compositions; L2-016–L2-020 illustrate the encouragement/cooperation theme supported by primary-checked C05. These five are conceptual visuals, not newly verified named locations or meetings. Their manifest source IDs now say C05 rather than implying the unchecked C02 passage was cleared.
 
 L2-018 was restaged as rear-facing travelers toward a shared destination to avoid unnecessary facial resemblance. L2-020 was corrected to obscure the counselor's profile. See `19_batches/LOTR002/batch_01/REVIEW.md` and the generation log. Seven new images remain pending owner review; initial style acceptance does not replace final edit/rights QC. Nine image calls in this continuation included two corrections, yielding seven new retained files. No audio or animation has been produced.
+
+## Controlling visual correction — latest owner feedback
+
+The owner found the batch inferior to earlier book-accurate ultra-realistic 3D cinematic fantasy work. This supersedes previous look acceptance. Stop extending the flat pastoral direction. Use `worlds/middle_earth/LOTR002_VISUAL_DIRECTION.md` as the current episode art-direction brief and review the three files in `19_batches/LOTR002/style_reset_01/` before more generation.
+
+Existing ten candidates are preserved on STYLE HOLD. The reset makes two replacement candidates (L2-001, L2-016) and one new checked-scene candidate (L2-156). This is 11 distinct generated shot IDs, not 13 completed shots or any additional approved budget. None of the reset candidates is owner-approved yet. The manifest's candidate_path is not a production-selection flag.

@@ -1,0 +1,56 @@
+# LOTR002 — Visual direction correction
+
+Date: 23 November 2026 (UTC)
+
+## Owner correction — controlling for subsequent images
+
+The owner found the first LOTR002 batch weaker than previous work and asked for **book-accurate, ultra-realistic 3D cinematic images that spark fantasy and imagination and feel like the books brought to life**. This supersedes the provisional acceptance of the flatter pastoral style. Pause batch expansion until the corrected sample is reviewed.
+
+This is not a request for painterly illustrations, arbitrary magical effects, invented lore or copies of film designs.
+
+## What drifted
+
+The earlier LOTR002 prompts repeatedly emphasized ordinary, muted, documentary-like countryside and discouraged spectacle without replacing it with strong cinematic design. This produced a visually generic treatment, especially in the conceptual village imagery. It is an art-direction diagnosis, not a claim that a particular generation service or model changed.
+
+We inspected these existing LOTR001 images as actual visual references:
+
+- `19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg` — tactile skin and luminous gold.
+- `19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg` — rich materials, environmental depth and layered light.
+- `19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE027_FORGE_UNDER_MOUNTAIN.jpg` — readable monumental scale, motivated warm light within deep shadow.
+
+Their earlier prompts in `data/lotr001_images.py` explicitly used ultra-realistic 3D cinematic reconstruction and a mythic palette. Restore that baseline; do not transplant their depicted buildings, characters or geography into unrelated scenes.
+
+## Prompt baseline
+
+> Ultra-realistic 3D cinematic reconstruction, photoreal, physically based lighting and materials, fine film grain, full-bleed wide 16:9 cinematic frame. Rich tactile surfaces, motivated light, strong subject separation, dimensional foreground/midground/distance, atmospheric depth appropriate to the scene. Mythic rather than generic stock photography; materially convincing rather than plastic or painterly. Original book-based character and environment design.
+
+Then specify the actual subject, action, source context, framing, materials, motivated lighting and canon exclusions. Do not let a long list of negatives displace a clear positive visual idea.
+
+### Scene-dependent execution
+
+- **Ring detail:** precise gold reflections, skin microtexture and comfortable domestic materials; tension through scale, focus and light. A plain Ring stays plain—no inscriptions or glow without the relevant scene.
+- **Countryside:** carefully composed topography and scale references, layered mist, luminous directional sun and richly differentiated natural materials. Generic geography is reconstruction, not a named canonical place.
+- **Gate:** steadfast lone rider, monumental threshold, broken iron doors, fire against darkness, tactile stone and cloth. No invented duel, broken wizard's staff, magical beam, or opponent victory.
+- Do not apply gold/blue grading, fog, embers or huge scale indiscriminately to every scene. Atmosphere must have a physical source and dramatic purpose.
+- The Shire is not inherently a filthy impoverished medieval village. Cozy, well-tended detail can be cinematic too.
+
+## Accuracy and framing remain non-negotiable
+
+- No actor likenesses or recognizable screen-production designs. Use rear, distant, obscured or hands-only framing for the vulnerable cast.
+- No arches/columns or generated text in compositions; exclude them by framing rather than pretend the books forbid such architecture.
+- Shadowfax: no saddle, bridle, bit, reins, stirrups or harness. Bareback riding. This added visual-detail check uses a secondary reproduced book quotation, not a newly checked primary edition passage; see style reset log.
+- The gate's destruction is not permission to invent an overhead portcullis or depict the entire city wall as demolished.
+- No graphic harm, title/context cards, photo/desk mockups or foreground creature overlays.
+- Keep source-check statuses honest. A beautiful image is not a fact-check PASS.
+
+## Current review set
+
+`19_batches/LOTR002/style_reset_01/` contains three candidates:
+
+1. L2-001 v2 — replacement Ring detail.
+2. L2-016 v2 — replacement valley visualization.
+3. L2-156 v1 — new gate-scene candidate, testing the same direction on a primary-checked narrative moment.
+
+Two replacements do **not** count as two additional shots. There are now 11 distinct planned shot IDs with generated candidates, but no new quality acceptance is assumed. The previous ten images are on STYLE HOLD, not silently approved for the final edit. The three new candidates require owner review before expanding or redoing the rest.
+
+The 200-shot budget is unchanged. Full-script source clearance, voiceover and final video remain on hold independently of this visual correction.

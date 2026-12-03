@@ -1,6 +1,8 @@
 # LOTR002 — Opening and mission imagery: review batch 01
 
-**10 retained images / 200 planned.** Seven new images in this continuation; the initial three established the accepted look. No narration, motion or video has been rendered.
+**STYLE HOLD — owner quality correction supersedes initial look acceptance. See `../style_reset_01/REVIEW.md`.**
+
+**10 retained legacy candidates / 200 planned.** Seven new images in this continuation; the initial three established the accepted look. No narration, motion or video has been rendered.
 
 ## New images
 

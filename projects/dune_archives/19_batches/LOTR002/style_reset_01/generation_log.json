@@ -1,0 +1,79 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "reason": "Owner quality correction: restore book-based ultra-realistic 3D cinematic fantasy, previous images not benchmarked closely enough",
+  "tool_calls": 5,
+  "retained_candidates": 3,
+  "new_distinct_shot_ids": 1,
+  "replacements": 2,
+  "owner_approved": false,
+  "assets": [
+    {
+      "shot_id": "L2-001",
+      "file": "19_batches/LOTR002/style_reset_01/L2-001_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2346617,
+      "sha256": "1cb89242e07f99696e33cdeddc94bba90f6882b7daffc6a3cf9bc319f246788a",
+      "references": [
+        "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg",
+        "19_batches/LOTR002/batch_01/L2-001.png"
+      ],
+      "status": "STYLE RESET CANDIDATE / OWNER REVIEW PENDING",
+      "count_as_new_shot": false,
+      "source": "C06 checked refusal; visual details reconstructed"
+    },
+    {
+      "shot_id": "L2-016",
+      "file": "19_batches/LOTR002/style_reset_01/L2-016_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2703407,
+      "sha256": "1b7adaa91a02e9ab5dd362846f3564fc64da168882976f2db8db250f4b782dbe",
+      "references": [
+        "19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
+        "19_batches/LOTR002/batch_01/L2-016.png"
+      ],
+      "status": "STYLE RESET CANDIDATE / OWNER REVIEW PENDING",
+      "count_as_new_shot": false,
+      "source": "C05 context; conceptual landscape, no named geography"
+    },
+    {
+      "shot_id": "L2-156",
+      "file": "19_batches/LOTR002/style_reset_01/L2-156_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2618281,
+      "sha256": "f772d2cd5266c29458745df0007d4cf7cdafff8b7d14e66f368ea4ed9c0b3d89",
+      "references": [
+        "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE027_FORGE_UNDER_MOUNTAIN.jpg",
+        "own initial result for two corrections"
+      ],
+      "status": "STYLE RESET CANDIDATE / OWNER REVIEW PENDING",
+      "count_as_new_shot": true,
+      "source": "C20 primary gate passage checked; horse tack detail separately web-corroborated"
+    }
+  ],
+  "corrections": [
+    "L2-156 first result introduced saddle/bridle and overhead gate bars; removed and changed broken-wall impression toward shattered iron doors.",
+    "First correction washed out sky; second correction restored predawn dark atmosphere."
+  ],
+  "prompt_intent_summaries": {
+    "L2-001": "Luminous tactile Ring macro; comfortable domestic setting; restore previous LOTR001 material/light quality without magic effects",
+    "L2-016": "Mythic cinematic depth and directional light in reconstructed valley; reference Rivendell style only, not its architecture",
+    "L2-156": "Lone rear-facing white rider at shattered gate, bareback Shadowfax, no tack or duel, dark layered smoke and motivated firelight"
+  },
+  "visual_detail_source": {
+    "claim": "Shadowfax accepts no harness; no saddle or bridle",
+    "status": "SECONDARY REPRODUCED QUOTATION / PRIMARY EDITION CHECK OPEN",
+    "book_locator": "The Two Towers, Book III, ch. 11, The Palantir; also Return Book V ch. 1 stable discussion",
+    "url": "https://reactormag.com/some-thoughts-on-tolkiens-elf-horses/",
+    "access": "Search excerpt read; article not fetched"
+  },
+  "limitations": [
+    "These references are internal earlier AI artwork, not evidence of book accuracy.",
+    "Images opened for review; no owner approval or legal/likeness certification claimed.",
+    "Output is mixed-resolution source imagery, not 4K/1080p mastered deliverables.",
+    "No assets deleted, no motion, voiceover or final render made."
+  ]
+}

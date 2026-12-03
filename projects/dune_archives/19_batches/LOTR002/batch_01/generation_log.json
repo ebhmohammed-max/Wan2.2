@@ -13,7 +13,7 @@
       "height": 941,
       "bytes": 2805998,
       "sha256": "edeb82d9d7a15d463889256b98a467fd35e59e85c1b9ddce75417a4b464a638a",
-      "status": "INITIAL LOOK ACCEPTED / FINAL EDIT QC OPEN",
+      "status": "STYLE HOLD / REASSESS OR REPLACE AFTER RESET APPROVAL",
       "claim": "C06; primary passage checked in retailer preview",
       "design_status": "Independent visualization; room, furniture, costume fabric and blocking are design choices",
       "reference": "none"
@@ -25,7 +25,7 @@
       "height": 768,
       "bytes": 2421258,
       "sha256": "e2f7959b4c89a05df3bdfbf6b481cef9ded7e946473ac2e31fd0d71c31301152",
-      "status": "GENERATED / OWNER REVIEW PENDING",
+      "status": "STYLE HOLD / REASSESS OR REPLACE AFTER RESET APPROVAL",
       "claim": "C06 checked refusal",
       "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
       "references": [
@@ -39,7 +39,7 @@
       "height": 768,
       "bytes": 1962978,
       "sha256": "5b1ade27795c30d77241c8b8e9ccf63b88c63d719a3ac99c682ef2ceeac7feeb",
-      "status": "INITIAL LOOK ACCEPTED / FINAL EDIT QC OPEN",
+      "status": "STYLE HOLD / REASSESS OR REPLACE AFTER RESET APPROVAL",
       "claim": "C06; primary passage checked in retailer preview",
       "design_status": "Independent visualization; room, furniture, costume fabric and blocking are design choices",
       "reference": "L2-001.png"
@@ -51,7 +51,7 @@
       "height": 768,
       "bytes": 2367728,
       "sha256": "e0c0a0a73995f3533297bb0572972cc3d77b63231325f31573a80f0df7f4bd93",
-      "status": "INITIAL LOOK ACCEPTED / FINAL EDIT QC OPEN",
+      "status": "STYLE HOLD / REASSESS OR REPLACE AFTER RESET APPROVAL",
       "claim": "C06; primary passage checked in retailer preview",
       "design_status": "Independent visualization; room, furniture, costume fabric and blocking are design choices",
       "reference": "L2-001.png; L2-004 subsequently corrected using its own first result"
@@ -63,7 +63,7 @@
       "height": 768,
       "bytes": 2841109,
       "sha256": "7f99ddf2cdccab5b560afc6b1b86c2d4f9afebef08b9e9eeb92a0b45807f4d56",
-      "status": "GENERATED / OWNER REVIEW PENDING",
+      "status": "STYLE HOLD / REASSESS OR REPLACE AFTER RESET APPROVAL",
       "claim": "C06 checked refusal",
       "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
       "references": [
@@ -77,7 +77,7 @@
       "height": 941,
       "bytes": 3464275,
       "sha256": "d37522637670be3fe0b7b882b4a816edc9f2c4b25f771389a2acaff8c98f75c5",
-      "status": "GENERATED / OWNER REVIEW PENDING",
+      "status": "STYLE HOLD / REASSESS OR REPLACE AFTER RESET APPROVAL",
       "claim": "C05 primary letter context; illustrative not historical scene",
       "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
       "references": []
@@ -89,7 +89,7 @@
       "height": 768,
       "bytes": 2448699,
       "sha256": "005dc7c57228eb6174326bc9a7b6fab4d2d6341b46573e55e6096beea353ea12",
-      "status": "GENERATED / OWNER REVIEW PENDING",
+      "status": "STYLE HOLD / REASSESS OR REPLACE AFTER RESET APPROVAL",
       "claim": "C05 primary letter context; illustrative not historical scene",
       "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
       "references": [
@@ -103,7 +103,7 @@
       "height": 768,
       "bytes": 2451725,
       "sha256": "42f5961064656ef7c2fabd9348a1be4f78b48ddc3a5fc59602c2e33f36f0e373",
-      "status": "GENERATED / OWNER REVIEW PENDING",
+      "status": "STYLE HOLD / REASSESS OR REPLACE AFTER RESET APPROVAL",
       "claim": "C05 primary letter context; illustrative not historical scene",
       "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
       "references": [
@@ -118,7 +118,7 @@
       "height": 941,
       "bytes": 3821848,
       "sha256": "5a400612dc12f2088d52744d674a62652340b4e68c6db0b9e87ea02edd107810",
-      "status": "GENERATED / OWNER REVIEW PENDING",
+      "status": "STYLE HOLD / REASSESS OR REPLACE AFTER RESET APPROVAL",
       "claim": "C05 primary letter context; illustrative not historical scene",
       "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
       "references": []
@@ -130,7 +130,7 @@
       "height": 768,
       "bytes": 2682413,
       "sha256": "a1867e5179799505506d8502aa9a61cc764e9b1284a03bf7151783d195db12f6",
-      "status": "GENERATED / OWNER REVIEW PENDING",
+      "status": "STYLE HOLD / REASSESS OR REPLACE AFTER RESET APPROVAL",
       "claim": "C05 primary letter context; illustrative not historical scene",
       "design_status": "Independent visualization; no claim these exact props, room, people or place are canonical",
       "references": [
@@ -161,7 +161,9 @@
     "L2-018 correction changed facing poses to rear-facing travel; manifest composition updated accordingly.",
     "L2-020 corrected to hide counselor profile. Generic listeners remain soft-focus; final likeness review still applies.",
     "Initial look accepted by owner; seven new images are not yet owner approved.",
-    "No final resolution conversion, animation or audiovisual QC performed."
+    "No final resolution conversion, animation or audiovisual QC performed.",
+    "Owner later rejected quality direction as weaker than earlier book-based ultra-realistic 3D cinematic images; see style_reset_01 and LOTR002_VISUAL_DIRECTION.md."
   ],
-  "image_tool_calls_total": 13
+  "image_tool_calls_total": 13,
+  "current_status": "STYLE HOLD after owner quality correction; earlier acceptance superseded for visual direction"
 }
