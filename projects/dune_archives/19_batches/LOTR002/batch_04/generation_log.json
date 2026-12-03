@@ -1,0 +1,140 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner Go on; continue staged visual development under accepted cinematic style, without source/VO/final approval.",
+  "image_tool_calls": 10,
+  "call_accounting": {
+    "initial_distinct_ids": 8,
+    "successful_corrections": 2,
+    "failures": 0,
+    "all_outputs_visually_inspected": true
+  },
+  "new_shot_ids": [
+    "L2-006",
+    "L2-008",
+    "L2-009",
+    "L2-014",
+    "L2-015",
+    "L2-021",
+    "L2-022",
+    "L2-023"
+  ],
+  "review_candidates": 7,
+  "held_current_ids": [
+    "L2-006"
+  ],
+  "superseded_attempts": 2,
+  "planned_ids": 200,
+  "distinct_ids_with_generated_candidates_including_holds": 23,
+  "remaining_ids_without_candidates": 177,
+  "source_status": "No new research performed and no claim upgraded. C10/C16 and mission primary gates remain open; C18 only partially checked. Existing C20 gate check does not certify L2-008 staging. Recording remains HOLD.",
+  "deferred": "L2-007 not generated: black-staff/Orthanc-rail planning shorthand needs scene-specific prop and blocking clarification before prompting. No canon detail silently invented.",
+  "style_references": [
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE027_FORGE_UNDER_MOUNTAIN.jpg",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
+    "19_batches/LOTR002/style_reset_01/L2-156_v1.png",
+    "19_batches/LOTR002/style_reset_02/L2-020_v2.png"
+  ],
+  "assets": [
+    {
+      "shot_id": "L2-006",
+      "file": "19_batches/LOTR002/batch_04/L2-006_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1904200,
+      "sha256": "e72abf253ebece0da8accb7a6313e2be5eb742cc1ac336d53618f9ca8632c7e1",
+      "status": "QC HOLD / ARCHITECTURAL REMNANTS",
+      "qc_notes": "QC HOLD: span corrected but arch/pier-like architectural remnants remain at far-left fire; primary passage check also open."
+    },
+    {
+      "shot_id": "L2-008",
+      "file": "19_batches/LOTR002/batch_04/L2-008_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2699489,
+      "sha256": "83a99d9e9cecd9693ca62642e3b705512b9d7d6758ab0c0bdaa752cd1836383b",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "qc_notes": "Rear-facing white rider, tack-free horse, plain-armored defenders. Exact placement and costume are conceptual; scene-specific source/continuity checks open."
+    },
+    {
+      "shot_id": "L2-009",
+      "file": "19_batches/LOTR002/batch_04/L2-009_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2740844,
+      "sha256": "e1ae053264ce9aef0a1347e4ec8215211d5df04a98afd622e7d9c0a4168d743c",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "qc_notes": "Symbolic unclaimed seat and travel gear; not a documented throne refusal. Check domestic floor/finish at final QC."
+    },
+    {
+      "shot_id": "L2-014",
+      "file": "19_batches/LOTR002/batch_04/L2-014_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2688824,
+      "sha256": "6fbe69d2269a48b802a358f7a0849b7d694b135436ec49d8d7f18fed8c84d677",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "qc_notes": "Unnamed conceptual coast-to-inland route; geography not canonical map. Figure larger than requested but composition remains legible."
+    },
+    {
+      "shot_id": "L2-015",
+      "file": "19_batches/LOTR002/batch_04/L2-015_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2863153,
+      "sha256": "43e287742ee06aca73291ec9be6ff0a52990ad72f2b323e1bf83d0827f429f19",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "qc_notes": "Unnamed conceptual human village entry, rear-facing traveler, no triumphal reception."
+    },
+    {
+      "shot_id": "L2-021",
+      "file": "19_batches/LOTR002/batch_04/L2-021_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2673440,
+      "sha256": "a21454835c1379a8ee3c356ab88b3165f33363214284392854df65408b789f96",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "qc_notes": "Conceptual empty high seat and shared council space; not a canonical hall or meeting."
+    },
+    {
+      "shot_id": "L2-022",
+      "file": "19_batches/LOTR002/batch_04/L2-022_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2805369,
+      "sha256": "a54b5a30f3b71e954d05f18a44b0db9bafe4adaee747e570eba473b22914ed59",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "qc_notes": "Corrected wizard to rear-only head framing; reciprocal seated council, invented participants."
+    },
+    {
+      "shot_id": "L2-023",
+      "file": "19_batches/LOTR002/batch_04/L2-023_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2873892,
+      "sha256": "d59f604a898bdfeb9091177388902e58b43eb3fe7f9813f3864002a155e9bd79",
+      "status": "REVIEW CANDIDATE / SOURCE AND FINAL QC OPEN",
+      "qc_notes": "Conceptual two open paths; do not literalize freedom as absence of every restriction or command."
+    },
+    {
+      "shot_id": "L2-006",
+      "file": "19_batches/LOTR002/batch_04/qa_hold/L2-006_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1912883,
+      "sha256": "c5f012e5ad6c087fd03b14e4217fe15145647461c0f42650978ee04c748bbe4c",
+      "status": "QA HOLD / SUPERSEDED / NOT FOR EDIT",
+      "qc_notes": "QC HOLD: span corrected but arch/pier-like architectural remnants remain at far-left fire; primary passage check also open."
+    },
+    {
+      "shot_id": "L2-022",
+      "file": "19_batches/LOTR002/batch_04/qa_hold/L2-022_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2834668,
+      "sha256": "fc9f07138e79ce0c991ed8b0b7c88a6d471f58848069adb734d20bd2755462af",
+      "status": "QA HOLD / SUPERSEDED / NOT FOR EDIT",
+      "qc_notes": "Corrected wizard to rear-only head framing; reciprocal seated council, invented participants."
+    }
+  ]
+}
