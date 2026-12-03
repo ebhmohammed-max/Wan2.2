@@ -1,0 +1,148 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner Go on; staged visual development, not final/source/VO/publication approval.",
+  "image_tool_calls": 10,
+  "failed_calls": 0,
+  "initial_ids": [
+    "L2-046",
+    "L2-047",
+    "L2-048",
+    "L2-049",
+    "L2-050",
+    "L2-051",
+    "L2-052",
+    "L2-053"
+  ],
+  "correction_calls": [
+    "L2-052_v2 withdrawn rather than reaching hand",
+    "L2-053_v2 rectangular hearth"
+  ],
+  "current_review_candidates": 7,
+  "current_held_ids": [
+    "L2-047"
+  ],
+  "superseded_attempts": 2,
+  "new_ids": [
+    "L2-046",
+    "L2-047",
+    "L2-048",
+    "L2-049",
+    "L2-050",
+    "L2-051",
+    "L2-052",
+    "L2-053"
+  ],
+  "planned_ids": 200,
+  "distinct_ids_with_generated_candidates_including_holds": 53,
+  "ids_without_candidates": 147,
+  "source_gate": "No research/evidence upgrade. I:C06 authority scenes are editorial metaphors with anonymous noncanonical official. C06 refusal checked previously but exact blocking/prop staging independent. 053 conceptual still life. Recording HOLD.",
+  "validation": "All ten outputs visually inspected and PNG CRC/dimensions/SHA256 checked; no crops/upscale/code-drawn imagery.",
+  "references": [
+    "19_batches/LOTR002/style_reset_01/L2-001_v2.png",
+    "19_batches/LOTR002/batch_07/L2-043_v1.png"
+  ],
+  "preparation": "Earlier LOTR001 forge anchor also visually reopened for cinematic quality reference, not transplanted geography.",
+  "assets": [
+    {
+      "shot_id": "L2-046",
+      "file": "19_batches/LOTR002/batch_08/L2-046_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2466292,
+      "sha256": "69828d4ab96811faada01ac3fd4608952d47643290f7e5dbe536af51a16119b1",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Open hand separated from band on table; interpretive still life, NOT Gandalf handling/placing Ring."
+    },
+    {
+      "shot_id": "L2-047",
+      "file": "19_batches/LOTR002/batch_08/L2-047_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2563958,
+      "sha256": "3a05b614a9ff7b0f4b351d6b4321cf34a776a52db7ec434170931ebf9254ecfa",
+      "status": "QC HOLD / SHADOW-POSE MISMATCH",
+      "notes": "QC HOLD: official holds rectangular object while shadow gestures with empty hand; inconsistent shadow/pose. Anonymous official, not cast."
+    },
+    {
+      "shot_id": "L2-048",
+      "file": "19_batches/LOTR002/batch_08/L2-048_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2522656,
+      "sha256": "0d696aa08eaa5a791de9638f16a7651ae7876a48950056380dcc9f915ebc49ca",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Anonymous authority raised above adult listeners, metaphor only. Similar listener faces and exact scale require final QC; not canonical hobbits or a literal ruling Gandalf."
+    },
+    {
+      "shot_id": "L2-049",
+      "file": "19_batches/LOTR002/batch_08/L2-049_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2781416,
+      "sha256": "00887b47b874300d97c5c7d6ed4e40c72ec7153cb496fc57c1e0887f7c589352",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Half-closed door, anonymous official and original petitioners. Static moment, not generated motion; metaphor not book event."
+    },
+    {
+      "shot_id": "L2-050",
+      "file": "19_batches/LOTR002/batch_08/L2-050_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2766689,
+      "sha256": "38e9c2d32f522b53c7bfe0612135fb6eaa2fc8c59e147bfc7761a19bea26cb7a",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Anonymous traveling official isolated by empty floor. Not Gandalf or a canonical meeting; final original-face/continuity checks open."
+    },
+    {
+      "shot_id": "L2-051",
+      "file": "19_batches/LOTR002/batch_08/L2-051_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2599594,
+      "sha256": "693ad014718fd68605ef5ee119cf4006700dde2feaf4f1beca533172efbeccfa",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Ring-focused refusal reconstruction, no face visible. Similarity to earlier palm macros requires editorial pacing check."
+    },
+    {
+      "shot_id": "L2-052",
+      "file": "19_batches/LOTR002/batch_08/L2-052_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2471802,
+      "sha256": "d2e8f48969593e19fa729bb56affeda1a31a9fb8055a55ad2ce413b97186eb05",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Corrected hand to withdrawn position far right, palm outward, away from offered Ring. Final anatomy/cuff continuity open."
+    },
+    {
+      "shot_id": "L2-053",
+      "file": "19_batches/LOTR002/batch_08/L2-053_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2388793,
+      "sha256": "527e8eb5f1b49152cb61dbe1e5066a1b798def6ab70ae055c27e673f01d3be5a",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Corrected arched firebox to straight rectangular opening. Staff/Ring still life conceptual, not verified placement or possession."
+    },
+    {
+      "shot_id": "L2-052",
+      "file": "19_batches/LOTR002/batch_08/qa_hold/L2-052_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2482028,
+      "sha256": "bbfe9fcff57731a0eb1ab923d0cbf2657daa76783d1fc5f66a812f6101689f36",
+      "status": "SUPERSEDED / QA HOLD / NOT FOR EDIT",
+      "notes": "Corrected hand to withdrawn position far right, palm outward, away from offered Ring. Final anatomy/cuff continuity open."
+    },
+    {
+      "shot_id": "L2-053",
+      "file": "19_batches/LOTR002/batch_08/qa_hold/L2-053_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2421848,
+      "sha256": "732664b971a7bf5edeeb8cb9806c672e2fc038174eb08b0c9496536892a39458",
+      "status": "SUPERSEDED / QA HOLD / NOT FOR EDIT",
+      "notes": "Corrected arched firebox to straight rectangular opening. Staff/Ring still life conceptual, not verified placement or possession."
+    }
+  ]
+}
