@@ -1,21 +1,14 @@
 #!/usr/bin/env python3
-"""GOT004 intro builder: 16s engaging hook (16 images, 1 per second) + voiceover + SFX.
+"""16-second hook: original-speed narration, 16 images, selective physical-photo mockups.
 
-Per user: the first 16s is a visual hook — 16 images, one per second, each with a gentle
-zoom-in, over which the voiceover (hook_04, padded to exactly 16s) plays with a subtle SFX bed.
-The main video follows unchanged. NO title card, NO context card.
-
-Structure:
-  0.0-16.0s  HOOK: 16 images (hook_01..hook_16, one per second), each cover-filled to
-             1920x1080 with a slow push-in (zoom-in), VOICEOVER (hook_04_16s) + subtle
-             wind/boom SFX.
-Output: /tmp/intro.mp4 (1920x1080, 24fps, H.264/AAC 48k stereo) -> concatenates with the body.
-
-  python tools/got004_intro.py
+No title/context cards. Main body unchanged. AI-generated desk plate is composited
+with existing hook images as physical expedition photographs; code animates those
+images only. Output: /tmp/intro.mp4, 1080p/24fps, stereo AAC 48kHz.
 """
 import pathlib, subprocess, sys
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
+import cv2
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'data'))
@@ -47,23 +40,52 @@ def cover(im, w, h):
     return im.crop((x0, y0, x0 + w, y0 + h))
 
 
+# Only establishing shots move; all other full-frame images hold still.
+PUSH_SHOTS = {1, 16}
+MOCKUP_SHOTS = {3, 7, 11, 15}
+
+
+def photo_mockup(photo, desk, progress):
+    """Animate a physical print over an AI-generated desk (not a code-drawn scene)."""
+    print_w, print_h = 1320, 790
+    paper = Image.new('RGB', (print_w, print_h), '#d8d3c3')
+    paper.paste(cover(photo, print_w - 44, print_h - 72), (22, 22))
+    # Small perspective drift, rather than repeated zooms or flying panels.
+    dx = 12 * (progress - 0.5)
+    src = np.float32([[0, 0], [print_w, 0], [print_w, print_h], [0, print_h]])
+    dst = np.float32([[305 + dx, 150], [1625 + dx, 174],
+                      [1601 + dx, 948], [281 + dx, 922]])
+    matrix = cv2.getPerspectiveTransform(src, dst)
+    rgba = np.asarray(paper.convert('RGBA'))
+    warped = cv2.warpPerspective(rgba, matrix, (W, H), flags=cv2.INTER_LINEAR)
+    layer = Image.fromarray(warped)
+    shadow = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    shadow.putalpha(layer.getchannel('A').filter(ImageFilter.GaussianBlur(15)).point(lambda v: int(v * .65)))
+    scene = desk.convert('RGBA')
+    scene.alpha_composite(shadow, (8, 14))
+    scene.alpha_composite(layer)
+    return scene.convert('RGB')
+
+
 def hook_frames():
-    """Yield frames for the 16s hook: 16 images, one per second, gentle zoom-in each."""
-    files = [HOOK_DIR / f'hook_{i:02d}.jpg' for i in range(1, 17)]
+    """Exactly 24 frames per image, no overlaps; 384 total frames."""
+    desk = cover(Image.open(HOOK_DIR / 'mockup_desk.jpg').convert('RGB'), W, H)
     n_per = int(PER_IMG * FPS)
-    for path in files:
-        base = cover(Image.open(path).convert('RGB'), W, H)
-        over = base.resize((int(W * 1.10), int(H * 1.10)), Image.LANCZOS)
+    for shot in range(1, 17):
+        with Image.open(HOOK_DIR / f'hook_{shot:02d}.jpg') as image:
+            base = cover(image.convert('RGB'), W, H)
         for i in range(n_per):
-            t = i / n_per
-            p = ease(t)
-            cw, ch = over.width, over.height
-            vw = cw * (ZOOM_FROM - (ZOOM_FROM - ZOOM_TO) * p)
-            vh = ch * (ZOOM_FROM - (ZOOM_FROM - ZOOM_TO) * p)
-            cx, cy = cw / 2, ch / 2
-            crop = over.crop((int(cx - vw / 2), int(cy - vh / 2),
-                              int(cx + vw / 2), int(cy + vh / 2)))
-            yield np.asarray(crop.resize((W, H), Image.LANCZOS))
+            progress = ease(i / (n_per - 1))
+            if shot in MOCKUP_SHOTS:
+                frame = photo_mockup(base, desk, progress)
+            elif shot in PUSH_SHOTS:
+                # Restrained 2% push-in on two establishing images only.
+                scale = 1 - .02 * progress
+                cw, ch = W * scale, H * scale
+                frame = base.crop(((W-cw)/2, (H-ch)/2, (W+cw)/2, (H+ch)/2)).resize((W, H), Image.LANCZOS)
+            else:
+                frame = base
+            yield np.asarray(frame)
 
 
 # ---- SFX synthesis (reuse mix_music.sfx shapes) ----
@@ -104,39 +126,36 @@ def decode_wav(path, dur):
     n = int(dur * SR)
     p = subprocess.run([FF, '-v', 'error', '-i', str(path), '-ac', '2', '-ar', str(SR),
                         '-f', 'f32le', '-'], capture_output=True, text=False)
-    a = np.frombuffer(p.stdout, dtype=np.float32)
-    if a.ndim == 1:
-        a = np.stack([a, a], 1)
-    a = a.reshape(-1, 2)
+    p.check_returncode()
+    # ffmpeg emits INTERLEAVED stereo: L0,R0,L1,R1,... . Reshape, do not
+    # duplicate every scalar: that doubled sample count and halved the voice speed.
+    a = np.frombuffer(p.stdout, dtype=np.float32).reshape(-1, 2)
     if a.shape[0] < n:
         a = np.vstack([a, np.zeros((n - a.shape[0], 2), np.float32)])
     return a[:n]
 
 
 def build_audio():
-    """Voiceover + subtle SFX bed, normalized, with a short tail fade."""
-    N = int(HOOK_DUR * SR)
+    """Untouched voice timing/pitch, speech-first loudness, very quiet ambience."""
+    vo = decode_wav(HOOK_AUDIO, HOOK_DUR).copy()
+    peak = float(np.abs(vo).max())
+    if peak <= 1e-6:
+        raise ValueError('Hook voiceover is silent')
+    # Normalize speech alone first, so effects cannot determine voice loudness.
+    vo *= 0.78 / peak
     rng = np.random.default_rng(7)
-    bed = np.zeros((N, 2), np.float32)
-    # subtle wind SFX under the voice
-    bed += sfx('wind', HOOK_DUR, rng) * 0.16
-    # a soft boom at the very start
-    x = sfx('boom', 1.6, rng)
-    bed[:x.shape[0]] += x * 0.30
-    # voiceover
-    vo = decode_wav(HOOK_AUDIO, HOOK_DUR)
-    bed += vo
-    # gentle fade in/out so it lands clean
-    fin = int(0.25 * SR); bed[:fin] *= np.linspace(0, 1, fin)[:, None]
-    fout = int(1.0 * SR); bed[-fout:] *= np.linspace(1, 0, fout)[:, None]
-    # normalize
-    mx = np.abs(bed).max() + 1e-9
-    bed = bed / mx * 0.85
-    return bed.astype(np.float32)
+    wind = sfx('wind', HOOK_DUR, rng)
+    wind *= 0.008 / max(float(np.abs(wind).max()), 1e-9)
+    # Fade ambience only; never fade out the last spoken words.
+    fin, fout = int(.25 * SR), int(.5 * SR)
+    wind[:fin] *= np.linspace(0, 1, fin)[:, None]
+    wind[-fout:] *= np.linspace(1, 0, fout)[:, None]
+    # No opening boom, distortion, time-stretching, pitch shift or dramatic FX.
+    return (vo + wind).astype(np.float32)
 
 
 def main():
-    print(f'rendering hook {HOOK_DUR}s (16 images, 1/sec, gentle zoom-in, voiceover + SFX) ...')
+    print(f'rendering hook {HOOK_DUR}s (16 images, 1/sec, selective photo mockups, original-speed voice) ...')
     fh = hook_frames()
     audio = build_audio()
 

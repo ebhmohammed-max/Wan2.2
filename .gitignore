@@ -29,3 +29,6 @@ projects/ancient_world_of_ice_and_fire/assets/
 
 # EP001 generated batch PNGs (repo-root copy) — archived on Google Drive, never committed
 assets/batch_*/
+
+# Local rendered hook previews (deliver via viewer, not Git)
+projects/dune_archives/22_edit/GOT004/previews/
