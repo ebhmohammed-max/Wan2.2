@@ -87,7 +87,11 @@ A script-heading inventory of local DUN001, DUN003, GOT001–GOT004 and LOTR001 
 - [x] Proposed image manifest prepared without generating assets.
 - [ ] Remaining selected primary passages checked.
 - [ ] v0.2 addition accepted / final wording locked.
-- [ ] Proposed 200-image scope approved, or revised.
+- [x] Owner replied “yes go on” to the 200-image proposal; staged scope accepted subject to source/review gates.
 - [ ] Character references and first image batch approved after the source gate.
 - [ ] Voice selected and narration authorized after script/source clearance.
 - [ ] Rights, disclosure, broader catalog review and final-export QC completed at their appropriate stages.
+
+## Opening asset continuation
+
+After the owner's next “yes go on,” three C06 opening images were generated as a limited, source-checked first-look batch (`19_batches/LOTR002/batch_01/`). This narrows the earlier blanket no-assets hold for that scene only; it does not clear other scenes or recording. Four image calls included one correction, yielding three retained images pending owner approval. See the visual plan and generation log. Remaining primary-text requests are unchanged.

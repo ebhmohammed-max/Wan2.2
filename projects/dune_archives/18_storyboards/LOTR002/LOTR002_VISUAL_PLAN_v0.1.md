@@ -6,7 +6,7 @@ Date: 23 November 2026 (UTC)
 
 **Current script:** `17_scripts/LOTR002_SCRIPT_v0.2.md`
 
-**Status:** PLANNING ONLY. No images, voices, music, video or uploads generated. Remaining primary-source checks block scene production and recording. The owner accepted v0.1's story direction; this proposed budget is not yet approved.
+**Status update:** Owner replied “yes go on” to the 200-image proposal; scope accepted. Three opening style/shot candidates have been generated for review from primary-checked C06. This narrowly scoped start does not clear other scenes. Their source checks and all recording remain on hold. No voice, motion, video or upload has been produced.
 
 ## Recommendation
 
@@ -14,7 +14,7 @@ Date: 23 November 2026 (UTC)
 
 At 18 minutes this provides about 11.1 images/minute; at 20 minutes, 10.0. This meets the working visual-density objective without importing GOT004's one-image-per-second opening. If the eventual cut exceeds 20 minutes, return for approval of up to 20 additional purposeful shots rather than reuse images to pretend the unique-image target was met. The earlier 22-minute upper estimate is not a requirement to stretch this script.
 
-The 200-row companion `LOTR002_SHOT_MANIFEST_v0.1.csv` assigns each proposed composition a section, a narrative beat, evidence IDs and a motion intent. These are planning descriptions, **not final generation prompts** or 200 approved purchases. Exact cue points and durations must follow the actual narration; no fake frame-accurate timeline is claimed.
+The 200-row companion `LOTR002_SHOT_MANIFEST_v0.1.csv` assigns each proposed composition a section, a narrative beat, evidence IDs and a motion intent. These are planning descriptions, **not final generation prompts**. Scope approval is not acceptance of individual images or authorization to bypass source/batch gates. Exact cue points and durations must follow the actual narration; no fake frame-accurate timeline is claimed.
 
 ## Allocation
 
@@ -91,3 +91,9 @@ The last Ring images are explicitly a **flashback to the opening**, not the Ring
 **Recommended visual scope: 200 images, first 10 reviewed before continuation, no rapid-cut 16-second hook.**
 
 The source-access request is in `25_sources/LOTR002_VERIFICATION_UPDATE_v0.2.md`, section 3. Relevant excerpts with edition details are sufficient; the Ring-refusal passage no longer needs to be supplied. Until those remaining checks are possible, the manifest is ready for review but not production-cleared.
+
+## Opening review batch — current result
+
+Three retained opening candidates are in `19_batches/LOTR002/batch_01/`: `L2-001.png` (offer detail), `L2-003.png` (withdrawal), `L2-004.png` (wide relationship/scale). Review these as the initial look before more images are made. Four image-tool calls included one correction to the wide shot; only three assets count toward the 200-shot plan. No old shot was reused as a new image.
+
+The generation log records reference lineage, dimensions, hashes, design limits and review status. Source checking established the offer/refusal, not the invented room geometry or every visual detail. This first-look stage deliberately stops before the unchecked bridge/Orthanc/Gondor scenes in the original proposed ten-shot batch.

@@ -1,0 +1,58 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "scope_approval": "Owner replied yes go on to 200-image scope; individual image acceptance pending",
+  "source_gate": "Only checked Ring-offer/refusal scene started; other scene checks and recording remain HOLD",
+  "image_tool_calls_this_turn": 4,
+  "retained_images": 3,
+  "assets": [
+    {
+      "shot_id": "L2-001",
+      "file": "19_batches/LOTR002/batch_01/L2-001.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2805998,
+      "sha256": "edeb82d9d7a15d463889256b98a467fd35e59e85c1b9ddce75417a4b464a638a",
+      "status": "GENERATED / OWNER REVIEW PENDING",
+      "claim": "C06; primary passage checked in retailer preview",
+      "design_status": "Independent visualization; room, furniture, costume fabric and blocking are design choices",
+      "reference": "none"
+    },
+    {
+      "shot_id": "L2-003",
+      "file": "19_batches/LOTR002/batch_01/L2-003.png",
+      "width": 1365,
+      "height": 768,
+      "bytes": 1962978,
+      "sha256": "5b1ade27795c30d77241c8b8e9ccf63b88c63d719a3ac99c682ef2ceeac7feeb",
+      "status": "GENERATED / OWNER REVIEW PENDING",
+      "claim": "C06; primary passage checked in retailer preview",
+      "design_status": "Independent visualization; room, furniture, costume fabric and blocking are design choices",
+      "reference": "L2-001.png; L2-004 subsequently corrected using its own first result"
+    },
+    {
+      "shot_id": "L2-004",
+      "file": "19_batches/LOTR002/batch_01/L2-004.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2367728,
+      "sha256": "e0c0a0a73995f3533297bb0572972cc3d77b63231325f31573a80f0df7f4bd93",
+      "status": "GENERATED / OWNER REVIEW PENDING",
+      "claim": "C06; primary passage checked in retailer preview",
+      "design_status": "Independent visualization; room, furniture, costume fabric and blocking are design choices",
+      "reference": "L2-001.png; L2-004 subsequently corrected using its own first result"
+    }
+  ],
+  "generation_intent_summaries": {
+    "L2-001": "Single plain gold ring in small adult hobbit palm; grey robe behind; no faces; photoreal 16:9; original hearth-lit room",
+    "L2-003": "Same design reference; grey-robed figure retracts hand without accepting Ring; faces excluded",
+    "L2-004": "Wide room, small adult hobbit offers Ring to seated wanderer; corrected visible profile and scale; backs of heads"
+  },
+  "qc_notes": [
+    "Images opened for visual review. No formal rights or actor-similarity certification claimed.",
+    "Initial L2-004 showed facial profile; corrected before owner review to hide it and reduce hobbit scale.",
+    "Intent summaries are not verbatim prompt transcripts.",
+    "No motion, voice, render, uploads or publication performed.",
+    "No image is marked owner approved."
+  ]
+}
