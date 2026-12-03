@@ -1,1 +1,1 @@
-master 14 v8: original full-screen backgrounds with separately animated living creatures, no Walkers, normal-speed VO and retained story transition
+master 15 v9: remove all foreground hook mockups, original 16 full-screen backgrounds; retain voice and transition, body edit unchanged
