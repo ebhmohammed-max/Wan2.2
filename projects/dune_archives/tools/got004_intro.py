@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""16-second hook: original-speed narration, 16 full-screen backgrounds + living creatures.
+"""16-second hook: 16 original full-screen images, no foreground mockups.
 
-No title/context cards, desks or photo mockups. All 16 original images remain
-full-screen backgrounds. Separately generated direwolf, mammoth and giant cutouts
-are selectively composited and gently animated; no Walkers appear in the hook. Output: /tmp/intro.mp4, 1080p/24fps, stereo AAC 48kHz.
+No creatures, desk props, framed photos, title/context cards or other overlays.
+Original-speed narration, selective establishing-shot motion and the final
+fade-through-black into the body are unchanged. Output: /tmp/intro.mp4.
 """
 import pathlib, subprocess, sys
 import numpy as np
 from PIL import Image
-import cv2
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'data'))
@@ -17,7 +16,6 @@ import imageio_ffmpeg  # noqa: E402
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 
 HOOK_DIR = ROOT / '19_batches/GOT004/hook_images'
-CREATURE_DIR = ROOT / '19_batches/GOT004/hook_creatures'
 HOOK_AUDIO = ROOT / '22_edit/GOT004/hook_voiceover/hook_04_16s.mp3'
 W, H, FPS = 1920, 1080, 24
 SR = 48000
@@ -41,74 +39,19 @@ def cover(im, w, h):
     return im.crop((x0, y0, x0 + w, y0 + h))
 
 
-# Full-screen backgrounds are never made into props, cards or framed photographs.
+# Preserve the approved backgrounds and their restrained establishing-shot motion.
 PUSH_SHOTS = {1, 16}
-# shot: (separate generated asset, rendered height, horizontal centre, feet baseline)
-CREATURE_SHOTS = {
-    4: ('direwolf', 525, 630, 1040),
-    5: ('direwolf', 555, 1260, 1050),
-    6: ('mammoth', 650, 1230, 1035),
-    9: ('mammoth', 590, 740, 1040),
-    11: ('giant', 760, 1400, 1060),
-    14: ('giant', 720, 610, 1050),
-}
-
-
-def creature_layer(sprite, progress, phase):
-    """Very subtle breathing/sway, feet fixed; never slide a standing creature.
-
-    Only the upper torso deforms (under 2px). This is image-based 2.5D motion,
-    not a claim of fully articulated creature animation.
-    """
-    pixels = np.asarray(sprite).astype(np.float32)
-    h, w = pixels.shape[:2]
-    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
-    upper_body = np.sin(np.pi * np.clip((1 - yy / max(h-1, 1)), 0, 1)) ** 2
-    breath = np.sin(phase + progress * np.pi * .75)
-    map_x = xx + 1.8 * breath * upper_body
-    map_y = yy + 1.2 * breath * upper_body
-    # Premultiply colour before remapping to avoid black fringes around fine fur.
-    pixels[:, :, :3] *= pixels[:, :, 3:4] / 255
-    warped = cv2.remap(pixels, map_x.astype(np.float32), map_y.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
-    alpha = warped[:, :, 3:4] / 255
-    warped[:, :, :3] /= np.maximum(alpha, 1e-6)
-    return Image.fromarray(np.clip(warped, 0, 255).astype(np.uint8))
-
-
-def composite_creature(background, sprite, spec, progress, shot):
-    _, height, centre, baseline = spec
-    width = round(sprite.width * height / sprite.height)
-    layer = sprite.resize((width, height), Image.LANCZOS)
-    layer = creature_layer(layer, progress, shot * .7)
-    pixels = np.asarray(layer).astype(np.float32)
-    # Cool, low-key treatment integrates generated wildlife into northern night.
-    pixels[:, :, :3] *= np.array([.56, .66, .79], np.float32)
-    # A little atmospheric haze at the feet, without covering the background.
-    lower = np.linspace(0, 1, height, dtype=np.float32)[:, None, None] ** 6
-    pixels[:, :, :3] = pixels[:, :, :3] * (1 - .24*lower) + np.array([59, 76, 91]) * .24*lower
-    layer = Image.fromarray(np.clip(pixels, 0, 255).astype(np.uint8))
-    scene = background.convert('RGBA')
-    scene.alpha_composite(layer, (round(centre - width/2), baseline - height))
-    return scene.convert('RGB')
 
 
 def hook_frames():
     """Exactly 24 frames per image, no overlaps; 384 total frames."""
-    creatures = {}
-    for name, *_ in CREATURE_SHOTS.values():
-        if name not in creatures:
-            with Image.open(CREATURE_DIR / f'{name}.png') as image:
-                creatures[name] = image.convert('RGBA')
     n_per = int(PER_IMG * FPS)
     for shot in range(1, 17):
         with Image.open(HOOK_DIR / f'hook_{shot:02d}.jpg') as image:
             base = cover(image.convert('RGB'), W, H)
         for i in range(n_per):
             progress = ease(i / (n_per - 1))
-            if shot in CREATURE_SHOTS:
-                spec = CREATURE_SHOTS[shot]
-                frame = composite_creature(base, creatures[spec[0]], spec, progress, shot)
-            elif shot in PUSH_SHOTS:
+            if shot in PUSH_SHOTS:
                 # Restrained 2% push-in on two establishing images only.
                 scale = 1 - .02 * progress
                 cw, ch = W * scale, H * scale
@@ -190,7 +133,7 @@ def build_audio():
 
 
 def main():
-    print(f'rendering hook {HOOK_DUR}s (16 images, 1/sec, full-screen backgrounds + separate living creatures, original-speed voice) ...')
+    print(f'rendering hook {HOOK_DUR}s (16 images, 1/sec, original full-screen backgrounds, no foreground overlays, original-speed voice) ...')
     fh = hook_frames()
     audio = build_audio()
 

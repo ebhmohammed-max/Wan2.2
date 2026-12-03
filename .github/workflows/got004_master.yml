@@ -40,7 +40,7 @@ jobs:
         run: |
           cd projects/dune_archives
           python tools/got004_maps.py 2>&1 | tail -32 | tee -a 22_edit/GOT004/ci_master_log.txt
-      - name: build 16s hook (normal-speed voice + separately animated creatures)
+      - name: build 16s hook (normal-speed voice + original backgrounds, no overlays)
         run: |
           cd projects/dune_archives
           python -m unittest discover -s tests -p test_got004_intro.py -v

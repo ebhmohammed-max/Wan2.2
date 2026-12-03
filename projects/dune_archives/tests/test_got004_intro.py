@@ -48,26 +48,25 @@ class BridgeTests(unittest.TestCase):
         self.assertEqual(float(abs(cue[[0, -1]]).max()), 0)
 
 
-class CreatureCompositionTests(unittest.TestCase):
-    def test_only_living_creatures_are_selected(self):
-        self.assertEqual({spec[0] for spec in intro.CREATURE_SHOTS.values()},
-                         {'direwolf', 'mammoth', 'giant'})
-        self.assertFalse(hasattr(intro, 'MOCKUP_SHOTS'))
-
-    def test_asset_alpha_and_background_are_preserved(self):
+class BackgroundOnlyTests(unittest.TestCase):
+    def test_all_six_former_overlay_shots_are_unmodified_backgrounds(self):
         from PIL import Image
-        background = Image.new('RGB', (intro.W, intro.H), (24, 39, 65))
-        for shot, spec in intro.CREATURE_SHOTS.items():
-            with self.subTest(shot=shot):
-                with Image.open(intro.CREATURE_DIR / f'{spec[0]}.png') as source:
-                    sprite = source.convert('RGBA')
-                self.assertEqual(sprite.getextrema()[3], (0, 255))
-                result = intro.composite_creature(background, sprite, spec, .5, shot)
-                self.assertEqual(result.size, background.size)
-                # Full-screen original background remains visible, no desk/frame.
-                self.assertEqual(result.getpixel((0, 0)), (24, 39, 65))
-                self.assertEqual(result.getpixel((intro.W-1, intro.H-1)), (24, 39, 65))
-                self.assertGreater(np.count_nonzero(np.any(np.asarray(result) != np.asarray(background), axis=2)), 1000)
+        from unittest.mock import patch
+        # Small frame size keeps this full-sequence regression quick in CI.
+        with patch.object(intro, 'W', 320), patch.object(intro, 'H', 180):
+            former_overlay_shots = {4, 5, 6, 9, 11, 14}
+            count = 0
+            for index, frame in enumerate(intro.hook_frames()):
+                shot, local = index // intro.FPS + 1, index % intro.FPS
+                if shot in former_overlay_shots and local == 12:
+                    with Image.open(intro.HOOK_DIR / f'hook_{shot:02d}.jpg') as source:
+                        expected = np.asarray(intro.cover(source.convert('RGB'), 320, 180))
+                    np.testing.assert_array_equal(frame, expected)
+                count += 1
+            self.assertEqual(count, 384)
+            self.assertEqual(int(frame.max()), 0)  # Retain black transition endpoint.
+        self.assertFalse(hasattr(intro, 'CREATURE_SHOTS'))
+        self.assertFalse(hasattr(intro, 'MOCKUP_SHOTS'))
 
 
 if __name__ == '__main__':

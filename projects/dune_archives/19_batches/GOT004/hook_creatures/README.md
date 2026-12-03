@@ -1,3 +1,7 @@
+> Archived assets: the user subsequently requested removal of all foreground
+> mockups from the hook. These assets remain saved but are NOT loaded or rendered
+> by `got004_intro.py`. The hook now uses only its 16 original backgrounds.
+
 # GOT004 hook: living creatures, not Walkers
 
 AI-generated creature plates are separate from the original 16 full-screen hook
