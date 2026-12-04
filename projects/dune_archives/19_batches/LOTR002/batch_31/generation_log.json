@@ -1,0 +1,74 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; Different contributions beat.",
+  "image_tool_calls": 5,
+  "successful_calls": 5,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-181",
+    "L2-182",
+    "L2-183",
+    "L2-184",
+    "L2-185"
+  ],
+  "current_studies": {
+    "L2-181": "L2-181_v1.png",
+    "L2-182": "L2-182_v1.png",
+    "L2-183": "L2-183_v1.png",
+    "L2-184": "L2-184_v1.png",
+    "L2-185": "L2-185_v1.png"
+  },
+  "distinct_ids_with_attempts_including_holds": 147,
+  "ids_without_candidates": 53,
+  "references_viewed": [
+    "LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
+    "batch_30/L2-180_v1.png"
+  ],
+  "reference_use": "Batch30 180 supplied 181/182/184/185 domestic-work/composition continuity; Rivendell supplied 183 natural light/material/homely mood only (not elven place).",
+  "visual_findings": "181 one small adult hobbit directs neighbors from low embankment, calm practical gesture, no imperial command.182 young hobbit explains to a listening working group, open natural gesture.183 weathered garden household exchange, no named costume.184 neighbor gathering carries plain tools/timber, no weapons/banners/armor.185 four distinct companions with varied poses, no posed lineup.",
+  "source_work": "C23 web-corroborated/BOOK CHECK OPEN; C24 interpretation; no new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Five native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_31/L2-181_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2557125,
+      "sha256": "a68106426c96b6ce42382d5ca445162e1b91d2d1cda07f205b9272e8210e1f7d"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_31/L2-182_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2867343,
+      "sha256": "6ec67f3a64df2954cc620a6af0648ade8343c6fd25b9406b942e69d6ae96c190"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_31/L2-183_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2604506,
+      "sha256": "f9281c0874f2eef2a620a9db9b6d605b0e0915b98cc4eeae11c4fb0562283671"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_31/L2-184_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2592811,
+      "sha256": "e58805665cfcf6d5afdaec97421dc1d9e92fa3144433afb1fbe8e6321160d4e4"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_31/L2-185_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2726476,
+      "sha256": "97f218a753dc0c7c2bbc05da680d8599958a509068fa32a5af4dc7cdf8d0251a"
+    }
+  ]
+}
