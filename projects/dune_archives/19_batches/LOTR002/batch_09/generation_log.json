@@ -1,0 +1,147 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; staged visual development, no blanket final/source/VO/publication clearance.",
+  "image_tool_calls": 10,
+  "failed_calls": 0,
+  "calls": [
+    "047_v2 shadow correction failed",
+    "054_v1 window counselor",
+    "055_v1 Ring incorrectly on table",
+    "056_v1 interpretive shoulder reassurance",
+    "057_v1 shared window outlook",
+    "058_v1 cloak/domestic still life",
+    "059_v1 Ring/provisions still life",
+    "060_v1 road threshold",
+    "047_v3 simplified pose and matching shadow",
+    "055_v2 Ring returned to palm"
+  ],
+  "review_candidates": 8,
+  "current_holds_in_this_round": [],
+  "superseded_attempts": 2,
+  "replacement_ids": [
+    "L2-047"
+  ],
+  "new_ids": [
+    "L2-054",
+    "L2-055",
+    "L2-056",
+    "L2-057",
+    "L2-058",
+    "L2-059",
+    "L2-060"
+  ],
+  "planned_ids": 200,
+  "distinct_ids_with_generated_candidates_including_any_holds": 60,
+  "ids_without_candidates": 140,
+  "section_II": "All planned IDs L2-036\u2013060 now have candidates, NOT final approval. Check repetition, continuity and interpretive placement.",
+  "source_gate": "No new source research or claim upgrade. C06 refusal previously checked, exact room/blocking/shoulder touch and prop arrangements independently reconstructed or conceptual. 047 anonymous control metaphor, not Gandalf ruling. Recording HOLD.",
+  "validation": "All ten native PNG outputs visually inspected and CRC/dimensions/SHA256 checked; no crop/upscale/code-drawn imagery.",
+  "references": [
+    "19_batches/LOTR002/batch_08/L2-047_v1.png",
+    "19_batches/LOTR002/style_reset_03/L2-004_v5.png",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg"
+  ],
+  "assets": [
+    {
+      "shot_id": "L2-047",
+      "file": "19_batches/LOTR002/batch_09/L2-047_v3.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2525042,
+      "sha256": "655a5b62b9927fb7c84b28400789d84a0a3466caf557d71b5450f2aa585d4621",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "First correction failed shadow match. Simplified arms-at-sides empty pose removes contradictory shadow gesture. Review candidate, not exact shadow-ray simulation certification. Anonymous official metaphor."
+    },
+    {
+      "shot_id": "L2-054",
+      "file": "19_batches/LOTR002/batch_09/L2-054_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2413911,
+      "sha256": "b079c6d255eaec1723091eb0cace0a47826193eeb8f828af88049c1371c2a7ba",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Rear-facing grey counselor at window; precise stance, costume and room independent reconstruction."
+    },
+    {
+      "shot_id": "L2-055",
+      "file": "19_batches/LOTR002/batch_09/L2-055_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2273575,
+      "sha256": "b519e4b690ab2bf1dff5652e2e320f14bf54dd9856c7074a07c2ec4dc62b4c0e",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Ring moved from table to hobbit palm in correction. Ring remains tiny but visible. Hand anatomy/adult proportions final QC open."
+    },
+    {
+      "shot_id": "L2-056",
+      "file": "19_batches/LOTR002/batch_09/L2-056_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2473007,
+      "sha256": "e25f8dd0fcb1e2033a27508f047729a0eef11d687218abdda8d36b74f538ef33",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Reassuring shoulder touch is interpretive, NOT verified literal blocking of refusal passage. Crop excludes faces; hand anatomy/contact final QC."
+    },
+    {
+      "shot_id": "L2-057",
+      "file": "19_batches/LOTR002/batch_09/L2-057_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2521108,
+      "sha256": "5053704f4062066f46a046b5cecb0148330b86297da24ec4e3c4144a95314664",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Shared outlook, rear-only figures. Adult hobbit proportions, relative scale and apparent oversized window opening need continuity review; not exact canonical construction."
+    },
+    {
+      "shot_id": "L2-058",
+      "file": "19_batches/LOTR002/batch_09/L2-058_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2430292,
+      "sha256": "dc7c13d5cc6e2fbb7b360d904a7638727ae3e8e47db73f19d14e81468aeaa311",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Domestic/travel still life, not verified packing scene. Objects and arrangement conceptual."
+    },
+    {
+      "shot_id": "L2-059",
+      "file": "19_batches/LOTR002/batch_09/L2-059_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2540766,
+      "sha256": "8983c89b37f0d7ec757c87f4bbc1ea587ac093296e03526a3a0f186aa6ab6c42",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Ring near provisions conceptual still life, no claim of canonical Ring placement or specific provisions."
+    },
+    {
+      "shot_id": "L2-060",
+      "file": "19_batches/LOTR002/batch_09/L2-060_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2570299,
+      "sha256": "83d4f16e179b3c3e53550f7cf85c974542069a9eee6d43f4acfcdfc8d82eb435",
+      "status": "REVIEW CANDIDATE / FINAL QC OPEN",
+      "notes": "Open rectilinear threshold/road motif, unnamed geography; literal doorway route not certified."
+    },
+    {
+      "shot_id": "L2-047",
+      "file": "19_batches/LOTR002/batch_09/qa_hold/L2-047_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2476823,
+      "sha256": "ef86a527ebcd2295065204b9cc9b11d4d2e48c37029bd47fde8b92757855d138",
+      "status": "SUPERSEDED / QA HOLD / NOT FOR EDIT",
+      "notes": "First correction failed shadow match. Simplified arms-at-sides empty pose removes contradictory shadow gesture. Review candidate, not exact shadow-ray simulation certification. Anonymous official metaphor."
+    },
+    {
+      "shot_id": "L2-055",
+      "file": "19_batches/LOTR002/batch_09/qa_hold/L2-055_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2359574,
+      "sha256": "ef11c90ea231ebe2dbdba8e4773527b8850762f046294bfbe84a2c14db188b06",
+      "status": "SUPERSEDED / QA HOLD / NOT FOR EDIT",
+      "notes": "Ring moved from table to hobbit palm in correction. Ring remains tiny but visible. Hand anatomy/adult proportions final QC open."
+    }
+  ]
+}

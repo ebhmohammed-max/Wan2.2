@@ -39,3 +39,7 @@ Ten successful image calls: eight initial shots, two corrections. All outputs vi
 No VO, animation, final video or publication. Likeness/rights, source, continuity, editorial overlap/originality and final-export gates remain separate. L2-007 Orthanc prop/blocking clarification remains pending.
 
 Next: repair L2-047's shadow mismatch, then develop L2-054–060 to close the refusal/help section before proceeding into Saruman's reported argument under its source checks.
+
+## Subsequent shadow repair
+
+Batch 09 supplies `../batch_09/L2-047_v3.png`, simplifying the official to empty arms-at-sides with a corresponding shadow. It is now a review candidate, not exact ray-geometry certification or final approval. Prior held image remains excluded. See batch-09 review for accounting and source boundaries.
