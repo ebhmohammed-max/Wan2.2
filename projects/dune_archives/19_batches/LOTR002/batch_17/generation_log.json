@@ -1,0 +1,117 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; develop source-held broken crossing/departure plus interpretation-only continuation/staff inserts.",
+  "image_tool_calls": 10,
+  "successful_calls": 10,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-091",
+    "L2-094",
+    "L2-095",
+    "L2-098",
+    "L2-102",
+    "L2-103"
+  ],
+  "current_studies": {
+    "L2-091": "L2-091_v1.png",
+    "L2-094": "L2-094_v2.png",
+    "L2-095": "L2-095_v3.png",
+    "L2-098": "L2-098_v2.png",
+    "L2-102": "L2-102_v1.png",
+    "L2-103": "L2-103_v1.png"
+  },
+  "source_held_ids": [
+    "L2-091",
+    "L2-094",
+    "L2-095"
+  ],
+  "conceptual_ids": [
+    "L2-098",
+    "L2-102",
+    "L2-103"
+  ],
+  "superseded_attempts": 4,
+  "distinct_ids_with_attempts_including_holds": 90,
+  "ids_without_candidates": 110,
+  "source_work": "None. C10/C11/C03 primary gates and recording HOLD unchanged. No fall, rescue-hand or Balrog scene generated.",
+  "references_viewed": [
+    "19_batches/LOTR002/batch_14/L2-081_v2.png",
+    "19_batches/LOTR002/batch_16/L2-104_v1.png",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg"
+  ],
+  "corrections": "094 upright stone fins removed; 095 unintended long weapon-like prop removed, that edit also removed a companion (seven), v3 restores eight. 098 overprocessed cobbled-road attempt replaced via fresh simplified no-reference generation.",
+  "validation": "Ten native PNGs visually inspected; CRC/dimensions/SHA256 validated. No crops/upscale/code-drawn imagery.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_17/L2-091_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1768038,
+      "sha256": "c9c8bda54c1b9ad7fefb478b047da1192aba3ab95732a7a81990c28c10aa2016"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_17/L2-094_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1897333,
+      "sha256": "033e2687478057e35a648a882a4153282d3081d3e3109dcb18cddf7580e6e931"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_17/L2-095_v3.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2846557,
+      "sha256": "66f1cf606706418b753bc8ebcd947c43af740ca95586296478b16a271417eadb"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_17/L2-098_v2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3389039,
+      "sha256": "6a11fe39e5c4137d9053411f0c52e56d497dd4926d73354f3334987ff50566a1"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_17/L2-102_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2498645,
+      "sha256": "cf1c91363059869413885793da42811649e9825687576f14e386a2b20bfe3f3c"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_17/L2-103_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2166755,
+      "sha256": "08b26fd24dc36817ba628d9a53fdc80aeeede16a5cbf5143d3780d94c9019fcd"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_17/qa_hold/L2-094_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1785856,
+      "sha256": "750be250d83bf5869035f7d11c265af9c472bc1ee6105c401a43da1939df5e5b"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_17/qa_hold/L2-095_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2861566,
+      "sha256": "29b152d8ccdd74b2f453429c26dd68d2ec282bd6df68e05cd6f553d4f0bf7cdb"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_17/qa_hold/L2-095_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2842009,
+      "sha256": "a0e7ef828dffa48a4554db9176f46dcbd8b1e40724d32493c2d4db756164095f"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_17/qa_hold/L2-098_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2836063,
+      "sha256": "5e0e2808bbbba7aa383ef1afcd10828ce42b1eb80b4231a6522cd4a12123d3ca"
+    }
+  ]
+}
