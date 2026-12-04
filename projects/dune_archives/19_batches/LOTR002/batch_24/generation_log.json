@@ -1,0 +1,106 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner GO ON; staff-breaking and withdrawal preliminary development, no source clearance.",
+  "image_tool_calls": 8,
+  "successful_calls": 8,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-135",
+    "L2-137",
+    "L2-138",
+    "L2-139"
+  ],
+  "current_studies": {
+    "L2-135": "L2-135_v2.png",
+    "L2-137": "L2-137_v3.png",
+    "L2-138": "L2-138_v2.png",
+    "L2-139": "L2-139_v1.png"
+  },
+  "additional_hold": [
+    "L2-135_v2 redundancy/window design"
+  ],
+  "superseded": [
+    "qa_hold/L2-135_v1.png",
+    "qa_hold/L2-137_v1.png",
+    "qa_hold/L2-137_v2.png",
+    "qa_hold/L2-138_v1.png"
+  ],
+  "distinct_ids_with_attempts_including_holds": 119,
+  "ids_without_candidates": 81,
+  "references_viewed": [
+    "19_batches/LOTR002/batch_22/L2-128_v1.png",
+    "19_batches/LOTR002/batch_23/L2-133_v3.png",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg"
+  ],
+  "reference_use": "Held128 supplied initial135/137 hand/shaft/cuff, held133v3 supplied139 window, actual LOTR001 Ringmacro supplied138v1/fresh135v2/fresh137v3 ONLY macro light/material realism (no ring/palm transfer). Corrections use respective predecessors.",
+  "visual_findings": "135v1 tilted repeated-window geometry; freshv2 level coherent grip but redundant/incompatible guard, additionally held. 137v1 upper thick incoming-club reading; v2 little repair/adds distant spires; freshv3 nearly vertical equal-width fracture with residual fibers, no physical impact or injury, anatomy/prop/rail still open. 138v1 club-thick; v2 somewhat slimmer but scale/match not cleared. 139 empty rail/tiny ivory robe edge in dark recess, no corpse/magic; pose alone not proof of movement.",
+  "validation": "Eight native PNGs visually inspected, CRC/dimensions/aspect/SHA256 validated. No crops/upscale/code drawing.",
+  "source_work": "No new primary research. C16 detailed chapter check OPEN and recording HOLD unchanged. No exact fracture/landing/withdrawal verified; no completed sequence or complete cast implied.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_24/L2-135_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2250626,
+      "sha256": "e041f9fd3256ba52ce02e1c26cb9b2e69489ee51006bb9f9b79c56bc455e5b41"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_24/L2-137_v3.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 1582131,
+      "sha256": "626e71cc47f58775f5e0799e1b0192a20b8b6610a3bea39586066d782d6b27b1"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_24/L2-138_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2163504,
+      "sha256": "9fe91894d7c39fb556a083690a5184eb557b75556b9d0204c3139c38b7b09e6a"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_24/L2-139_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2536544,
+      "sha256": "b01e3be9400121cef222dbf4b31d5d277bc2c2e124e84c25d05240bb72ccaadf"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_24/qa_hold/L2-135_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2422160,
+      "sha256": "6fa741a1249be063f38ee5968f931b673ae750e9c880ec7c983e58d7eda42167"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_24/qa_hold/L2-137_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2502651,
+      "sha256": "2564cb56a61d306a3ede06575d5e34eb58730cb54df63eb1bf8ff4fb691635ee"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_24/qa_hold/L2-137_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2538367,
+      "sha256": "32d6f31efc77187af466f620b5aaade47920b7eccb614242906c12d620995edc"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_24/qa_hold/L2-138_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2189082,
+      "sha256": "966902ea9757d29915f6d509d3d4ada6be489cc43b6c4aa3cc58ac38911a1041"
+    }
+  ]
+}
