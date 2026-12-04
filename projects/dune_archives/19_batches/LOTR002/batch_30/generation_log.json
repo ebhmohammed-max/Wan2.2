@@ -1,0 +1,65 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; absence-changes-the-task beat.",
+  "image_tool_calls": 4,
+  "successful_calls": 4,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-177",
+    "L2-178",
+    "L2-179",
+    "L2-180"
+  ],
+  "current_studies": {
+    "L2-177": "L2-177_v1.png",
+    "L2-178": "L2-178_v1.png",
+    "L2-179": "L2-179_v1.png",
+    "L2-180": "L2-180_v1.png"
+  },
+  "distinct_ids_with_attempts_including_holds": 142,
+  "ids_without_candidates": 58,
+  "references_viewed": [
+    "batch_29/L2-176_v1.png",
+    "LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
+    "batch_30/L2-178_v1.png"
+  ],
+  "reference_use": "Batch29 176 supplied 177 continuity of distant traveler absence; Rivendell supplied 178/180 natural light/material/homeland mood only (not elven place); 178 supplied 179 barrier geometry only.",
+  "visual_findings": "177 four unnamed small adult travelers continue on road without wizard, interpretive.178 plain weathered wood/stone field gate, modest domestic scale, no fortress/Sigil design.179 quiet hand-on-plain-barrier detail, no ornament.180 ordinary orderly homeland fencing and quiet local work, restrained; not the Scouring or named Shire.",
+  "source_work": "C23 web-corroborated/BOOK CHECK OPEN; C24 interpretation; no new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Four native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_30/L2-177_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2584613,
+      "sha256": "0f8af60e6400680a86268e34e5f3e995c9594be2d18f5268a4850ae8783407ee"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_30/L2-178_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2546915,
+      "sha256": "6d1678a783adc56c42fb27b3d19a7fc69d5d3d7b1ea908ff2efbf1b192c114bb"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_30/L2-179_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2500896,
+      "sha256": "40d84246853ba8065f24bc2cb180c2060deec33111fabab929d27207cab0678e"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_30/L2-180_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2840713,
+      "sha256": "14d84d142dfdd2a1a7ac662fe6ff703f1fe8acc89c95f4d1dd3e551376c68126"
+    }
+  ]
+}
