@@ -1,0 +1,92 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; provisional royal-hall material, seated king, door, support and daylight studies.",
+  "image_tool_calls": 7,
+  "successful_calls": 7,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-116",
+    "L2-117",
+    "L2-120",
+    "L2-122",
+    "L2-123"
+  ],
+  "current_studies": {
+    "L2-116": "L2-116_v1.png",
+    "L2-117": "L2-117_v1.png",
+    "L2-120": "L2-120_v1.png",
+    "L2-122": "L2-122_v3.png",
+    "L2-123": "L2-123_v1.png"
+  },
+  "superseded_attempts": 2,
+  "distinct_ids_with_attempts_including_holds": 103,
+  "ids_without_candidates": 97,
+  "source_work": "None. C15 primary and recording HOLD unchanged. No possession/exorcism or de-aging effect introduced; this does not deny book supernatural dimension.",
+  "references_viewed": [
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH013_SCENE123_SAURON_BOWS_TO_KING.jpg",
+    "19_batches/LOTR002/batch_19/L2-115_v2.png"
+  ],
+  "reference_usage": "Actual LOTR001 supplied for initial 116/117/122 material/light quality only; outdoor army/armor/figures excluded. 115 viewed for provisional exterior continuity, not supplied or cleared as building design.",
+  "corrections": "122v1 relaxed dangling hand; edit v2 fails to establish active support; fresh top-down v3 shows palm-down contact and five distinct digits. Anatomy/contact still final QC.",
+  "visual_limits": "117 exposes more profile than intended and needs named-cast likeness review. 123 figure larger than request. Hall/chair/door/floor/hearth/brazier/terrace/view and green-brown costume invented and not matched/primary-cleared.",
+  "validation": "Seven native PNGs visually inspected; CRC/dimensions/aspect/SHA256 validated. No crops/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_20/L2-116_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2410248,
+      "sha256": "df58c80d55a3975d655e7f7b0fad8c095004d11514b02d0152e27d7503502e15"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_20/L2-117_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 1893710,
+      "sha256": "039184d57c743f57f9396f1d86a4ce67497dc41fe25410f17de9c1f09a8f2a41"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_20/L2-120_v1.png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.776833,
+      "bytes": 3070406,
+      "sha256": "7010dd71766f72997a597e56847187cc90cfc638050b1c8a6bf4033060785ff3"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_20/L2-122_v3.png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.776833,
+      "bytes": 3199469,
+      "sha256": "22ea59c2fa9d5f1d139a90a1f2af69c91563b14e258ebde7de35332abbd02a16"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_20/L2-123_v1.png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.776833,
+      "bytes": 3053278,
+      "sha256": "1c3382c5bb5bbb5243210497c67dfe8f9c203f8f8fe8d642d5b9b941fa141044"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_20/qa_hold/L2-122_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2099154,
+      "sha256": "55ec21393295e3754395c63cc7c8266a5b7f38d993dc6a98ef99e4600ae1baa1"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_20/qa_hold/L2-122_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2145638,
+      "sha256": "cf5b03deb1ae537a75e66494b62639a2643a9a0e15744fed821523d7dd8f5619"
+    }
+  ]
+}
