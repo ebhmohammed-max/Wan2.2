@@ -1,0 +1,66 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; homeward-road/absence section.",
+  "image_tool_calls": 6,
+  "successful_calls": 5,
+  "failed_calls": 1,
+  "new_ids": [
+    "L2-172",
+    "L2-173",
+    "L2-174",
+    "L2-176"
+  ],
+  "current_studies": {
+    "L2-172": "L2-172_v1.png",
+    "L2-173": "L2-173_v1.png",
+    "L2-174": "L2-174_v1.png",
+    "L2-176": "L2-176_v1.png"
+  },
+  "failed_calls_detail": "173 first attempt failed; retried successfully with simplified prompt. No QA predecessor file.",
+  "distinct_ids_with_attempts_including_holds": 138,
+  "ids_without_candidates": 62,
+  "references_viewed": [
+    "LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
+    "LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg",
+    "LOTR001_BATCH013_SCENE121_NUMENOR_CITY.jpg"
+  ],
+  "reference_use": "Rivendell supplied 172 natural light/material/depth only (not elven place); Ring macro supplied 173 detail/realism only (not ring subject); Numenor supplied 174/176 scale/light/atmosphere only (not coastal city/subject transfer).",
+  "visual_findings": "172 quiet maintained country, no landmarks; interpretive.173 retry yields four unnamed travelers + donkeys on stone fork; identity/gear/geography held.174 split junction, plain-robe traveler gesture, no named design/likeness; exact departure held.176 distant grey-hood rider on grey horse recedes small; named/costume/route held.",
+  "source_work": "Local verification/research pack: C23 web-corroborated, BOOK CHECK OPEN; C24 interpretation. No new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Five successful native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_29/L2-172_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2647390,
+      "sha256": "e443ff13b0c0bad62c741293018beaf488a2eb1908a820d53e3b2caba6e6a3db"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_29/L2-173_v1.png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.776833,
+      "bytes": 3859584,
+      "sha256": "e23f65b861c2b241281e9f5f77ef82223b2fc4f96f4f1ffd753e66a58f05d763"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_29/L2-174_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2580885,
+      "sha256": "f096f1237bc18b01dc30fc79536cf5dbfcf41c54ea3669e01e8c90bc05efa7e3"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_29/L2-176_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2402541,
+      "sha256": "c4b1cca8d1453f4db9cb69c9d9ad6c607f62dfbaae6ee9252fec9af920a42404"
+    }
+  ]
+}
