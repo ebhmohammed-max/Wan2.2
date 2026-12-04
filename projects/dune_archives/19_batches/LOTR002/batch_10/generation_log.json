@@ -1,0 +1,157 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on: staged visual development only; no source/final/VO/publication clearance.",
+  "image_tool_calls": 10,
+  "failed_calls": 0,
+  "initial_ids": [
+    "L2-061",
+    "L2-062",
+    "L2-066",
+    "L2-067",
+    "L2-068",
+    "L2-069",
+    "L2-070",
+    "L2-080"
+  ],
+  "corrections": [
+    "061_v2 reduce cast profiles/remove circlet",
+    "062_v2 obscure speaker profile and adjust listener orientation"
+  ],
+  "design_review_candidates": 6,
+  "current_blocking_holds": [
+    "L2-067",
+    "L2-070"
+  ],
+  "source_held_ids": [
+    "L2-061",
+    "L2-062",
+    "L2-066",
+    "L2-067",
+    "L2-068",
+    "L2-069",
+    "L2-070"
+  ],
+  "superseded_attempts": 2,
+  "new_ids": [
+    "L2-061",
+    "L2-062",
+    "L2-066",
+    "L2-067",
+    "L2-068",
+    "L2-069",
+    "L2-070",
+    "L2-080"
+  ],
+  "planned_ids": 200,
+  "distinct_ids_with_generated_attempts_including_holds": 68,
+  "ids_without_candidates": 132,
+  "source_status": "No new research or verification upgrade. C08/C09 primary passage checks still open; exact council roster/layout, robe weave, jewelry and tower construction/vista not certified. 080 conceptual not factual evidence. Recording HOLD.",
+  "validation": "All ten PNG outputs visually inspected; CRC/dimensions/SHA256 validated. Native images, no crop/upscale/code-drawn imagery.",
+  "references": [
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
+    "19_batches/LOTR002/batch_09/L2-054_v1.png"
+  ],
+  "assets": [
+    {
+      "shot_id": "L2-061",
+      "file": "19_batches/LOTR002/batch_10/L2-061_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2768723,
+      "sha256": "aadbeeda1fdc43f32224f4147462c4f914915adb21b7ffd11bd7977add0da252",
+      "status": "DESIGN REVIEW ONLY / SOURCE HOLD / NOT FOR EDIT",
+      "notes": "Cast profiles/circlet reduced by correction. Approximate roster and sightlines not verified; source/roster HOLD, not certified council."
+    },
+    {
+      "shot_id": "L2-062",
+      "file": "19_batches/LOTR002/batch_10/L2-062_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2568300,
+      "sha256": "df435800123369cce22255d7156db35450acc065f1200b4c16a12f7f3b17e533",
+      "status": "DESIGN REVIEW ONLY / SOURCE HOLD / NOT FOR EDIT",
+      "notes": "Wizard profile obscured and listeners turned somewhat toward speaker; distant soft profiles remain. Cast likeness/roster/sightlines need review; source HOLD."
+    },
+    {
+      "shot_id": "L2-066",
+      "file": "19_batches/LOTR002/batch_10/L2-066_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2014700,
+      "sha256": "fb390ddbfe96fd1157c9bc3dd8f0859f7fedeffe23b0606f3b15d40471f7e2fb",
+      "status": "DESIGN REVIEW ONLY / SOURCE HOLD / NOT FOR EDIT",
+      "notes": "White-sleeve/table material study. Exact garment including many-coloured weave and any worn jewelry must be checked against passage; not certified."
+    },
+    {
+      "shot_id": "L2-067",
+      "file": "19_batches/LOTR002/batch_10/L2-067_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2455371,
+      "sha256": "963fd111dc8de3ddf01999e664d56296870f5401fd7580448ebea8d3862765e1",
+      "status": "BLOCKING AND SOURCE HOLD / NOT FOR EDIT",
+      "notes": "BLOCKING HOLD: grey visitor faces wall/away from white speaker; cannot pass as convincing conversation. Wardrobe, tower wall construction and source also held."
+    },
+    {
+      "shot_id": "L2-068",
+      "file": "19_batches/LOTR002/batch_10/L2-068_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1837162,
+      "sha256": "7cc0b9c240e095a423347918e4e480f1ffc0e057e88d6a36d381479a5344dc2f",
+      "status": "DESIGN REVIEW ONLY / SOURCE HOLD / NOT FOR EDIT",
+      "notes": "Independent dark-wall/window/unnamed vista study, not canonical Orthanc geography or construction certification."
+    },
+    {
+      "shot_id": "L2-069",
+      "file": "19_batches/LOTR002/batch_10/L2-069_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2126152,
+      "sha256": "a6073308c46c3766c6306d3417eb72b2f6f19ecc5cbcddbadaf51f278c8f9894",
+      "status": "DESIGN REVIEW ONLY / SOURCE HOLD / NOT FOR EDIT",
+      "notes": "Empty gesture, no One Ring in possession. Garment and exact gesture provisional. Omitted jewelry is not a claim that source character wears no ring; check passage."
+    },
+    {
+      "shot_id": "L2-070",
+      "file": "19_batches/LOTR002/batch_10/L2-070_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2310269,
+      "sha256": "d5d71b97819942ccc9143395d72a93e22de777ecc15576d72fe5783cd787cead",
+      "status": "BLOCKING AND SOURCE HOLD / NOT FOR EDIT",
+      "notes": "BLOCKING HOLD: grey visitor turned away rather than holding position facing speaker. Tower wall construction and source remain held."
+    },
+    {
+      "shot_id": "L2-080",
+      "file": "19_batches/LOTR002/batch_10/L2-080_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2734162,
+      "sha256": "dbcc5c90459ae1ee9c854d8424ffeec56a51bc09134e93dd17377fdf4082e312",
+      "status": "CONCEPTUAL DESIGN REVIEW / FINAL QC OPEN",
+      "notes": "Conceptual empty chair/staff after acknowledging coercion, not evidence for innocence or literal prop placement; editorial placement gate open."
+    },
+    {
+      "shot_id": "L2-061",
+      "file": "19_batches/LOTR002/batch_10/qa_hold/L2-061_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2791330,
+      "sha256": "65fbc0f20c52e139eeac5412178e741cee0010fadb99dbbfe05cc9bf9fe33433",
+      "status": "SUPERSEDED / NOT FOR EDIT",
+      "notes": "Cast profiles/circlet reduced by correction. Approximate roster and sightlines not verified; source/roster HOLD, not certified council."
+    },
+    {
+      "shot_id": "L2-062",
+      "file": "19_batches/LOTR002/batch_10/qa_hold/L2-062_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2602273,
+      "sha256": "4f9e2eebd8640353a885ed9bf947c715742a28a645488e2c24a42a78c54dc20e",
+      "status": "SUPERSEDED / NOT FOR EDIT",
+      "notes": "Wizard profile obscured and listeners turned somewhat toward speaker; distant soft profiles remain. Cast likeness/roster/sightlines need review; source HOLD."
+    }
+  ]
+}
