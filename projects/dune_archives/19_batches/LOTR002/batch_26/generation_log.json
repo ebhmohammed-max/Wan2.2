@@ -1,0 +1,89 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner GO ON; city defense preliminary studies and unnamed interpretive activity.",
+  "image_tool_calls": 6,
+  "successful_calls": 6,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-151",
+    "L2-152",
+    "L2-154",
+    "L2-155"
+  ],
+  "current_studies": {
+    "L2-151": "L2-151_v2.png",
+    "L2-152": "L2-152_v2.png",
+    "L2-154": "L2-154_v1.png",
+    "L2-155": "L2-155_v1.png"
+  },
+  "additional_holds": [
+    "L2-152_v2 horse equipment correction incomplete",
+    "L2-155_v1 redundancy with151"
+  ],
+  "superseded": [
+    "qa_hold/L2-151_v1.png",
+    "qa_hold/L2-152_v1.png"
+  ],
+  "distinct_ids_with_attempts_including_holds": 127,
+  "ids_without_candidates": 73,
+  "references_viewed": [
+    "19_batches/LOTR002/batch_19/L2-111_v3.png",
+    "19_batches/LOTR002/batch_25/L2-153_v1.png",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg"
+  ],
+  "reference_use": "Held111 supplied152 provisional horse/rider color only, held153 supplied151/155 material/mail quality not identities, actual LOTR001 Rivendell supplied154 light/depth/material only, no forest/river transfer. Corrections use respective predecessors.",
+  "visual_findings": "151v2 adds secure inner left parapet, original unnamed adult roster/armor/fortification unverified. 152 large rider, no conspicuous facial tack but saddle-pad-like rectangle remains after v2 correction, equipment HOLD; distant arches reduced, other fine openings unapproved. 154 five unnamed adults handling crate/open doorway, not clear uphill transport/organized evacuation. 155 three watchers same screen direction, overlap with151 and similar faces from ref require editorial/likeness review.",
+  "source_work": "No new primary research. C18 partial unchanged; no new exact defense meeting or garrison staging verified. Recording HOLD.",
+  "validation": "Six native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_26/L2-151_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2382934,
+      "sha256": "c953b771d7a094339f5baabcb3c110965b9589fd970a27a0a06c5d11753ac14b"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_26/L2-152_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2347359,
+      "sha256": "e327f8841539f77f9216a413812a824abf55bf98a5359abcd5015c79d8e7ae6c"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_26/L2-154_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2736800,
+      "sha256": "8ed1aa1bcf91e0e07d1c0c9d8f44cc44b283b5438f005de3197ff9dc5e4b2896"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_26/L2-155_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2206604,
+      "sha256": "581524f86a80c94297d38f8a1b0314a5e10e7e38064749b8edc80fc769b143d5"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_26/qa_hold/L2-151_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2380988,
+      "sha256": "cd1ba546e68b7186c62c3a9eb0c78b347c441a5da3d9a940ece7f6e5ca68d27b"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_26/qa_hold/L2-152_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2430403,
+      "sha256": "89fdcc9f3a3dfdd2db795b599c5d112dde4268f62f5d6475aab229546730e62e"
+    }
+  ]
+}
