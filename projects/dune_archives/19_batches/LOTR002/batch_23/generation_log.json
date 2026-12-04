@@ -1,0 +1,121 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; Orthanc separation/turn/command/return staging studies only.",
+  "image_tool_calls": 10,
+  "successful_calls": 10,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-130",
+    "L2-131",
+    "L2-132",
+    "L2-133"
+  ],
+  "current_studies": {
+    "L2-130": "L2-130_v1.png",
+    "L2-131": "L2-131_v2.png",
+    "L2-132": "L2-132_v4.png",
+    "L2-133": "L2-133_v3.png"
+  },
+  "superseded": [
+    "qa_hold/L2-131_v1.png",
+    "qa_hold/L2-132_v1.png",
+    "qa_hold/L2-132_v2.png",
+    "qa_hold/L2-132_v3.png",
+    "qa_hold/L2-133_v1.png",
+    "qa_hold/L2-133_v2.png"
+  ],
+  "distinct_ids_with_attempts_including_holds": 115,
+  "ids_without_candidates": 85,
+  "references_viewed": [
+    "19_batches/LOTR002/batch_22/L2-127_v1.png",
+    "19_batches/LOTR002/batch_22/L2-128_v1.png",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE027_FORGE_UNDER_MOUNTAIN.jpg"
+  ],
+  "reference_use": "Held 127 supplied for 130/initial132 clothes/space, held 128 for 131/initial133 rail/cuff/staff. Actual LOTR001 forge supplied ONLY for fresh132v3 material/light/depth, no cave/fire/army transfer. Corrections use respective predecessor. No inherited source clearance.",
+  "visual_findings": "130 two readable vertically separated figures, lower figure larger than target, upper lacks shown staff not complete inventory. 131v2 clears conspicuous grid/particles from turn study, face large unapproved. 132v1 oversized/front horizontal gaze and coat/belt; v2 prison bars/masonry and rear pose rejected; freshv3 better upward speech but chasm and sandals; v4 broad safe terrace/closed shoes, still oversized profile unapproved. 133v1 oversized face; v2 wider but masonry; v3 reduces grid, smaller figure, opposite screen direction to130 requires axis review. All hair/age/face/costume/props/window geometry provisional.",
+  "source_work": "No new primary research. C16 detailed chapter check OPEN and recording HOLD unchanged. Still images do not prove movement or compulsion.",
+  "validation": "All ten native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crops/upscale/code-drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_23/L2-130_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 1928953,
+      "sha256": "972c4e6826cb255191095b2989cf677e39ebd9af18cc486098d9d631f1d058e5"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_23/L2-131_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2332972,
+      "sha256": "7f79a97086285d6336a9eb4cc2ce0076c9e787b838df1e0fb368f8543914a38f"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_23/L2-132_v4.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2315707,
+      "sha256": "6584b127a723851a1dd37b626103c5fe499430de4b7aaa5351e6703f5f086062"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_23/L2-133_v3.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2534616,
+      "sha256": "35fba146d7d360069edcba8ee09389141d0c7b772f8e2fbb9c667f5b96e54751"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_23/qa_hold/L2-131_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2339607,
+      "sha256": "4889d605df64ecc1a56923a28690166bd98871edb2eac9067b3577085d482538"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_23/qa_hold/L2-132_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2153853,
+      "sha256": "0ca21c5f97d72dbe62668cdccffd0e4a66d982f0ac29a92cdbd6c91c59c9da95"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_23/qa_hold/L2-132_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 1735590,
+      "sha256": "fa7cbf6713841513b123aec471aba2506eb7cea886ec9cde5596f47e5f6e151d"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_23/qa_hold/L2-132_v3.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2251962,
+      "sha256": "846a10b16d069d49aea0e8a60de4a9bef127ff974ac6b3a1556d84fad1d7811e"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_23/qa_hold/L2-133_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2604818,
+      "sha256": "cbb76baeb98ac4fa29df9ef245c8855ac137ef71584c2506d4771459d36526de"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_23/qa_hold/L2-133_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2585309,
+      "sha256": "559cc30416cac6a3ed24d4997b09272ec7a23719e932fee07212cfe4d8ea22f4"
+    }
+  ]
+}
