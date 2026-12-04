@@ -1,0 +1,117 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; Opening answered beat.",
+  "image_tool_calls": 5,
+  "successful_calls": 5,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-196",
+    "L2-197",
+    "L2-198",
+    "L2-199",
+    "L2-200"
+  ],
+  "current_studies": {
+    "L2-196": "L2-196_v1.png",
+    "L2-197": "L2-197_v1.png",
+    "L2-198": "L2-198_v1.png",
+    "L2-199": "L2-199_v1.png",
+    "L2-200": "L2-200_v1.png"
+  },
+  "distinct_ids_with_attempts_including_holds": 162,
+  "ids_without_candidates": 38,
+  "absent_ids": [
+    "L2-007",
+    "L2-063",
+    "L2-064",
+    "L2-065",
+    "L2-074",
+    "L2-075",
+    "L2-076",
+    "L2-079",
+    "L2-084",
+    "L2-089",
+    "L2-092",
+    "L2-093",
+    "L2-096",
+    "L2-097",
+    "L2-099",
+    "L2-100",
+    "L2-109",
+    "L2-113",
+    "L2-121",
+    "L2-134",
+    "L2-136",
+    "L2-140",
+    "L2-143",
+    "L2-144",
+    "L2-145",
+    "L2-146",
+    "L2-147",
+    "L2-149",
+    "L2-150",
+    "L2-157",
+    "L2-158",
+    "L2-159",
+    "L2-160",
+    "L2-162",
+    "L2-166",
+    "L2-167",
+    "L2-171",
+    "L2-175"
+  ],
+  "note": "200-row manifest complete as a plan; 162 planned IDs have a generated candidate/attempt INCLUDING holds, 38 earlier IDs remain without candidates (some deliberately held/withdrawn). This batch reaches the last five planned shot IDs 196-200 but does not mean all 200 images are generated/approved.",
+  "references_viewed": [
+    "LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg",
+    "batch_33/L2-195_v1.png",
+    "batch_33/L2-194_v1.png",
+    "batch_33/L2-193_v1.png"
+  ],
+  "reference_use": "Actual LOTR001 Ring macro supplied 196 realism/material only (NOT ring prop/glow); Batch33 195 supplied 197 refusal geometry; Batch33 194 supplied 198/200 road continuity; Batch33 193 supplied 199 community composition. No reference grants new source/prop/character/design clearance.",
+  "visual_findings": "196 plain simple gold band in cupped palms, no glow/ornate design.197 reverse-angle restrained refusal, wizard calm, no power stance/magic/staff-breaking.198 independent roads at a quiet junction, no farewell spectacle.199 ordinary community doing routine homestead work.200 empty open road to a calm horizon, quiet resolution not finality.",
+  "source_work": "C06 primary-checked (Fellowship I.2) for 196/197 narrative; C23 web-corroborated/BOOK CHECK OPEN and C24 interpretation for 198/199/200. No new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Five native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_34/L2-196_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2350914,
+      "sha256": "1115558b107c1a3eb0f47106468d444783c9e5669be1fbf14e910bece843ad41"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_34/L2-197_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2577656,
+      "sha256": "8eaa9ddc7a0ae95a75ebea4bc5328d5118d189b09c430214938a7c3dcf020816"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_34/L2-198_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2315208,
+      "sha256": "9d7b698aee5089b586317e11b9bac97b4f8fb9d58985bd94adcd6c515c37beae"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_34/L2-199_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2882387,
+      "sha256": "1e970b8d87f5287fce3a651748a67299e583ba3ce6fc704cf491dd3b5de527d8"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_34/L2-200_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2456118,
+      "sha256": "34c50decffe735adebb76321c851386b6eaf047182c9bb7749cdddec861063bf"
+    }
+  ]
+}
