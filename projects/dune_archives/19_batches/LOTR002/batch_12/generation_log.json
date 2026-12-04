@@ -1,0 +1,51 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on. Continue explicitly conceptual plan-versus-people images without extending held reported encounter.",
+  "image_tool_calls": 3,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-071",
+    "L2-072",
+    "L2-073"
+  ],
+  "replacements": [],
+  "planned_ids": 200,
+  "distinct_ids_with_attempts_including_holds": 71,
+  "ids_without_candidates": 129,
+  "reference_images_viewed": [
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE027_FORGE_UNDER_MOUNTAIN.jpg",
+    "19_batches/LOTR002/batch_08/L2-049_v1.png"
+  ],
+  "source_work": "None; no primary verification or claim upgrade. C08/C09 and recording HOLD unchanged.",
+  "validation": "All three native outputs visually inspected and PNG CRC/dimensions/SHA256 validated. No crop, upscale, map/code drawing, motion or VO.",
+  "assets": [
+    {
+      "shot_id": "L2-071",
+      "file": "19_batches/LOTR002/batch_12/L2-071_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2463059,
+      "sha256": "511eda2c936f9fc1be4019e94b0dfea80581f61abd41c932e5159e23f341b0d3",
+      "status": "CONCEPTUAL DESIGN REVIEW / EDITORIAL INTERPRETATION BOUNDARY AND FINAL QC OPEN"
+    },
+    {
+      "shot_id": "L2-072",
+      "file": "19_batches/LOTR002/batch_12/L2-072_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2416463,
+      "sha256": "de571f70a3a4ebde3bb24485b163a348b08698e6582b77300dc67e5b7f4d0d4a",
+      "status": "CONCEPTUAL DESIGN REVIEW / EDITORIAL INTERPRETATION BOUNDARY AND FINAL QC OPEN"
+    },
+    {
+      "shot_id": "L2-073",
+      "file": "19_batches/LOTR002/batch_12/L2-073_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2427198,
+      "sha256": "bc13b9f845cb1e3d0d6f23d743a4f188745d958a0fd8426f8df14f220691bd18",
+      "status": "CONCEPTUAL DESIGN REVIEW / EDITORIAL INTERPRETATION BOUNDARY AND FINAL QC OPEN"
+    }
+  ]
+}
