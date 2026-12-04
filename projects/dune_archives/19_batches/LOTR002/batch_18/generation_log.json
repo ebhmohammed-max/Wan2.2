@@ -1,0 +1,72 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; begin return woodland studies after recovering same active branch.",
+  "image_tool_calls": 6,
+  "successful_calls": 6,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-106",
+    "L2-107",
+    "L2-108",
+    "L2-110"
+  ],
+  "current_studies": {
+    "L2-106": "L2-106_v2.png",
+    "L2-107": "L2-107_v1.png",
+    "L2-108": "L2-108_v1.png",
+    "L2-110": "L2-110_v2.png"
+  },
+  "superseded_attempts": 2,
+  "distinct_ids_with_attempts_including_holds": 94,
+  "ids_without_candidates": 106,
+  "source_work": "None; return chapter primary checks and recording HOLD unchanged. Planned L2-113 reins composition withdrawn pending Shadowfax source check, not a new verification.",
+  "checkout_recovery": "Local HEAD had regressed to a0070b8. GitHub branch API confirmed remote active branch at 359047f. Deepened fetch completed after bash timeout; no duplicate fetch. Fast-forward restored same branch after preserving eleven conflicting untracked files in ignored local_recovery_before_ff/batch18_checkout_restore. SHA256 comparison found all 11 preserved copies identical to restored tracked files. Unrelated hook_audio left untouched.",
+  "reference_viewed": "19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
+  "visual_findings": "106v1 oversized characters/showy braid/armor and crunchy texture -> fresh v2 smaller practical travelers and natural materials. 110v1 oversized readable profile/decorative-looking staff and overprocessed forest -> fresh v2 distant figure/natural bark. Clothing, footwear, staff, forest and face/likeness remain unapproved across all four.",
+  "validation": "Six native PNGs visually inspected; CRC/dimensions/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_18/L2-106_v2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3967947,
+      "sha256": "380044ccd8cfce77805715ba073e865422e31b3ea3a15bccaf4f1425508c3ef9"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_18/L2-107_v1.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 4054081,
+      "sha256": "5289d8237453ba934fb0432634b1b3d99dbaec48091448852e8e10066926b556"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_18/L2-108_v1.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3857590,
+      "sha256": "753b3644c0244f3a2c4028020e353d15520136b6c66a12aca5fc3319772e5e0a"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_18/L2-110_v2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 4085378,
+      "sha256": "21751e955b39c4bf1d8062d7338acd5eb7629ddee8f3b296e425d3a600fd6e18"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_18/qa_hold/L2-106_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2901805,
+      "sha256": "aa3a255692445b20323927d8370aadbc4ee7edeb2337410e81ee94bbfed2ba15"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_18/qa_hold/L2-110_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2752487,
+      "sha256": "2eb6485917ccf8a51e8f3725e5e2e91244d273c5ca5616a4311ac303ed8325fe"
+    }
+  ]
+}
