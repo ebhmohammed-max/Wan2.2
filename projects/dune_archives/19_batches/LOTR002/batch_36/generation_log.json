@@ -1,0 +1,96 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; gap-fill section IV (Moria/journey).",
+  "image_tool_calls": 9,
+  "successful_calls": 8,
+  "failed_calls": 1,
+  "failed_calls_detail": "092 first parallel attempt failed (source not ready); retried successfully with forge reference.",
+  "new_ids": [
+    "L2-084",
+    "L2-089",
+    "L2-092",
+    "L2-093"
+  ],
+  "current_studies": {
+    "L2-084": "L2-084_v1.png",
+    "L2-089": "L2-089_v1.png",
+    "L2-092": "L2-092_v1.png",
+    "L2-093": "L2-093_v1.png"
+  },
+  "distinct_ids_with_attempts_including_holds": 171,
+  "ids_without_candidates": 29,
+  "absent_ids": [
+    "L2-007",
+    "L2-076",
+    "L2-079",
+    "L2-096",
+    "L2-097",
+    "L2-099",
+    "L2-100",
+    "L2-109",
+    "L2-113",
+    "L2-121",
+    "L2-134",
+    "L2-136",
+    "L2-140",
+    "L2-143",
+    "L2-144",
+    "L2-145",
+    "L2-146",
+    "L2-147",
+    "L2-149",
+    "L2-150",
+    "L2-157",
+    "L2-158",
+    "L2-159",
+    "L2-160",
+    "L2-162",
+    "L2-166",
+    "L2-167",
+    "L2-171",
+    "L2-175"
+  ],
+  "references_viewed": [
+    "LOTR001_BATCH003_SCENE027_FORGE_UNDER_MOUNTAIN.jpg",
+    "batch_35/L2-063_v1.png"
+  ],
+  "reference_use": "Actual LOTR001 forge supplied 084/092/093 rock/scale/light/material only (NOT cave/furnace/fire/workers); Batch35 063 supplied 089 tower-edge/chasm geometry. No reference grants Moria/creature design or source clearance.",
+  "visual_findings": "084 abstract pursuing darkness/embers, no defined creature/wing/face.089 grey traveler holds position on broken ledge with companions behind, threat distant/undefined.092 plain grey robe trails out below frame into ash, non-graphic.093 companion hand reaches toward a small distant figure, no contact, no injury.",
+  "source_work": "C10 web-corroborated/BOOK CHECK OPEN; C11 interpretation; no new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Eight successful native PNGs (four current) visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_36/L2-084_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 1919773,
+      "sha256": "fc948bb8adb1f31d9c160d71f200f2b31a95266019fd16e180e8939ae7249519"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_36/L2-089_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2333812,
+      "sha256": "84a45933c3a3207d87015779f797035030c5155fed40fa908ede58511fe9de68"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_36/L2-092_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 1826433,
+      "sha256": "4153cf8b0b6ee3bd9e65707f44cc4d956ac5ec0f26accc8b595dddb1cc1d652f"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_36/L2-093_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2009146,
+      "sha256": "f199fa15849aea6c86b999ce5e12ddc2c28f0564b9bc26aa078ec8c56d9d671c"
+    }
+  ]
+}
