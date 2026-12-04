@@ -1,0 +1,97 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; provisional Rohan riding/approach images and unnamed settled-country transition.",
+  "image_tool_calls": 8,
+  "successful_calls": 8,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-111",
+    "L2-112",
+    "L2-114",
+    "L2-115"
+  ],
+  "current_studies": {
+    "L2-111": "L2-111_v3.png",
+    "L2-112": "L2-112_v2.png",
+    "L2-114": "L2-114_v1.png",
+    "L2-115": "L2-115_v2.png"
+  },
+  "superseded_attempts": 4,
+  "distinct_ids_with_attempts_including_holds": 98,
+  "ids_without_candidates": 102,
+  "source_work": "None. C12/Shadowfax primary source gates and recording HOLD unchanged. Tack-free safeguard is not new verification. L2-113 remains ungenerated on prop/source hold.",
+  "references_viewed": [
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
+    "19_batches/LOTR002/batch_18/L2-107_v1.png"
+  ],
+  "reference_usage": "Actual LOTR001 used for 111v1/114 material/light/depth; 107 reviewed for white-under-grey continuity only, not supplied. Fresh prompts used where needed to reduce pose/prop carryover.",
+  "corrections": "112 shared-horse elf/dwarf seating reversed in v1, corrected v2. 115 v1 only three visible riders; v2 adds rear rider but two heads on shared horse remain too ambiguous for clearance. 111v1 wide aspect/hand pose provisional; fresh v2 introduces dark horse facial tack; v3 removes conspicuous nose/head straps. Fine tack/anatomy/likeness and costume still require final inspection.",
+  "validation": "Eight native PNGs visually inspected; CRC/dimensions/aspect/SHA256 validated and recorded. No crop/upscale/code drawing. Native aspect differences are framing QC, not automatic full-screen approval.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_19/L2-111_v3.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2390494,
+      "sha256": "ac0f1fb2e70861aea72a4d5d5826b874574e871b63b0a668841ce298da448409"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_19/L2-112_v2.png",
+      "width": 1365,
+      "height": 768,
+      "aspect_ratio": 1.777344,
+      "bytes": 2482300,
+      "sha256": "d94866d8ae9ccc8c28ad11618d68917c5c7ae58505ee5386d82b3ba2d5ad1315"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_19/L2-114_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2507391,
+      "sha256": "e4aa608299ef1d0afb30c80aa9dd17305dc2f1e6a68ad20d587cbdb19b2fee2d"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_19/L2-115_v2.png",
+      "width": 1365,
+      "height": 768,
+      "aspect_ratio": 1.777344,
+      "bytes": 2364611,
+      "sha256": "4afe6f78dcd980491a4205d51586d273d18df24443ba53ae73aca064e9ecd720"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_19/qa_hold/L2-111_v1.png",
+      "width": 1584,
+      "height": 672,
+      "aspect_ratio": 2.357143,
+      "bytes": 2344119,
+      "sha256": "15df926e188c0451568f57dfaa761826cfcf5f955d34f41721c528fc582a63f3"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_19/qa_hold/L2-111_v2.png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.776833,
+      "bytes": 3469903,
+      "sha256": "7ed13b7f1e4e264a6b4d4506b8b1ee5a011404e774635db527a0ae8e7a14c295"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_19/qa_hold/L2-112_v1.png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.776833,
+      "bytes": 3685430,
+      "sha256": "a32fd4347b2824e253243e18ff5776d4463b07fe08655db10f8f398d0fb2b420"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_19/qa_hold/L2-115_v1.png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.776833,
+      "bytes": 3564132,
+      "sha256": "df7a49b5f851b907b91217d28db3bc73fdc75a02eca8376da28a67f0f5f41609"
+    }
+  ]
+}
