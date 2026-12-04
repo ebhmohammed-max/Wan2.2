@@ -37,3 +37,7 @@ Eight successful image-tool calls, eight native PNGs visually inspected and CRC/
 **81 / 200 distinct planned IDs now have generated attempts/candidates INCLUDING holds; 119 have none.** Four new IDs do not mean four usable or approved shots. Earlier 77-ID total is historical.
 
 No VO, animation, final video or publication. Recording HOLD and independent source/design/likeness/continuity/final-QC gates unchanged. Next resolve the chapter/shared architecture and choose a genuinely different blocking approach before expanding destructive-action imagery.
+
+## Subsequent alternate-axis study
+
+Batch 16 L2-086_v4 replaces the side-profile lineup with a camera on the escape landing looking back toward the wizard/danger. Protective relationship is improved; only two cropped foreground companions shown, no total-roster claim. It remains source/continuity-held, foreground gait/profile/geometry review open. Current manifest points to batch 16; v3 here remains excluded. See `../batch_16/REVIEW.md`.

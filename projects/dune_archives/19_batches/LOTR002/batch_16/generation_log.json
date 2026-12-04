@@ -1,0 +1,83 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; alternate-axis repair plus explicitly conceptual section-IV closing landscapes.",
+  "image_tool_calls": 7,
+  "successful_calls": 7,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-101",
+    "L2-104",
+    "L2-105"
+  ],
+  "replacement_ids": [
+    "L2-086"
+  ],
+  "current_studies": {
+    "L2-086": "L2-086_v4.png",
+    "L2-101": "L2-101_v3.png",
+    "L2-104": "L2-104_v1.png",
+    "L2-105": "L2-105_v2.png"
+  },
+  "superseded_this_batch": 3,
+  "distinct_ids_with_attempts_including_holds": 84,
+  "ids_without_candidates": 116,
+  "source_work": "None; C10/C03 and recording HOLD unchanged. Landscape concepts are not narrative-source clearance.",
+  "references_viewed": [
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg",
+    "19_batches/LOTR002/batch_14/L2-085_v3.png"
+  ],
+  "visual_findings": "Reverse-axis 086 better communicates protection with two partial foreground companions; not full roster proof. 101v1/v2 overprocessed/HDR-like surfaces rejected, fresh simplified no-reference v3 improved natural texture. 105v1 too ordinary, v2 stronger mountain scale. All final design/likeness/geography/editorial gates remain independent.",
+  "validation": "Seven native PNGs visually inspected and CRC/dimensions/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_16/L2-086_v4.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2159116,
+      "sha256": "5543c3c7618a10dcf13fb50ac7e5752e9735ed7a2f390215f6097c070449b8d7"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_16/L2-101_v3.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3097600,
+      "sha256": "948c5a2ffa0f590e787966550320a3110b561f49698c00236bcad3933f088c44"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_16/L2-104_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2518894,
+      "sha256": "d4ff33983711c6edfada8e6cd68f03da8abd138c6f1dc0384b2fe4bf8045553f"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_16/L2-105_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2379050,
+      "sha256": "b63bdb01ca1b8fcc4c661816bba037e0a0b536952704e534d1ad42eacfa01247"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_16/qa_hold/L2-101_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2662252,
+      "sha256": "a91289158024bbc74e886e998e54e7a625b690a367c7ad5e21d22a6749986ede"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_16/qa_hold/L2-101_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2819380,
+      "sha256": "3df2c8efac3b6be8a6ffa22ff29a4585b87f04ca7f9aa649eba32835ee68ae31"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_16/qa_hold/L2-105_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2191921,
+      "sha256": "4e6edfbb9b34a4195e2e9b62d5319ef91ad88bcc08d846be0674312b5a28feb2"
+    }
+  ]
+}
