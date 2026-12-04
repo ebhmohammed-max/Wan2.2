@@ -1,0 +1,84 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner GO ON; Gondor city/court/unnamed lives and mutual-aid studies only.",
+  "image_tool_calls": 6,
+  "successful_calls": 6,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-141",
+    "L2-142",
+    "L2-148",
+    "L2-153"
+  ],
+  "current_studies": {
+    "L2-141": "L2-141_v2.png",
+    "L2-142": "L2-142_v2.png",
+    "L2-148": "L2-148_v1.png",
+    "L2-153": "L2-153_v1.png"
+  },
+  "superseded": [
+    "qa_hold/L2-141_v1.png",
+    "qa_hold/L2-142_v1.png"
+  ],
+  "distinct_ids_with_attempts_including_holds": 123,
+  "ids_without_candidates": 77,
+  "references_viewed": [
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH013_SCENE121_NUMENOR_CITY.jpg",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH002_SCENE017_RIVENDELL_AUTUMN.jpg"
+  ],
+  "reference_use": "Actual LOTR001 Numenor city supplied for141/148 city material/light/density only, no sea/boats/hero transfer. Actual Rivendell supplied142/153 light/depth only, no forest/waterfall/timber transfer. Corrections use respective predecessors.",
+  "visual_findings": "141v1 unwanted caption -> v2 removed; visible tiering is not approved seven levels, city plan/prow omission/fortifications/topography source held. 142v1 walks away -> v2 left toward door, figures grow larger, hobbit relative height/adult identity/feet and staff ornament need review. 148 two women and bundle-carrying man plus background extras, invented adult citizen interaction not book event. 153 two unnamed adult mail-clad defenders support wrist/forearm at seated bench, not demonstrably rising and not Gandalf; anatomy/action/design held.",
+  "source_work": "Local verification scope read. No new external primary research. C17 detailed exchange OPEN, C18 partial unchanged, recording HOLD.",
+  "validation": "Six native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No cropping/upscale/code-drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_25/L2-141_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2487246,
+      "sha256": "f7462337bac51d092cc09af00bace7ff144164e30b8989533316f9b1932ba78d"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_25/L2-142_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2141097,
+      "sha256": "17063a7c71e2b042f75012a6c046b6371c8024695ee15df4e38f7f828f3bc3f5"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_25/L2-148_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2836802,
+      "sha256": "6c2620d9231df88313a0621bdba8a23d07487058a050e4d00d2684b5fafa589a"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_25/L2-153_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2506683,
+      "sha256": "c3140023188ff30628b1a82d246d53564b148026323a834d5be21f94350740f8"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_25/qa_hold/L2-141_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2535198,
+      "sha256": "7f197e83881c44ee5cce330c14ecc28c0da290bd21ca9a5f8c53f77b3e4b885f"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_25/qa_hold/L2-142_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2118014,
+      "sha256": "5cd0ce267d1eca06bc4bd6a16634583bd5a375c60a68ba1a612f333f8f1efdda"
+    }
+  ]
+}
