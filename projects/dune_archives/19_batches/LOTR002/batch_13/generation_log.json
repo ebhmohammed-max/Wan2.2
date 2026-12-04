@@ -1,0 +1,55 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; continue C29 counterevidence rather than source-held Saruman reconstruction.",
+  "image_tool_calls": 3,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-077",
+    "L2-078"
+  ],
+  "design_review_candidates": [
+    "L2-077_v2"
+  ],
+  "held_current_attempts": [
+    "L2-078_v1"
+  ],
+  "superseded": [
+    "qa_hold/L2-077_v1.png"
+  ],
+  "distinct_ids_with_attempts_including_holds": 73,
+  "ids_without_candidates": 127,
+  "source_work": "Re-read Fellowship I.2 publisher-attributed retailer sample chunk 22. C29 existing verification reaffirmed, no newly cleared claim. Fear of fire is not proof of applied flame; old torture recollection must not be attributed to Gandalf. C09 and recording HOLD unchanged.",
+  "references_viewed": [
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg",
+    "19_batches/LOTR002/batch_06/L2-034_v1.png"
+  ],
+  "generation_references": [
+    "LOTR001 Ring macro: skin/light quality only, Ring excluded",
+    "batch_11/L2-070_v2.png: grey material, produced excessive similarity"
+  ],
+  "validation": "All three outputs visually inspected; native PNG CRC/dimensions/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_13/L2-077_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1736183,
+      "sha256": "7eb984b0c4a5b050a5d928d1da404f4dcacc55b2a9ff4dea39433bf80ad4a9b5"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_13/L2-078_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2205118,
+      "sha256": "9a11fb0c67fd212d17cf8f3b25d0f1a202f3fd30a14b273a8eb52f80e25acd74"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_13/qa_hold/L2-077_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1730557,
+      "sha256": "3f3b94bccfb7fb6003c9515a922176e485ce4e94642db33cd25a542f266346c6"
+    }
+  ]
+}
