@@ -1,0 +1,74 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; Mercy after advantage beat.",
+  "image_tool_calls": 5,
+  "successful_calls": 5,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-186",
+    "L2-187",
+    "L2-188",
+    "L2-189",
+    "L2-190"
+  ],
+  "current_studies": {
+    "L2-186": "L2-186_v1.png",
+    "L2-187": "L2-187_v1.png",
+    "L2-188": "L2-188_v1.png",
+    "L2-189": "L2-189_v1.png",
+    "L2-190": "L2-190_v1.png"
+  },
+  "distinct_ids_with_attempts_including_holds": 152,
+  "ids_without_candidates": 48,
+  "references_viewed": [
+    "batch_31/L2-185_v1.png",
+    "batch_30/L2-180_v1.png"
+  ],
+  "reference_use": "Batch31 185 supplied 186/187/189 hobbit figures and restraint composition; Batch30 180 supplied 188/190 domestic landscape geometry/mood. No named-design reference supplied.",
+  "visual_findings": "186 calm small adult hobbit between two tense companions and one diminished plain grey old traveler, no escalation/weapon/glow.187 open palm restraint detail, no ring/weapon/glow.188 hunched plain traveler at damaged field gate with loose plain staff, no ornament.189 companions lower tense hands toward restraint, de-escalation.190 empty open road, outcome left open.",
+  "source_work": "C16 web-corroborated/BOOK CHECK OPEN; no staff-breaking/dismissal primary verification; no new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Five native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_32/L2-186_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2726106,
+      "sha256": "9ab4135df1b2f72e55a0d216dcc45cdc06273945b8e09c491d4deae050b22537"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_32/L2-187_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2571851,
+      "sha256": "4adb23152a5ddd1cf2b8325e42cf1ca8a2dfa5684a953611cac1d45f3edea65c"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_32/L2-188_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2732533,
+      "sha256": "6c926cc4d035c59bd4d09ac2b39ad9bb4752e93ddc7b3ebb28f1de5ee181a8ab"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_32/L2-189_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2690948,
+      "sha256": "f8c796ce46cf357e8bd0ebe8637f1c395ff6b2d0fa655ba7833bd34663c3ca06"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_32/L2-190_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2421822,
+      "sha256": "119efea687fb79e5338a0284327d1cd117d4af108254452746051681784fc014"
+    }
+  ]
+}
