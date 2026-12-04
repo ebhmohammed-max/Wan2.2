@@ -1,0 +1,75 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; Orthanc conditional-offer preliminary development, no source clearance.",
+  "image_tool_calls": 5,
+  "successful_calls": 5,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-126",
+    "L2-127",
+    "L2-128",
+    "L2-129"
+  ],
+  "current_studies": {
+    "L2-126": "L2-126_v1.png",
+    "L2-127": "L2-127_v1.png",
+    "L2-128": "L2-128_v1.png",
+    "L2-129": "L2-129_v2.png"
+  },
+  "superseded": [
+    "qa_hold/L2-129_v1.png"
+  ],
+  "distinct_ids_with_attempts_including_holds": 111,
+  "ids_without_candidates": 89,
+  "references_viewed": [
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH003_SCENE027_FORGE_UNDER_MOUNTAIN.jpg",
+    "19_batches/LOTR002/batch_10/L2-066_v1.png"
+  ],
+  "reference_use": "Actual LOTR001 forge supplied only for material/light/scale in 126, no cave/fire/army transfer. Held 066 supplied for hand/cloth realism in 128, not as Saruman identity. New 128 supplied for provisional rail material in 127. 129v1 supplied for wall/background correction.",
+  "visual_findings": "126 intact four-point tower in wet ruined enclosure; exact architecture/phase and screen-design similarity open. 127 looks up at empty guarded window, but figure far larger than target and named profile visible. 128 one aged hand grips intact plain dark staff by rail, anatomy/right-left handedness, prop/cuff design and timing unapproved. 129v1 block joints and snowy background changed in v2 to continuous wall and low hills; door panel seams remain, lock/hardware/location reconstructed.",
+  "validation": "All five native PNGs visually inspected; CRC/dimensions/aspect/SHA256 validated. No cropping/upscale/code-drawing.",
+  "source_work": "Local verification update read. No new external primary research; retailer synopsis not detailed scene clearance. C16 and recording HOLD unchanged.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_22/L2-126_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2457993,
+      "sha256": "df1ab6a47f92869069c9eda015ed4b42565df419ef39f02bc83ff9ffecd6ec26"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_22/L2-127_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 1978181,
+      "sha256": "e35b2659e11754ac659ac44dec8ae7ee6bae0bf0b48cbfdbbe967cde4986c660"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_22/L2-128_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2498986,
+      "sha256": "2867a025bc890c2888a5a862050a971fea97711fd163193bb6b87cbf216e7ba7"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_22/L2-129_v2.png",
+      "width": 1365,
+      "height": 768,
+      "aspect_ratio": 1.777344,
+      "bytes": 1786522,
+      "sha256": "ba4144c5f4df30840dc722f4775f51a194c29ea71a2fd27f54d5b97ba3e556c6"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_22/qa_hold/L2-129_v1.png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.776833,
+      "bytes": 2660048,
+      "sha256": "b47bca0dad7953a7db8eea238ad5f79da58e1ed94543014f58c9ae4f54edb01a"
+    }
+  ]
+}
