@@ -1,0 +1,113 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; filling manifest gap IDs, section III.",
+  "image_tool_calls": 10,
+  "successful_calls": 8,
+  "failed_calls": 2,
+  "failed_calls_detail": "064 and 065 first parallel attempt failed (source image not yet ready); retried successfully. 075 second attempt failed (source not ready); retried successfully with forge reference.",
+  "new_ids": [
+    "L2-063",
+    "L2-064",
+    "L2-065",
+    "L2-074",
+    "L2-075"
+  ],
+  "current_studies": {
+    "L2-063": "L2-063_v1.png",
+    "L2-064": "L2-064_v1.png",
+    "L2-065": "L2-065_v1.png",
+    "L2-074": "L2-074_v1.png",
+    "L2-075": "L2-075_v1.png"
+  },
+  "distinct_ids_with_attempts_including_holds": 167,
+  "ids_without_candidates": 33,
+  "absent_ids": [
+    "L2-007",
+    "L2-076",
+    "L2-079",
+    "L2-084",
+    "L2-089",
+    "L2-092",
+    "L2-093",
+    "L2-096",
+    "L2-097",
+    "L2-099",
+    "L2-100",
+    "L2-109",
+    "L2-113",
+    "L2-121",
+    "L2-134",
+    "L2-136",
+    "L2-140",
+    "L2-143",
+    "L2-144",
+    "L2-145",
+    "L2-146",
+    "L2-147",
+    "L2-149",
+    "L2-150",
+    "L2-157",
+    "L2-158",
+    "L2-159",
+    "L2-160",
+    "L2-162",
+    "L2-166",
+    "L2-167",
+    "L2-171",
+    "L2-175"
+  ],
+  "references_viewed": [
+    "LOTR001_BATCH003_SCENE027_FORGE_UNDER_MOUNTAIN.jpg",
+    "batch_35/L2-063_v1.png",
+    "batch_35/L2-064_v1.png",
+    "batch_35/L2-065_v1.png",
+    "batch_35/L2-074_v1.png"
+  ],
+  "reference_use": "Actual LOTR001 forge supplied 063/075 stone/scale/light/material only (NOT cave/furnace/fire/workers); Batch35 predecessors supplied same-tower/scene continuity for 064/065/074. No reference grants Orthanc/Saruman design or source clearance.",
+  "visual_findings": "063 original austere dark stone tower, plain, no screen silhouette/eye/emblem.064 grey traveler small beneath tower approach.065 two plain robed figures across bare sparse stone chamber, no ornament/staff-breaking.074 grey traveler standing outside a plain bench arrangement, conceptual.075 two robed figures facing away in bare wind-scoured space.",
+  "source_work": "C16 web-corroborated/BOOK CHECK OPEN; no staff-breaking/dismissal primary verification; no new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Eight successful native PNGs (five current) visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_35/L2-063_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2134507,
+      "sha256": "b9a23525ea7fccd782aa305c681c43078476eed9299f14d4afe4e07210ae3374"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_35/L2-064_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2055345,
+      "sha256": "6a3579981c95645aa5f064c90ae29a96077ee1161db0571ab83feedc1819f2c2"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_35/L2-065_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2126737,
+      "sha256": "170cd84d1093f1c9a0e29b4072bf2757fb6e67973efcf9fe9b7c051afe882adc"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_35/L2-074_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2342089,
+      "sha256": "95c88595cfdff13847a96f11de1a37aac393bfd91ec6dec48ff912359a4a3c85"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_35/L2-075_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2050444,
+      "sha256": "81df84784c57782dbabd79e638b61916c9610c0881806a2aba750cec638c87dc"
+    }
+  ]
+}
