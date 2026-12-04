@@ -1,0 +1,84 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; risk-without-certainty section, debate scene deliberately not generated.",
+  "image_tool_calls": 6,
+  "successful_calls": 6,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-168",
+    "L2-169",
+    "L2-170"
+  ],
+  "current_studies": {
+    "L2-168": "L2-168_v3.png",
+    "L2-169": "L2-169_v2.png",
+    "L2-170": "L2-170_v1.png"
+  },
+  "superseded": [
+    "qa_hold/L2-168_v1.png",
+    "qa_hold/L2-168_v2.png",
+    "qa_hold/L2-169_v1.png"
+  ],
+  "distinct_ids_with_attempts_including_holds": 134,
+  "ids_without_candidates": 66,
+  "references_viewed": [
+    "LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg",
+    "LOTR001_BATCH003_SCENE027_FORGE_UNDER_MOUNTAIN.jpg",
+    "batch_27/L2-165_v1.png"
+  ],
+  "reference_use": "Actual LOTR001 ring macro supplied ONLY realism/material/hand lighting for 168, excluding ring/palm subject; actual forge supplied 169/170 scale/light/texture excluding cave/furnace/fire/underground workers. Batch27 165 viewed for composition/formation continuity before replacing its geography.",
+  "visual_findings": "168 v1/v2 ambiguous fastener and arched doorway; v3 single toggle-bar/one-loop interlock remains not fully resolved, SOURCE/DESIGN HOLD.169 v1 modern bridge/road and oversized party ~20 figures -> v2 smaller 8-10 tiny figures, unpaved track, bridge removed; group still not a verified company/route.170 empty road reads strongly but terrain/road still general, not canonical route; held.",
+  "source_work": "C21 risk-without-certainty conceptual support; no new primary passage fetch. C18 partial/C19 open unchanged, recordingHOLD.",
+  "validation": "Six native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_28/L2-168_v3.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2537438,
+      "sha256": "2836941cbeb2f56a644e9d8ce471e6a8c029375ad20cfca98e0979521d31ed1d"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_28/L2-169_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2392659,
+      "sha256": "5d2eeab407d6fcd08a429d93df52e047f25d50877fc63d3ace571d9f6fc3a491"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_28/L2-170_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2077081,
+      "sha256": "3a6b71d14dc550c105713164fe47f213454dc580d49bca6255747ae02bc3f539"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_28/qa_hold/L2-168_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2628855,
+      "sha256": "101ed8b0116a0e0b4aef1427d40330fad3f7036ff19e2067c7e162eaade67cc0"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_28/qa_hold/L2-168_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2539936,
+      "sha256": "ed6dd0e7b954402727f2a6dd91a0f07ccc9eb5c138c064ebeeca570772a2f53c"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_28/qa_hold/L2-169_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2283449,
+      "sha256": "4912c96659a70ea78a616c2a5f5afb0923ebd8be4fb708c9c2bf223de7c1af6a"
+    }
+  ]
+}
