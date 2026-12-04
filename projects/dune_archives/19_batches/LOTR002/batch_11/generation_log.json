@@ -1,0 +1,38 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; prioritized unresolved source access and two blocking repairs rather than extending unsupported narrative imagery.",
+  "image_tool_calls": 2,
+  "failed_calls": 0,
+  "replacement_ids": [
+    "L2-067",
+    "L2-070"
+  ],
+  "new_ids": [],
+  "planned_ids": 200,
+  "distinct_ids_with_generated_attempts_including_holds": 68,
+  "ids_without_candidates": 132,
+  "visual_result": "Figures now face each other in torso-level proposition/reverse inserts. Precise axis, hand anatomy, collar/beard and grey cloth continuity still need review. Different robe/beard treatment between inserts means not an approved matched pair.",
+  "source_result": "Rechecked publisher-attributed retailer sample chunks 24,29,30,31; explicit sample end during Book I chapter 3, before Book II chapter 2. C08/C09 NOT upgraded. No paywall bypass or uncertain whole-book download attempted.",
+  "validation": "Both outputs visually inspected; PNG CRC/dimensions/SHA256 validated. Native files, no crops/upscale/code-drawn imagery.",
+  "assets": [
+    {
+      "shot_id": "L2-067",
+      "file": "19_batches/LOTR002/batch_11/L2-067_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2461035,
+      "sha256": "4926ccc94460094dded1e25278872025e32289e06391573ab5811bc9ce0c1d68",
+      "status": "DESIGN REVIEW ONLY / SOURCE AND CONTINUITY HOLD / NOT FOR EDIT"
+    },
+    {
+      "shot_id": "L2-070",
+      "file": "19_batches/LOTR002/batch_11/L2-070_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2465877,
+      "sha256": "8fc59e8ca7cb35e5d9a318e44401b669ea7696678c991ad7f3e6be5bb3dd585a",
+      "status": "DESIGN REVIEW ONLY / SOURCE AND CONTINUITY HOLD / NOT FOR EDIT"
+    }
+  ]
+}

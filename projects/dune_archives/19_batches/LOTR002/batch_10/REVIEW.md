@@ -39,3 +39,7 @@ Eight initial successful calls plus two corrections = **10 image calls**, ten PN
 **68 / 200 distinct planned IDs now have generated attempts/candidates, INCLUDING holds; 132 have none.** Eight new IDs here, not ten final images. This count is asset coverage, never final approval.
 
 No VO, animation, final video or publication. Recording remains HOLD. Next: prioritize C08/C09 primary-passage and design clarification, repair L2-067/070 dialogue geometry, and check Council roster/sightlines before expanding further scene-specific depictions.
+
+## Subsequent targeted replacement
+
+Batch 11 supplies L2-067_v2 and L2-070_v2 as torso-level reciprocal dialogue studies, improving the wall-facing failure. They remain SOURCE + CONTINUITY HOLD, not edit-ready or approved matched coverage. Current manifest paths point there; original batch-10 attempts remain excluded. See `../batch_11/REVIEW.md` for the confirmed retailer sample boundary and required primary excerpt.
