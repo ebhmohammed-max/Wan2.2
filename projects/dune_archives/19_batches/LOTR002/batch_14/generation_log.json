@@ -1,0 +1,85 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; begin source-held Moria spatial/scale studies, no Balrog design lock.",
+  "image_tool_calls": 9,
+  "successful_calls": 8,
+  "failed_calls": 1,
+  "failure": "First L2-081_v2 correction failed with image-generation error, no file; fresh retry succeeded.",
+  "new_ids": [
+    "L2-081",
+    "L2-082",
+    "L2-083",
+    "L2-085"
+  ],
+  "current_design_studies": {
+    "L2-081": "L2-081_v2.png",
+    "L2-082": "L2-082_v1.png",
+    "L2-083": "L2-083_v2.png",
+    "L2-085": "L2-085_v3.png"
+  },
+  "superseded_attempts": 4,
+  "distinct_ids_with_attempts_including_holds": 77,
+  "ids_without_candidates": 123,
+  "source_work": "Search for publisher-accessible bridge excerpt returned secondary locators/excerpts only. C10 not upgraded. Details such as span/rail-free crossing are provisional secondary-guided design, not a primary PASS.",
+  "reference": "Actual LOTR001 forge PNG-equivalent JPG viewed and used as lighting/material/depth reference for four initial generations. No forge/lava carried over.",
+  "validation": "Eight native PNGs visually inspected; PNG CRC/dimensions/SHA256 checked. No crops/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_14/L2-081_v2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2505265,
+      "sha256": "21be6d397ef0e93db1a4cd1ec336d82273cc24c4bc068a33b7b683a2ef0d5fcf"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_14/L2-082_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1953478,
+      "sha256": "a2e8b0e8fe144097848d7ab97b288d11a197cbeb063009cf10ac7dd2517df5bd"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_14/L2-083_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2164035,
+      "sha256": "715e0b6fa5f77b6856f8cc6e0a3850d94d73aa8cb8575ac09e4c835f1a6529d8"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_14/L2-085_v3.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2990735,
+      "sha256": "85f062e60adf98c7f99b2214c72821f21676cdde0b68da0a342b368f7a97ef76"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_14/qa_hold/L2-081_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2079492,
+      "sha256": "734b6936a75c1545d41dab547b5151e9af28c78c702fd2c7a971e856f20b2900"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_14/qa_hold/L2-083_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2164411,
+      "sha256": "9e91ade5ebc8f5ff67602d23b0e7f9aaed4963f4b947f99b1783d330e23ceb8c"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_14/qa_hold/L2-085_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2631158,
+      "sha256": "f63f6bbca637c260bfc926ff5eece35cf4c4bc3758e44f8642b29a8cbee24824"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_14/qa_hold/L2-085_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2586884,
+      "sha256": "2b4163be9ea0d2bd2175341767794471dd96e8c1fc0725f898008d81b0c07eb0"
+    }
+  ]
+}
