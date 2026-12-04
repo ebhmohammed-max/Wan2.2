@@ -1,0 +1,92 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; hall interactions/household agency with original unnamed expressive attendants.",
+  "image_tool_calls": 6,
+  "successful_calls": 6,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-118",
+    "L2-119",
+    "L2-124",
+    "L2-125"
+  ],
+  "current_studies": {
+    "L2-118": "L2-118_v2.png",
+    "L2-119": "L2-119_v1.png",
+    "L2-124": "L2-124_v1.png",
+    "L2-125": "L2-125_v1.png"
+  },
+  "preliminary_design_review": [
+    "L2-118_v2",
+    "L2-124_v1",
+    "L2-125_v1"
+  ],
+  "additional_named_cast_hold": [
+    "L2-119_v1"
+  ],
+  "rejected_or_superseded": [
+    "qa_hold/L2-118_v1.png",
+    "qa_hold/L2-119_v2.png"
+  ],
+  "distinct_ids_with_attempts_including_holds": 107,
+  "ids_without_candidates": 93,
+  "source_work": "None. C15 and recording HOLD unchanged; no literal meeting/gesture/authority claim newly verified.",
+  "references_viewed": [
+    "19_batches/LOTR002/batch_20/L2-117_v1.png",
+    "19_batches/LOTR002/batch_20/L2-123_v1.png",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH013_SCENE123_SAURON_BOWS_TO_KING.jpg"
+  ],
+  "visual_findings": "118v1 bald clean-shaven counselor wrong design; v2 restores long hair/beard and removes central support post but profiles/exact layout still unapproved. 119v1 oversized exposed face requires named-design/likeness hold; wider v2 adds arched fireplace/palatial architecture and young king -> reject, retain v1 only as held attempt. 124 two original adult male attendants visible expressive faces, no canonical identity. 125 king one pace ahead, no touching, old age retained, exact sequence/props unknown.",
+  "validation": "Six native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crops/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_21/L2-118_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2291167,
+      "sha256": "325137da3bd71aa6935f9be2ea26a973f18c12d04247544108049adf99ecd680"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_21/L2-119_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2477922,
+      "sha256": "6c481f227972e56e5f51ecfb1ec7b4de22259a82b5b1861daf744ff3eae8b6ef"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_21/L2-124_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2250989,
+      "sha256": "2f578858aca85116e916f0f992c2569c26c75236c29e01e0bb9164217a8fabd4"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_21/L2-125_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2610232,
+      "sha256": "c0e6b50c2592ffd9aa7bb58de5156a9af0751827d12533d279ec39f2ecf1e241"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_21/qa_hold/L2-118_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2325231,
+      "sha256": "f3fbbe6a342e2bf34efc2f9f9b3db81b3d7ed96ab4fad6a2e367c450a929c2be"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_21/qa_hold/L2-119_v2.png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.776833,
+      "bytes": 3140479,
+      "sha256": "9ff9614c4c34249312aa2461ba380193eb73a631c482dd9070220c50f41db58c"
+    }
+  ]
+}
