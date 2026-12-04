@@ -1,0 +1,91 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; preliminary Moria protective-stand/escape inserts, no Balrog design lock.",
+  "image_tool_calls": 8,
+  "successful_calls": 8,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-086",
+    "L2-087",
+    "L2-088",
+    "L2-090"
+  ],
+  "current_design_review": [
+    "L2-087_v2",
+    "L2-088_v2",
+    "L2-090_v1"
+  ],
+  "blocking_hold": [
+    "L2-086_v3"
+  ],
+  "superseded_attempts": 4,
+  "distinct_ids_with_attempts_including_holds": 81,
+  "ids_without_candidates": 119,
+  "source_work": "None; C10 primary check open. No source/VO/likeness/continuity upgrade.",
+  "references_viewed": [
+    "batch_14/L2-081_v2.png",
+    "batch_14/L2-085_v3.png"
+  ],
+  "reference_ancestry": "Batch-14 images derive lighting/material/depth reference from actual LOTR001 forge artwork; this round uses viewed batch-14 files directly, not a new LOTR001 comparison.",
+  "visual_findings": "087 correction removes extra traveler; 088 correction replaces stub grip with continuous shaft and sleeve. 086 remains blocking-held: several companions appear to face left, despite direction repair attempts. 090 route-only insert not proof of a canonical empty moment.",
+  "validation": "Eight native PNGs visually inspected and CRC/dimensions/SHA256 validated; no crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_15/L2-086_v3.png",
+      "width": 1365,
+      "height": 768,
+      "bytes": 1826784,
+      "sha256": "85d308c3dbacc3dfe334f435ff2acc67dc14bd454ad91becf42370b5aade1bec"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_15/L2-087_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1918089,
+      "sha256": "a1736c89bf133725adc7ae0e164346eb2804ec52e3b922a82df16e3d121157b5"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_15/L2-088_v2.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2371129,
+      "sha256": "641ee087f5aa9f38d2d2e83c6eba282a0925f227a13164dc40bfd4d42f3ab3b3"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_15/L2-090_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2082431,
+      "sha256": "4135aab5d693cda8679791ba85f5e6c5a77cf9d09d3fde494c3e3bfa11bfdac7"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_15/qa_hold/L2-086_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1734895,
+      "sha256": "68900a74853477da77eda78935cd8d22e61e9af55f42ccd7ffe7801688b1dacd"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_15/qa_hold/L2-086_v2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2689627,
+      "sha256": "d1ecb096f644c713d8c99a96cf1740983192b41ef4c76d0021b936f244446b7d"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_15/qa_hold/L2-087_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1940303,
+      "sha256": "ca462650b4b38ecbbd6b0f21a853886ccd53abe357911e739ecbbd4d3d71b3fa"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_15/qa_hold/L2-088_v1.png",
+      "width": 1376,
+      "height": 768,
+      "bytes": 2401908,
+      "sha256": "a28e10384d99999556c15e88335f5684bd6990f83b9e1f57f62971040cbba88a"
+    }
+  ]
+}
