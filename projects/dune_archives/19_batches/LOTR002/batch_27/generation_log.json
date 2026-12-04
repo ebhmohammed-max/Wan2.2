@@ -1,0 +1,84 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-11-23",
+  "authorization": "Owner go on; interrupted gate sequence development, no invented duel result.",
+  "image_tool_calls": 6,
+  "successful_calls": 6,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-161",
+    "L2-163",
+    "L2-164",
+    "L2-165"
+  ],
+  "current_studies": {
+    "L2-161": "L2-161_v1.png",
+    "L2-163": "L2-163_v2.png",
+    "L2-164": "L2-164_v2.png",
+    "L2-165": "L2-165_v1.png"
+  },
+  "superseded": [
+    "qa_hold/L2-163_v1.png",
+    "qa_hold/L2-164_v1.png"
+  ],
+  "distinct_ids_with_attempts_including_holds": 131,
+  "ids_without_candidates": 69,
+  "references_viewed": [
+    "19_batches/LOTR002/style_reset_01/L2-156_v1.png",
+    "19_batches/LOTR001/stills_jpg/LOTR001_BATCH013_SCENE123_SAURON_BOWS_TO_KING.jpg"
+  ],
+  "reference_use": "Prior156 viewed/supplied161/163 provisional gate material/context, not new original-design clearance; actual LOTR001123 viewed/supplied164/165 scale/material/light only excluding armored monarch/kneeling/coast/ships. Corrections use predecessors.",
+  "visual_findings": "161 remains nearly same frontal axis as156, low metal crosspieces still obstruct center; passability/design/duplication held.163v1 floating halo removedv2; crown/hood omission unresolved source-specific design, figure about30% not12%.164v1 similar faces ->v2 distinct ages/faces, reaction still invented and overlaps151/155.165 far riders/low dawn but terrain evokes real volcanic plateau, style/geography/formation/army size/route/simultaneous sightline held.",
+  "source_work": "Local verification C20 check scope read. C20 interrupted mounted gate confrontation/horns previously checked in ReturnV.4; no new external research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Six native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_27/L2-161_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2336433,
+      "sha256": "8631625ad9afa6a7ff33d2058e12a04a7ea4fa070a7933db76eaf2fbaa0b950e"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_27/L2-163_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2255495,
+      "sha256": "85f13d8f255a6cedf96eaf24a83cf775e7aade008b18d95671fe6367e584698d"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_27/L2-164_v2.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2172935,
+      "sha256": "9be8529ad056c8ee6fa7e95f55c838e4cc0d8c19c3fc9c712f01065f42a6f9b7"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_27/L2-165_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2415680,
+      "sha256": "e3fe39577f0f54a5df0626e771c092ca9a209a5256df8a5749a342f8e56363d0"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_27/qa_hold/L2-163_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2288605,
+      "sha256": "9100ef218d0c6eba5fc2a0f6246c07f863852422e64a4ecf9d359dd9abaa6773"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_27/qa_hold/L2-164_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2234824,
+      "sha256": "8d1ece38efc131a08f83fa1c0ff774e1d92d0e0467b7f18a148c64527f2284c3"
+    }
+  ]
+}
