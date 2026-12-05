@@ -17,7 +17,6 @@
     "L2-091": "L2-091_v1.png",
     "L2-094": "L2-094_v2.png",
     "L2-095": "L2-095_v3.png",
-    "L2-098": "L2-098_v2.png",
     "L2-102": "L2-102_v1.png",
     "L2-103": "L2-103_v1.png"
   },
@@ -113,5 +112,9 @@
       "bytes": 2836063,
       "sha256": "5e0e2808bbbba7aa383ef1afcd10828ce42b1eb80b4231a6522cd4a12123d3ca"
     }
-  ]
+  ],
+  "superseded": [
+    "L2-098_v2.png (batch_17, \"small figures moving beyond mountains\") SUPERSEDED: L2-098 was regenerated in batch_37 as \"company pausing (variant)\" (batch_37/L2-098_v1.png), which is now the manifest candidate. batch_17 file retained for history but not a current candidate."
+  ],
+  "superseded_note_batch42_audit": "L2-098 superseded by batch_37 regeneration; batch_17 current_studies corrected during integrity audit."
 }
