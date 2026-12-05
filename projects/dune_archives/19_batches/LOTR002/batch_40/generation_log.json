@@ -1,0 +1,88 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; gap-fill section VI (Denethor and authority / care beyond office).",
+  "image_tool_calls": 5,
+  "successful_calls": 5,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-143",
+    "L2-144",
+    "L2-145",
+    "L2-146",
+    "L2-147"
+  ],
+  "current_studies": {
+    "L2-143": "L2-143_v1.png",
+    "L2-144": "L2-144_v1.png",
+    "L2-145": "L2-145_v1.png",
+    "L2-146": "L2-146_v1.png",
+    "L2-147": "L2-147_v1.png"
+  },
+  "distinct_ids_with_attempts_including_holds": 190,
+  "ids_without_candidates": 10,
+  "absent_ids": [
+    "L2-113",
+    "L2-149",
+    "L2-150",
+    "L2-157",
+    "L2-158",
+    "L2-159",
+    "L2-160",
+    "L2-166",
+    "L2-167",
+    "L2-175"
+  ],
+  "references_viewed": [
+    "batch_38/L2-121_v1.png",
+    "batch_39/L2-134_v1.png",
+    "batch_40/L2-143_v1.png",
+    "batch_40/L2-145_v1.png"
+  ],
+  "reference_use": "Batch38 121 supplied 143 formal-seat geometry; Batch39 134 supplied 144 chamber-floor composition; Batch40 143/145 supplied 145/146/147 stone-chamber and companion composition continuity. No reference grants named-design/source clearance.",
+  "visual_findings": "143 steward-like figure seated below an EMPTY high seat, face hidden.144 grey traveler stands on a plain chamber floor.145 two figures separated by long formal empty space, faces obscure.146 two pairs of hands rest on plain armrests, no rings.147 small companion positioned between two older figures, faces obscure.",
+  "source_work": "C17 BOOK CHECK OPEN (secondary-quotation located); no new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Five native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_40/L2-143_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2118444,
+      "sha256": "1b5cc09f151326a4d1909823a2dcd5a2cb09379b1a88d92bab6c3d77af99c082"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_40/L2-144_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2471529,
+      "sha256": "029008c780a1c2d7b16fb2d732da6d66c95bc438cbf2a598b9f0c68fb7d29f89"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_40/L2-145_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2352511,
+      "sha256": "3e09acff722b5f80b66daabd63e7fa0a679df0e58373e148cdaf852f7fec82f1"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_40/L2-146_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2287152,
+      "sha256": "c8101223caf86936b47bacb068e3f5932e06440788a2f08e8d7c860d49ece81a"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_40/L2-147_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2334700,
+      "sha256": "bee51b4d01a9216547f2ea887f3c79334f368b88e94c8d8b66799960f2ff8644"
+    }
+  ]
+}
