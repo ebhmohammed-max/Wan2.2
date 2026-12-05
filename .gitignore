@@ -32,3 +32,6 @@ assets/batch_*/
 
 # Local rendered hook previews (deliver via viewer, not Git)
 projects/dune_archives/22_edit/GOT004/previews/
+
+# Large rendered deliverables (review artifacts, not source)
+projects/dune_archives/23_deliverables/**/*.mp4
