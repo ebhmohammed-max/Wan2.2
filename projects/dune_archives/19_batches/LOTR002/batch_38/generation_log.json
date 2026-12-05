@@ -1,0 +1,100 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; gap-fill sections III and V.",
+  "image_tool_calls": 9,
+  "successful_calls": 8,
+  "failed_calls": 1,
+  "failed_calls_detail": "121 first attempt failed (source not ready); retried successfully against tower reference.",
+  "new_ids": [
+    "L2-007",
+    "L2-076",
+    "L2-079",
+    "L2-109",
+    "L2-121"
+  ],
+  "current_studies": {
+    "L2-007": "L2-007_v1.png",
+    "L2-076": "L2-076_v1.png",
+    "L2-079": "L2-079_v1.png",
+    "L2-109": "L2-109_v1.png",
+    "L2-121": "L2-121_v1.png"
+  },
+  "distinct_ids_with_attempts_including_holds": 180,
+  "ids_without_candidates": 20,
+  "absent_ids": [
+    "L2-113",
+    "L2-134",
+    "L2-136",
+    "L2-140",
+    "L2-143",
+    "L2-144",
+    "L2-145",
+    "L2-146",
+    "L2-147",
+    "L2-149",
+    "L2-150",
+    "L2-157",
+    "L2-158",
+    "L2-159",
+    "L2-160",
+    "L2-162",
+    "L2-166",
+    "L2-167",
+    "L2-171",
+    "L2-175"
+  ],
+  "references_viewed": [
+    "batch_35/L2-063_v1.png",
+    "LOTR001_BATCH003_SCENE021_RING_MACRO_PALM.jpg",
+    "batch_38/L2-076_v1.png",
+    "batch_38/L2-079_v1.png",
+    "batch_38/L2-109_v1.png"
+  ],
+  "reference_use": "Batch35 tower supplied 007/079/121 stone-hall geometry; Ring macro supplied 076 realism/material only (not ring subject); Batch38 predecessors supplied 109/121 composition continuity. No reference grants named-design/source clearance.",
+  "visual_findings": "007 plain dark staff upright at a stone rail, no breaking/glow.076 distant neutral two-figure frame, no flame/coercion/injury.079 grey traveler returns to attentive listeners.109 companions react from behind a returning traveler.121 frail kingly figure rises with aid, all faces obscure.",
+  "source_work": "C29 primary-checked narrative for 076 (staging unverified); C10/C16/C18/C12/C15 web-corroborated/BOOK CHECK OPEN; no new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Eight successful native PNGs (five current) visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_38/L2-007_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 1884093,
+      "sha256": "8692cb7c055dc4e8020ef42f42a0ef9d763343c2d815bbec220f163ee3fbe115"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_38/L2-076_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2527527,
+      "sha256": "e8e44d2f478f8d00bde019a5467604fa1d00b7fac6ebcc91aeecb8ecc636e03e"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_38/L2-079_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2429884,
+      "sha256": "964a462291c62b982887206ca9874ce500108241b2b09b903c790388bc8369e9"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_38/L2-109_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2431399,
+      "sha256": "69d094908c12b6aee2efb5359f3b5e06a92177fa95f4079c568bf47631f5fc93"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_38/L2-121_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2146922,
+      "sha256": "484690613b5f515ed2bc588505a39fc48f543153f4bb3a4e2416dfa0b12ac356"
+    }
+  ]
+}
