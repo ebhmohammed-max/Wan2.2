@@ -1,0 +1,93 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; gap-fill sections V and VII.",
+  "image_tool_calls": 5,
+  "successful_calls": 5,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-134",
+    "L2-136",
+    "L2-140",
+    "L2-162",
+    "L2-171"
+  ],
+  "current_studies": {
+    "L2-134": "L2-134_v1.png",
+    "L2-136": "L2-136_v1.png",
+    "L2-140": "L2-140_v1.png",
+    "L2-162": "L2-162_v1.png",
+    "L2-171": "L2-171_v1.png"
+  },
+  "distinct_ids_with_attempts_including_holds": 185,
+  "ids_without_candidates": 15,
+  "absent_ids": [
+    "L2-113",
+    "L2-143",
+    "L2-144",
+    "L2-145",
+    "L2-146",
+    "L2-147",
+    "L2-149",
+    "L2-150",
+    "L2-157",
+    "L2-158",
+    "L2-159",
+    "L2-160",
+    "L2-166",
+    "L2-167",
+    "L2-175"
+  ],
+  "references_viewed": [
+    "batch_35/L2-063_v1.png",
+    "batch_38/L2-109_v1.png",
+    "batch_39/L2-134_v1.png",
+    "batch_37/L2-100_v1.png"
+  ],
+  "reference_use": "Batch35 tower supplied 134/136/140 stone-architecture geometry; Batch38 109 supplied 136 hand/gesture composition; Batch39 134 supplied 162 open-entrance composition; Batch37 100 supplied 171 road-travel composition. No reference grants named-design/source/equipment clearance.",
+  "visual_findings": "134 unnamed companions watch a small high figure from below.136 plain hand lifted open toward a distant austere tower, no power claim.140 grey traveler leaves the tower with companions.162 white/grey rider before a wide OPEN entrance, no gate/duel shown.171 unnamed hobbit travelers with a grey-robed guide on a country road.",
+  "source_work": "C16 web-corroborated/BOOK CHECK OPEN; C20 primary-checked interrupted confrontation narrative for 162 (staging/design unverified); C23 web-corroborated/BOOK CHECK OPEN for 171; no new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Five native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_39/L2-134_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2153245,
+      "sha256": "f0da7b42c2f53e4e46c459bb01ebc7628d531c7e641fded2628b8be2f2202a70"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_39/L2-136_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 1855185,
+      "sha256": "b7ffeb30dc450a3860f8183946d71b27e5d8a38737ab9f0cd594d3e7fb6c10f8"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_39/L2-140_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2171068,
+      "sha256": "58080233bf301ee66c9ccfe4b811a73fd5a0682043a1c1fc17bc1c9bd6641412"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_39/L2-162_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2218805,
+      "sha256": "8a5ece4fb39e752dc5a5f4b1e6a64ad8dd09c959da6a584a0423aa30b34e2880"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_39/L2-171_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2727930,
+      "sha256": "47182baa9e1b54ad8fb54d2ac03a1bccdd25e66dbb97b95f15c6704cf147c619"
+    }
+  ]
+}
