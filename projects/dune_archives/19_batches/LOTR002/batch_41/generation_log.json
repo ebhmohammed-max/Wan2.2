@@ -1,0 +1,64 @@
+{
+  "episode": "LOTR002",
+  "date": "2026-12-04",
+  "authorization": "Owner go on; final safe gap IDs (149, 150, 175).",
+  "image_tool_calls": 3,
+  "successful_calls": 3,
+  "failed_calls": 0,
+  "new_ids": [
+    "L2-149",
+    "L2-150",
+    "L2-175"
+  ],
+  "current_studies": {
+    "L2-149": "L2-149_v1.png",
+    "L2-150": "L2-150_v1.png",
+    "L2-175": "L2-175_v1.png"
+  },
+  "distinct_ids_with_attempts_including_holds": 193,
+  "ids_without_candidates": 7,
+  "absent_ids": [
+    "L2-113",
+    "L2-157",
+    "L2-158",
+    "L2-159",
+    "L2-160",
+    "L2-166",
+    "L2-167"
+  ],
+  "note": "7 absent IDs are ALL deliberately restricted (113 reins/harness Shadowfax tack check; 157-160 pyre rescue under open C19; 166-167 debate scene held). No safe gap IDs remain undeveloped.",
+  "references_viewed": [
+    "batch_40/L2-146_v1.png",
+    "batch_37/L2-100_v1.png"
+  ],
+  "reference_use": "Batch40 146 supplied 149/150 stone-chamber/seat geometry; Batch37 100 supplied 175 road-travel composition. No reference grants named-design/source/equipment clearance.",
+  "visual_findings": "149 travel-worn plain staff rests beside a plain dark formal seat, no breaking/glow.150 grey traveler and unnamed companion leave the audience chamber.175 four unnamed small adult hobbits continue together on a country road.",
+  "source_work": "C17 BOOK CHECK OPEN for 149/150; C23 web-corroborated/BOOK CHECK OPEN for 175; no new primary research. C18partial/C19open unchanged, recordingHOLD.",
+  "validation": "Three native PNGs visually inspected and CRC/dimensions/aspect/SHA256 validated. No crop/upscale/code drawing.",
+  "assets": [
+    {
+      "file": "19_batches/LOTR002/batch_41/L2-149_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2335213,
+      "sha256": "cc51fe2b6db46b801bc7e3326d08376635a3f2b5702300d032cb7f601bb39ed8"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_41/L2-150_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2389427,
+      "sha256": "1accecffd609e45a8ee54127adc8e035e692f4600bc3d08bf46034ed58e457ef"
+    },
+    {
+      "file": "19_batches/LOTR002/batch_41/L2-175_v1.png",
+      "width": 1376,
+      "height": 768,
+      "aspect_ratio": 1.791667,
+      "bytes": 2716113,
+      "sha256": "a360a580bfca1d7d20922acd0f1358274dc7b925ad99daf8ce894f8d4841a0a1"
+    }
+  ]
+}
