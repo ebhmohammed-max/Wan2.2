@@ -20,7 +20,7 @@ import captions_v2 as CAP
 from concurrent.futures import ProcessPoolExecutor
 
 ROOT = pathlib.Path('/home/user/Wan2.2/projects/dune_archives')
-TL = json.load(open(ROOT / '22_edit/LOTR002/LOTR002_v2_timeline.json'))
+TL = json.load(open(ROOT / '22_edit/LOTR002/LOTR002_v3_timeline.json'))
 # map timeline shot index -> source image path (same order as shots.json)
 SHOTS_JSON = json.load(open('/tmp/lotr002_shots.json'))
 IMAGES = [s['image'] for s in SHOTS_JSON]
