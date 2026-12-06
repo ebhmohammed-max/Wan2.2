@@ -1,0 +1,121 @@
+{
+ "episode": "LOTR002",
+ "timeline": "v2 cinematic cut, voice-20 VO, programme 1002.597 s",
+ "bed_lufs": -23.0,
+ "notes": "Original synthesized cinematic bed (numpy). No licensed tracks; fully copyright-clean. Side-chain ducked 10 dB under VO, loudnorm -14 LUFS / -1 dBTP.",
+ "cues": [
+  {
+   "cue": "M1",
+   "name": "Section H",
+   "track": "SYNTH_BED",
+   "start": 0.0,
+   "end": 37.9,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "gain_db": 0,
+   "hp": 40
+  },
+  {
+   "cue": "M2",
+   "name": "Section I",
+   "track": "SYNTH_BED",
+   "start": 37.9,
+   "end": 152.6,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "gain_db": 0,
+   "hp": 40
+  },
+  {
+   "cue": "M3",
+   "name": "Section II",
+   "track": "SYNTH_BED",
+   "start": 152.6,
+   "end": 273.0,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "gain_db": 0,
+   "hp": 40
+  },
+  {
+   "cue": "M4",
+   "name": "Section III",
+   "track": "SYNTH_BED",
+   "start": 273.0,
+   "end": 401.1,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "gain_db": 0,
+   "hp": 40
+  },
+  {
+   "cue": "M5",
+   "name": "Section IV",
+   "track": "SYNTH_BED",
+   "start": 401.1,
+   "end": 506.3,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "gain_db": 0,
+   "hp": 40
+  },
+  {
+   "cue": "M6",
+   "name": "Section V",
+   "track": "SYNTH_BED",
+   "start": 506.3,
+   "end": 659.98,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "gain_db": 0,
+   "hp": 40
+  },
+  {
+   "cue": "M7",
+   "name": "Section VI",
+   "track": "SYNTH_BED",
+   "start": 659.98,
+   "end": 822.9,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "gain_db": 0,
+   "hp": 40
+  },
+  {
+   "cue": "M8",
+   "name": "Section VII",
+   "track": "SYNTH_BED",
+   "start": 822.9,
+   "end": 1002.6,
+   "offset": 0.0,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "gain_db": 0,
+   "hp": 40
+  }
+ ],
+ "sfx": [
+  {
+   "type": "wind",
+   "start": 0.0,
+   "end": 37.9,
+   "level_db": -34,
+   "note": "opening atmospheric wind under the hook"
+  },
+  {
+   "type": "boom",
+   "start": 37.9,
+   "end": 39.5,
+   "level_db": -18,
+   "note": "section accent at \"A Mission, Not a Throne"
+  }
+ ],
+ "silences": []
+}
