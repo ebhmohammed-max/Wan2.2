@@ -340,8 +340,8 @@ def synth_bed(N):
     # subtle room air (very low level, not noise-dominant)
     air = rng.standard_normal(N).astype(np.float32)
     air = movavg(air, 9601)
-    bed[:, 0] += air * 0.012
-    bed[:, 1] += air * 0.012
+    bed[:, 0] += air * 0.004
+    bed[:, 1] += air * 0.004
 
     # overall fade in/out
     bed[:int(2.5 * SR)] *= np.linspace(0, 1, int(2.5 * SR))[:, None]
@@ -382,6 +382,13 @@ def decode_vo(path):
     return np.frombuffer(r.stdout, np.float32).copy()
 
 
+def decode_stereo(path):
+    r = subprocess.run([FF, '-v', 'error', '-i', path, '-ac', '2', '-ar', str(SR),
+                        '-f', 'f32le', '-'], capture_output=True)
+    a = np.frombuffer(r.stdout, np.float32)
+    return a.reshape(-1, 2).copy()
+
+
 def main():
     out_wav = pathlib.Path('/tmp/lotr002_music_bed_v3.wav')
     out_mix = pathlib.Path('/tmp/lotr002_v3_mix.wav')
@@ -390,20 +397,32 @@ def main():
     bed = synth_bed(int(round(DUR * SR)))
     print(f'  bed shape {bed.shape}, lufs {lufs(bed):.1f}')
 
+    N = bed.shape[0]
     subprocess.run([FF, '-y', '-v', 'error', '-f', 'f32le', '-ac', '2', '-ar', str(SR),
                     '-i', '-', '-c:a', 'pcm_s16le', str(out_wav)], input=bed.tobytes(), check=True)
 
-    print('mixing VO + ducked score...')
+    # HIGH-PASS the bed at 40 Hz (4-pole) to remove sub-bass rumble and the
+    # low air-noise floor — the source of the "weird sound" in v3.
+    bed_hp = pathlib.Path('/tmp/lotr002_bed_hp.wav')
+    subprocess.run([FF, '-y', '-v', 'error', '-i', str(out_wav),
+                    '-af', 'highpass=f=40,highpass=f=40', '-ar', str(SR),
+                    '-c:a', 'pcm_s16le', str(bed_hp)], check=True)
+    bed = decode_stereo(str(bed_hp))
+    if len(bed) < N:
+        bed = np.pad(bed, ((0, N - len(bed)), (0, 0)))
+    elif len(bed) > N:
+        bed = bed[:N]
+
+    print('mixing VO + ducked score (high-passed bed, gentle 5 dB duck)...')
     vo = decode_vo('/tmp/lotr002_vo_master.mp3')
-    N = len(bed)
     vo = np.pad(vo, (0, max(0, N - len(vo))))[:N]
     vo_peak = np.abs(vo).max() + 1e-9
     vo = vo / vo_peak * 0.85
     bed_peak = np.abs(bed).max() + 1e-9
     bed = bed / bed_peak * 0.5
 
-    env = envelope(vo)
-    duck = 10 ** (-env * 10 / 20)
+    env = envelope(vo, attack=0.03, release=0.8)
+    duck = 10 ** (-env * 5 / 20)
     bed_ducked = bed * duck[:, None]
 
     mix = vo[:, None] + bed_ducked
@@ -417,7 +436,8 @@ def main():
                        capture_output=True, text=True)
     js = json.loads(p.stderr[p.stderr.rindex('{'):p.stderr.rindex('}') + 1])
     af = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:"
-          f"measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true")
+          f"measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,"
+          f"alimiter=limit=0.95:level=false")
     subprocess.run([FF, '-y', '-v', 'error', '-i', str(raw), '-af', af, '-ar', str(SR),
                     '-c:a', 'pcm_s16le', str(out_mix)], check=True)
     print(f'  mix loudnorm: in {js["input_i"]} LUFS -> -14 LUFS, wrote {out_mix}')
@@ -436,7 +456,7 @@ def main():
         episode='LOTR002',
         timeline=f'v3 cinematic score, voice-20 VO, programme {DUR} s',
         bed_lufs=-23.0,
-        notes='Original synthesized orchestral-style score (numpy). One distinct, scene-matched cue per section (key/chord progression/melody/bass/arp). No licensed tracks; fully copyright-clean. Side-chain ducked 10 dB under VO, loudnorm -14 LUFS / -1 dBTP.',
+        notes='Original synthesized orchestral-style score (numpy). One distinct, scene-matched cue per section (key/chord progression/melody/bass/arp). No licensed tracks; fully copyright-clean. Bed high-passed at 40 Hz (4-pole) to remove sub-bass rumble; side-chain ducked 5 dB under VO with smooth release; limited + loudnorm -14 LUFS / -1 dBTP.',
         cues=cues,
         sfx=[dict(type='room_air', start=0.0, end=DUR, level_db=-48, note='subtle room tone under the score'),
              dict(type='kick', start=SECS['IV']['start'], end=SECS['IV']['start'] + 1.0, level_db=-22,

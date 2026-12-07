@@ -2,7 +2,7 @@
  "episode": "LOTR002",
  "timeline": "v3 cinematic score, voice-20 VO, programme 1002.597 s",
  "bed_lufs": -23.0,
- "notes": "Original synthesized orchestral-style score (numpy). One distinct, scene-matched cue per section (key/chord progression/melody/bass/arp). No licensed tracks; fully copyright-clean. Side-chain ducked 10 dB under VO, loudnorm -14 LUFS / -1 dBTP.",
+ "notes": "Original synthesized orchestral-style score (numpy). One distinct, scene-matched cue per section (key/chord progression/melody/bass/arp). No licensed tracks; fully copyright-clean. Bed high-passed at 40 Hz (4-pole) to remove sub-bass rumble; side-chain ducked 5 dB under VO with smooth release; limited + loudnorm -14 LUFS / -1 dBTP.",
  "cues": [
   {
    "cue": "M1",
