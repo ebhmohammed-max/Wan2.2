@@ -267,17 +267,19 @@ def synth_section(design, a, b, stereo=True):
         if t_me >= dur:
             break
 
-    # ---- BASS: root note per chord, low octave ----
+    # ---- BASS: root note per chord, one octave up from the muddy octave-1
+    # register (40-60 Hz pure sine dominated the intro with a boomy rumble).
+    # Octave-2 (82-124 Hz) is the clear, audible bass register. ----
     t_ba = 0.0
     for note, db in bass:
         d = db * beat
         if note is not None and d > 0:
-            f = ntf(note)
+            f = ntf(note) * 2
             sig = note_sig(f, d, wave='sine', vib=0.0, vib_rate=5.0, bright=0.1)
             i0 = int(t_ba * SR); i1 = int((t_ba + d) * SR)
             seg = sig[:i1 - i0] if len(sig) >= i1 - i0 else np.pad(sig, (0, i1 - i0 - len(sig)))
-            out[i0:i1, 0] += seg * 0.7
-            out[i0:i1, 1] += seg * 0.7
+            out[i0:i1, 0] += seg * 0.6
+            out[i0:i1, 1] += seg * 0.6
         t_ba += d
         if t_ba >= dur:
             break
