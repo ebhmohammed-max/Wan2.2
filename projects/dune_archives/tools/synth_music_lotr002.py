@@ -129,14 +129,16 @@ def pad_chord(freqs, dur, bright=0.3):
 #   (note_or_None, dur_beats) played at the section tempo.
 # ---------------------------------------------------------------------------
 SECTION_SCORE = {
-    # H — the refusal: ominous, weighty, sparse. A minor.
+    # H — the refusal: a clean, melodic NEW intro (replaces the old intro whose
+    # octave-1 sine bass produced the boomy rumble at the start). Pad and melody
+    # sit in clear upper registers; bass is in the clear octave-2 range with no
+    # overlap against the pad, so there is no low-end buildup or resonance.
     'H': dict(
-        name='The Refusal', key='A minor', bpm=58, wave='tri', bright=0.35, density=0.4,
-        chords=[['A2','C4','E4','A4'], ['G2','B3','D4','G4'],
-                ['F2','A3','C4','F4'], ['E2','G#3','B3','E4']],
-        melody=[('E4',4),(None,2),('C4',4),(None,2),('A4',4),(None,2),('E4',4),(None,2)],
-        bass=[('A1',4),('G1',4),('F1',4),('E1',4)],
-        arp=[('A2',1),('E3',1),('A3',1),('C4',1),('E4',1),('A4',1)],
+        name='The Refusal', key='A minor', bpm=66, wave='tri', bright=0.5, density=0.5,
+        chords=[['A3','C4','E4'], ['G3','B3','D4'], ['F3','A3','C4'], ['E3','G#3','B3']],
+        melody=[('A4',2),('C5',2),('E5',2),('A5',2),('G5',2),('E5',2),('C5',2),('A4',4)],
+        bass=[('A1',4),('G1',4),('F1',4),('E1',4),('A1',4),('G1',4),('F1',4),('E1',4)],
+        arp=[('A3',0.5),('C4',0.5),('E4',0.5),('A3',0.5)],
     ),
     # I — the mission: purposeful, building hope. D minor.
     'I': dict(
