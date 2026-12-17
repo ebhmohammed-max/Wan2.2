@@ -31,5 +31,60 @@ projects/ancient_world_of_ice_and_fire/assets/
 # EP001 generated batch PNGs (repo-root copy) — archived on Google Drive, never committed
 assets/batch_*/
 
+# Local rendered hook previews (deliver via viewer, not Git)
+projects/dune_archives/22_edit/GOT004/previews/
+
+# Large rendered deliverables (review artifacts, not source)
+projects/dune_archives/23_deliverables/**/*.mp4
+
 # GOT004 — generated deliverable video lives on Google Drive, not in git
 projects/dune_archives/22_edit/GOT004/deliverables/*.mp4
+
+# Generated 65mm batch PNGs (archived on Google Drive "19_IMAGE_GENERATION_BATCHES")
+projects/dune_archives/19_batches/GOT002/**/*.png
+projects/dune_archives/19_batches/GOT004/**/*.png
+projects/dune_archives/19_batches/LOTR002/**/*.png
+
+# Generated audio mixes (review artifacts, archived on Drive)
+projects/dune_archives/22_edit/**/*.m4a
+
+# Generated QC sheets, stills, maps, batch PNGs — archived on Drive, not in git
+projects/dune_archives/19_batches/*/stills_jpg/
+projects/dune_archives/19_batches/*/maps/
+projects/dune_archives/19_batches/*/maps_base/
+projects/dune_archives/19_batches/*/maps_qc/
+projects/dune_archives/19_batches/GOT003/*.jpg
+
+# Generated atlas/cappadocia style tests, keyframes, previz
+projects/atlas_understory/style_tests/
+projects/cappadocia_underground_city/
+
+# Example media (large reference binaries)
+examples/*.mp4
+examples/*.wav
+examples/*.png
+
+# Generated sigil images
+projects/dune_archives/19_batches/GOT004/sigils/
+
+# Voiceover preview mp3 (generated)
+projects/dune_archives/20_voiceover/**/*PREVIEW*.mp3
+
+# Generated creature images
+projects/dune_archives/19_batches/GOT004/hook_creatures/**/*.png
+
+# QC sheet images
+projects/dune_archives/**/*qc_sheet*.jpg
+projects/dune_archives/**/*_gfx_qc_sheet.jpg
+
+# Large voiceover mp3s (preview/raw, archived on Drive)
+projects/dune_archives/20_voiceover/**/*.mp3
+
+# All QC sheet JPGs (generated review artifacts)
+projects/dune_archives/19_batches/**/*qc_sheet*.jpg
+
+# Map base images (generated)
+projects/dune_archives/19_batches/**/maps_base/*.jpg
+
+# Map QC contact sheet JPGs
+projects/dune_archives/19_batches/**/maps_qc/*.jpg
