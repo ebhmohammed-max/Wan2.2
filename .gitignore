@@ -88,3 +88,8 @@ projects/dune_archives/19_batches/**/maps_base/*.jpg
 
 # Map QC contact sheet JPGs
 projects/dune_archives/19_batches/**/maps_qc/*.jpg
+
+# AU-001 The Fleet That Fed Rome — generated deliverable video lives on Drive
+projects/atlas_understory/22_edit/AU-001_The_Fleet_That_Fed_Rome/deliverables/*.mp4
+projects/atlas_understory/22_edit/AU-001_The_Fleet_That_Fed_Rome/out/
+projects/atlas_understory/22_edit/AU-001_The_Fleet_That_Fed_Rome/plates/

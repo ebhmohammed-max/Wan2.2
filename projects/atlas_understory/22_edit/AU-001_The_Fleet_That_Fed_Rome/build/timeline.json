@@ -1,0 +1,59 @@
+{
+  "hook_audio": {
+    "file": "hook_A_grave_winter_sea.mp3",
+    "duration": 16.0,
+    "start": 0.0
+  },
+  "total_duration": 85.68,
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "vo_01.wav",
+      "start": 0.0,
+      "end": 16.56,
+      "duration": 16.56
+    },
+    {
+      "chunk": 2,
+      "file": "vo_02.wav",
+      "start": 17.16,
+      "end": 28.32,
+      "duration": 11.16
+    },
+    {
+      "chunk": 3,
+      "file": "vo_03.wav",
+      "start": 28.92,
+      "end": 41.88,
+      "duration": 12.96
+    },
+    {
+      "chunk": 4,
+      "file": "vo_04.wav",
+      "start": 42.48,
+      "end": 51.4,
+      "duration": 8.92
+    },
+    {
+      "chunk": 5,
+      "file": "vo_05.wav",
+      "start": 52.0,
+      "end": 64.72,
+      "duration": 12.72
+    },
+    {
+      "chunk": 6,
+      "file": "vo_06.wav",
+      "start": 65.32,
+      "end": 76.4,
+      "duration": 11.08
+    },
+    {
+      "chunk": 7,
+      "file": "vo_07.wav",
+      "start": 77.0,
+      "end": 85.68,
+      "duration": 8.68
+    }
+  ]
+}

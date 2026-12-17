@@ -1,0 +1,79 @@
+{
+  "episode": "AU-001 The Fleet That Fed Rome",
+  "series": "Atlas Understory",
+  "style": "canopy black-green / brass / parchment",
+  "plates_dir": "/home/user/Wan2.2/projects/atlas_understory/22_edit/AU-001_The_Fleet_That_Fed_Rome/build/../plates",
+  "beats": [
+    {
+      "i": 1,
+      "plate": "plate_01_winter_sea.jpg",
+      "kb": "zoomin",
+      "reveal": "title_slam",
+      "title": "THE FLEET THAT FED ROME",
+      "sub": "A.D. 51  \u00b7  FIFTEEN DAYS OF GRAIN",
+      "dur": 16.56
+    },
+    {
+      "i": 2,
+      "plate": "plate_02_granary_vault.jpg",
+      "kb": "zoomin_l",
+      "reveal": "word_reveal",
+      "title": "FIFTEEN DAYS",
+      "sub": "OF BREAD IN THE VAULT",
+      "dur": 11.16
+    },
+    {
+      "i": 3,
+      "plate": "plate_03_rome_aerial.jpg",
+      "kb": "zoomout",
+      "reveal": "fadeup",
+      "title": "A MILLION PEOPLE",
+      "sub": "ZERO FARMS  \u00b7  EVERY LOAF BY SEA",
+      "dur": 12.96
+    },
+    {
+      "i": 4,
+      "plate": "plate_04_storm_ships.jpg",
+      "kb": "pan_r",
+      "reveal": "lowerthird",
+      "title": "THE SEA ROAD",
+      "sub": "BREAK IT AND THE CITY STARVES",
+      "dur": 8.92
+    },
+    {
+      "i": 5,
+      "plate": "plate_05_voyage_math.jpg",
+      "kb": "zoomin",
+      "reveal": "word_reveal",
+      "title": "FIVE SHIPS",
+      "sub": "EVERY SINGLE NAVIGABLE DAY",
+      "dur": 12.72
+    },
+    {
+      "i": 6,
+      "plate": "plate_06_harbor_dock.jpg",
+      "kb": "zoomin_r",
+      "reveal": "fadeup",
+      "title": "MERCHANTS CARRIED THE RISK",
+      "sub": "THE STATE CARRIED THE FEAR",
+      "dur": 11.08
+    },
+    {
+      "i": 7,
+      "plate": "plate_07_line_broken.jpg",
+      "kb": "zoomout",
+      "reveal": "title_slam",
+      "title": "WHEN THE LINE BROKE",
+      "sub": "THE CITY BROKE WITH IT",
+      "dur": 8.68
+    }
+  ],
+  "boundaries": {
+    "1": "dipblack",
+    "2": "fadein",
+    "3": "hardcut",
+    "4": "fadethrough",
+    "5": "dipblack",
+    "6": "fadein"
+  }
+}
