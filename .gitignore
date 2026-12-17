@@ -6,6 +6,7 @@ new_checkpoint*
 batch_test*
 nohup*
 .venv/
+.venv-lotr002/
 
 # local reference material (third-party PDFs) — never committed
 google_drive/
@@ -29,3 +30,6 @@ projects/ancient_world_of_ice_and_fire/assets/
 
 # EP001 generated batch PNGs (repo-root copy) — archived on Google Drive, never committed
 assets/batch_*/
+
+# GOT004 — generated deliverable video lives on Google Drive, not in git
+projects/dune_archives/22_edit/GOT004/deliverables/*.mp4

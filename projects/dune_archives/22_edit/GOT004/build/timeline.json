@@ -1,0 +1,69 @@
+{
+  "total_duration": 171.07999999999998,
+  "gap_s": 0.6,
+  "chunks": [
+    {
+      "i": 1,
+      "file": "/tmp/got004_hook/vo_01.wav",
+      "start": 0.0,
+      "end": 19.92
+    },
+    {
+      "i": 2,
+      "file": "/tmp/got004_hook/vo_02.wav",
+      "start": 20.52,
+      "end": 40.44
+    },
+    {
+      "i": 3,
+      "file": "/tmp/got004_hook/vo_03.wav",
+      "start": 41.04,
+      "end": 55.36
+    },
+    {
+      "i": 4,
+      "file": "/tmp/got004_hook/vo_04.wav",
+      "start": 55.96,
+      "end": 68.68
+    },
+    {
+      "i": 5,
+      "file": "/tmp/got004_hook/vo_05.wav",
+      "start": 69.28,
+      "end": 84.28
+    },
+    {
+      "i": 6,
+      "file": "/tmp/got004_hook/vo_06.wav",
+      "start": 84.88,
+      "end": 103.08
+    },
+    {
+      "i": 7,
+      "file": "/tmp/got004_hook/vo_07.wav",
+      "start": 103.68,
+      "end": 117.16
+    },
+    {
+      "i": 8,
+      "file": "/tmp/got004_hook/vo_08.wav",
+      "start": 117.76,
+      "end": 137.2
+    },
+    {
+      "i": 9,
+      "file": "/tmp/got004_hook/vo_09.wav",
+      "start": 137.8,
+      "end": 152.16
+    },
+    {
+      "i": 10,
+      "file": "/tmp/got004_hook/vo_10.wav",
+      "start": 152.76,
+      "end": 171.08
+    }
+  ],
+  "hook_bed": "/tmp/got004_hook/hookbed.wav",
+  "narration": "/tmp/got004_hook/narration.wav",
+  "mix": "/tmp/got004_hook/mix.wav"
+}

@@ -1,0 +1,125 @@
+{
+  "beats": [
+    {
+      "i": 1,
+      "start": 0.0,
+      "end": 19.92,
+      "dur": 19.92,
+      "plate": "north_vista.jpg",
+      "title": "THE OTHERS",
+      "sub": "Beyond the Wall, in the dark of the far north",
+      "kb": "zoomin",
+      "reveal": "title_slam",
+      "tr": "dipblack"
+    },
+    {
+      "i": 2,
+      "start": 20.52,
+      "end": 40.44,
+      "dur": 19.92,
+      "plate": "frozen_wastes.jpg",
+      "title": "THE COLD",
+      "sub": "It creeps south while the world sleeps",
+      "kb": "zoomin_l",
+      "reveal": "word_reveal",
+      "tr": "xfade"
+    },
+    {
+      "i": 3,
+      "start": 41.04,
+      "end": 55.36,
+      "dur": 14.32,
+      "plate": "the_wall.jpg",
+      "title": "BUT THE ICE",
+      "sub": "Was never just ice",
+      "kb": "zoomout",
+      "reveal": "lowerthird",
+      "tr": "wipe_l"
+    },
+    {
+      "i": 4,
+      "start": 55.96,
+      "end": 68.68,
+      "dur": 12.72,
+      "plate": "cold_dawn.jpg",
+      "title": "WHAT COMES",
+      "sub": "Crosses snow that no living foot has crossed",
+      "kb": "pan_l",
+      "reveal": "fadeup",
+      "tr": "xfade"
+    },
+    {
+      "i": 5,
+      "start": 69.28,
+      "end": 84.28,
+      "dur": 15.0,
+      "plate": "night_sky.jpg",
+      "title": "NO FIRE",
+      "sub": "No blade, no wall holds it back",
+      "kb": "zoomin",
+      "reveal": "word_reveal",
+      "tr": "dipblack"
+    },
+    {
+      "i": 6,
+      "start": 84.88,
+      "end": 103.08,
+      "dur": 18.2,
+      "plate": "dark_mist.jpg",
+      "title": "WE FOLLOW",
+      "sub": "The track of the cold, back to where it began",
+      "kb": "zoomin_r",
+      "reveal": "fadeup",
+      "tr": "xfade"
+    },
+    {
+      "i": 7,
+      "start": 103.68,
+      "end": 117.16,
+      "dur": 13.48,
+      "plate": "ice_detail.jpg",
+      "title": "THE TRACK",
+      "sub": "A trail the living were never meant to see",
+      "kb": "pan_r",
+      "reveal": "lowerthird",
+      "tr": "wipe_r"
+    },
+    {
+      "i": 8,
+      "start": 117.76,
+      "end": 137.2,
+      "dur": 19.44,
+      "plate": "frozen_wastes.jpg",
+      "title": "THEN THE SNOW",
+      "sub": "Stopped falling. And the silence began",
+      "kb": "zoomout",
+      "reveal": "word_reveal",
+      "tr": "dipblack"
+    },
+    {
+      "i": 9,
+      "start": 137.8,
+      "end": 152.16,
+      "dur": 14.36,
+      "plate": "the_wall.jpg",
+      "title": "THE WALL WILL STAND",
+      "sub": "Only if we learn why it was ever built",
+      "kb": "pan_l",
+      "reveal": "fadeup",
+      "tr": "xfade"
+    },
+    {
+      "i": 10,
+      "start": 152.76,
+      "end": 171.08,
+      "dur": 18.32,
+      "plate": "north_vista.jpg",
+      "title": "THE OTHERS ARE COMING",
+      "sub": "The full story \u2014 next",
+      "kb": "zoomin",
+      "reveal": "title_slam",
+      "tr": "dipblack"
+    }
+  ],
+  "total_duration": 171.07999999999998
+}
