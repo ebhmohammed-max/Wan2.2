@@ -1,0 +1,493 @@
+{
+  "episode": "AU-001 The Fleet That Fed Rome",
+  "series": "Atlas Understory",
+  "style": "canopy black-green / brass / parchment",
+  "plates_dir": "/home/user/Wan2.2/projects/atlas_understory/22_edit/AU-001_The_Fleet_That_Fed_Rome/build/../ep_plates",
+  "beats": [
+    {
+      "i": 1,
+      "type": "chapter",
+      "title": "CHAPTER ONE",
+      "sub": "THE CITY THAT ATE BY SEA",
+      "dur": 4.0
+    },
+    {
+      "i": 2,
+      "type": "vo",
+      "seg": "vo_c01_b01",
+      "plate": "plate_c01_rome_dawn.jpg",
+      "kb": "zoomin",
+      "reveal": "word_reveal",
+      "title": "A.D. 51",
+      "sub": "ROME HAD FIFTEEN DAYS OF GRAIN LEFT",
+      "dur": null
+    },
+    {
+      "i": 3,
+      "type": "vo",
+      "seg": "vo_c01_b02",
+      "plate": "plate_c01_grain_ships_sea.jpg",
+      "kb": "zoomin_l",
+      "reveal": "fadeup",
+      "title": "A MILLION MOUTHS",
+      "sub": "ZERO FARMS  \u00b7  EVERY LOAF BY SEA",
+      "dur": null
+    },
+    {
+      "i": 4,
+      "type": "vo",
+      "seg": "vo_c01_b03",
+      "plate": "plate_c01_tessera_dole.jpg",
+      "kb": "zoomin_r",
+      "reveal": "lowerthird",
+      "title": "THREE PROVINCES",
+      "sub": "EGYPT  \u00b7  AFRICA  \u00b7  SICILY",
+      "dur": null
+    },
+    {
+      "i": 5,
+      "type": "vo",
+      "seg": "vo_c01_b04",
+      "plate": "plate_c01_three_baskets.jpg",
+      "kb": "zoomout",
+      "reveal": "title_slam",
+      "title": "TWO THOUSAND VOYAGES",
+      "sub": "EVERY NAVIGABLE YEAR",
+      "dur": null
+    },
+    {
+      "i": 6,
+      "type": "vo",
+      "seg": "vo_c01_b05",
+      "plate": "plate_c02_corbita_sail.jpg",
+      "kb": "pan_l",
+      "reveal": "word_reveal",
+      "title": "FIVE BIG SHIPS",
+      "sub": "EVERY SINGLE NAVIGABLE DAY",
+      "dur": null
+    },
+    {
+      "i": 7,
+      "type": "vo",
+      "seg": "vo_c01_b06",
+      "plate": "plate_c02_wet_grain.jpg",
+      "kb": "pan_r",
+      "reveal": "fadeup",
+      "title": "FIVE MODII",
+      "sub": "ABOUT A SACK OF FLOUR A MONTH",
+      "dur": null
+    },
+    {
+      "i": 8,
+      "type": "vo",
+      "seg": "vo_c01_b07",
+      "plate": "plate_c02_isis_arrival.jpg",
+      "kb": "zoomin",
+      "reveal": "lowerthird",
+      "title": "THE DOLE",
+      "sub": "A CONTRACT, NOT A GIFT",
+      "dur": null
+    },
+    {
+      "i": 9,
+      "type": "vo",
+      "seg": "vo_c01_b08",
+      "plate": "plate_c02_paul_wreck.jpg",
+      "kb": "zoomin_l",
+      "reveal": "title_slam",
+      "title": "THREE BREADBASKETS",
+      "sub": "ONE SEA  \u00b7  ONE CITY",
+      "dur": null
+    },
+    {
+      "i": 10,
+      "type": "chapter",
+      "title": "CHAPTER TWO",
+      "sub": "BREAD ON WOODEN PLANK",
+      "dur": 4.0
+    },
+    {
+      "i": 11,
+      "type": "vo",
+      "seg": "vo_c02_b01",
+      "plate": "plate_c03_open_roadstead.jpg",
+      "kb": "zoomin_r",
+      "reveal": "word_reveal",
+      "title": "THIRTY FIVE HUNDRED TONS",
+      "sub": "ONE CONTAINER'S WORTH, ON PLANK",
+      "dur": null
+    },
+    {
+      "i": 12,
+      "type": "vo",
+      "seg": "vo_c02_b02",
+      "plate": "plate_c03_claudio_harbor.jpg",
+      "kb": "zoomout",
+      "reveal": "fadeup",
+      "title": "WET GRAIN FIGHTS BACK",
+      "sub": "DRY IT LIKE TIMBER, OR LOSE IT",
+      "dur": null
+    },
+    {
+      "i": 13,
+      "type": "vo",
+      "seg": "vo_c02_b03",
+      "plate": "plate_c03_hexagon_basin.jpg",
+      "kb": "pan_l",
+      "reveal": "lowerthird",
+      "title": "THE NAVICULARII",
+      "sub": "THEY KNEW WHEN TO WAIT",
+      "dur": null
+    },
+    {
+      "i": 14,
+      "type": "vo",
+      "seg": "vo_c02_b04",
+      "plate": "plate_c03_dock_workers.jpg",
+      "kb": "pan_r",
+      "reveal": "title_slam",
+      "title": "ONE TRIP A YEAR",
+      "sub": "ONE YEAR OF PROFIT",
+      "dur": null
+    },
+    {
+      "i": 15,
+      "type": "vo",
+      "seg": "vo_c02_b05",
+      "plate": "plate_c03_harbor_storm.jpg",
+      "kb": "zoomin",
+      "reveal": "word_reveal",
+      "title": "THE ISIS",
+      "sub": "A MERCHANT SHIP, NOT A STATE VESSEL",
+      "dur": null
+    },
+    {
+      "i": 16,
+      "type": "vo",
+      "seg": "vo_c02_b06",
+      "plate": "plate_c04_merchant_capital.jpg",
+      "kb": "zoomin_l",
+      "reveal": "fadeup",
+      "title": "A.D. 62",
+      "sub": "THE PAUL WRECKED ON THE COAST",
+      "dur": null
+    },
+    {
+      "i": 17,
+      "type": "vo",
+      "seg": "vo_c02_b07",
+      "plate": "plate_c04_map_bread.jpg",
+      "kb": "zoomin_r",
+      "reveal": "lowerthird",
+      "title": "SINKING INSIDE THE HARBOR",
+      "sub": "BUILT TO BE SAFE",
+      "dur": null
+    },
+    {
+      "i": 18,
+      "type": "vo",
+      "seg": "vo_c02_b08",
+      "plate": "plate_c04_hungry_city.jpg",
+      "kb": "zoomout",
+      "reveal": "title_slam",
+      "title": "THE REVERSAL",
+      "sub": "RUNS ON PRIVATE MONEY AND FEAR",
+      "dur": null
+    },
+    {
+      "i": 19,
+      "type": "chapter",
+      "title": "CHAPTER THREE",
+      "sub": "THE HARBOR THAT ATE SHIPS",
+      "dur": 4.0
+    },
+    {
+      "i": 20,
+      "type": "vo",
+      "seg": "vo_c03_b01",
+      "plate": "plate_c05_carthage_fall.jpg",
+      "kb": "pan_l",
+      "reveal": "word_reveal",
+      "title": "THE BOTTLENECK",
+      "sub": "OPEN ROADSTED, EXPOSED TO STORM",
+      "dur": null
+    },
+    {
+      "i": 21,
+      "type": "vo",
+      "seg": "vo_c03_b02",
+      "plate": "plate_c05_line_broken.jpg",
+      "kb": "pan_r",
+      "reveal": "fadeup",
+      "title": "THE EMPEROR CLAUDIUS",
+      "sub": "A HARBOR THE SILT COULD NOT FILL",
+      "dur": null
+    },
+    {
+      "i": 22,
+      "type": "vo",
+      "seg": "vo_c03_b03",
+      "plate": "plate_c05_east_kept_it.jpg",
+      "kb": "zoomin",
+      "reveal": "lowerthird",
+      "title": "A PERFECT HEXAGON",
+      "sub": "A THIRD OF A SQUARE KILOMETRE",
+      "dur": null
+    },
+    {
+      "i": 23,
+      "type": "vo",
+      "seg": "vo_c03_b04",
+      "plate": "plate_c05_end_sea.jpg",
+      "kb": "zoomin_l",
+      "reveal": "title_slam",
+      "title": "SACK BY SACK",
+      "sub": "OX TEAMS TOWED THE LOADS",
+      "dur": null
+    },
+    {
+      "i": 24,
+      "type": "vo",
+      "seg": "vo_c03_b05",
+      "plate": "plate_c01_rome_dawn.jpg",
+      "kb": "zoomin_r",
+      "reveal": "word_reveal",
+      "title": "A.D. 62, INSIDE",
+      "sub": "THE HARBOR BECAME THE PLACE THEY DIED",
+      "dur": null
+    },
+    {
+      "i": 25,
+      "type": "vo",
+      "seg": "vo_c03_b06",
+      "plate": "plate_c01_grain_ships_sea.jpg",
+      "kb": "zoomout",
+      "reveal": "fadeup",
+      "title": "ENGINEERING SOLVED THE SILT",
+      "sub": "NOT THE STORM, NOT THE GRAIN",
+      "dur": null
+    },
+    {
+      "i": 26,
+      "type": "chapter",
+      "title": "CHAPTER FOUR",
+      "sub": "BREAD IS A WEAPON",
+      "dur": 4.0
+    },
+    {
+      "i": 27,
+      "type": "vo",
+      "seg": "vo_c04_b01",
+      "plate": "plate_c01_tessera_dole.jpg",
+      "kb": "pan_l",
+      "reveal": "lowerthird",
+      "title": "MERCHANTS CARRIED THE RISK",
+      "sub": "THE STATE CARRIED THE FEAR",
+      "dur": null
+    },
+    {
+      "i": 28,
+      "type": "vo",
+      "seg": "vo_c04_b02",
+      "plate": "plate_c01_three_baskets.jpg",
+      "kb": "pan_r",
+      "reveal": "title_slam",
+      "title": "PRIVATE CAPITAL",
+      "sub": "ON A STATE CONTRACT",
+      "dur": null
+    },
+    {
+      "i": 29,
+      "type": "vo",
+      "seg": "vo_c04_b03",
+      "plate": "plate_c02_corbita_sail.jpg",
+      "kb": "zoomin",
+      "reveal": "word_reveal",
+      "title": "THE DOLE COULD NEVER BE REPEALED",
+      "sub": "THE GRAIN WAS A WEAPON",
+      "dur": null
+    },
+    {
+      "i": 30,
+      "type": "vo",
+      "seg": "vo_c04_b04",
+      "plate": "plate_c02_wet_grain.jpg",
+      "kb": "zoomin_l",
+      "reveal": "fadeup",
+      "title": "THE POLITICS FOLLOWED THE GRAIN",
+      "sub": "EVERY MOVE A BET ON BREAD",
+      "dur": null
+    },
+    {
+      "i": 31,
+      "type": "vo",
+      "seg": "vo_c04_b05",
+      "plate": "plate_c02_isis_arrival.jpg",
+      "kb": "zoomin_r",
+      "reveal": "lowerthird",
+      "title": "NONE OF IT WAS PUBLIC",
+      "sub": "THE STATE OWNED NO SHIPS",
+      "dur": null
+    },
+    {
+      "i": 32,
+      "type": "vo",
+      "seg": "vo_c04_b06",
+      "plate": "plate_c02_paul_wreck.jpg",
+      "kb": "zoomout",
+      "reveal": "title_slam",
+      "title": "ROME FELL AT ITS DOCKS",
+      "sub": "NOT AT ITS GATES",
+      "dur": null
+    },
+    {
+      "i": 33,
+      "type": "vo",
+      "seg": "vo_c04_b07",
+      "plate": "plate_c03_open_roadstead.jpg",
+      "kb": "pan_l",
+      "reveal": "word_reveal",
+      "title": "THE LENS, NOT THE SOLE CAUSE",
+      "sub": "THE FALL FITS ON A MAP OF BREAD",
+      "dur": null
+    },
+    {
+      "i": 34,
+      "type": "chapter",
+      "title": "CHAPTER FIVE",
+      "sub": "WHEN THE LINE BROKE",
+      "dur": 4.0
+    },
+    {
+      "i": 35,
+      "type": "vo",
+      "seg": "vo_c05_b01",
+      "plate": "plate_c03_claudio_harbor.jpg",
+      "kb": "pan_r",
+      "reveal": "fadeup",
+      "title": "A.D. 330",
+      "sub": "THE WEST'S GRAIN REDIRECTED",
+      "dur": null
+    },
+    {
+      "i": 36,
+      "type": "vo",
+      "seg": "vo_c05_b02",
+      "plate": "plate_c03_hexagon_basin.jpg",
+      "kb": "zoomin",
+      "reveal": "lowerthird",
+      "title": "A.D. 439",
+      "sub": "GENSERIC TOOK CARTHAGE",
+      "dur": null
+    },
+    {
+      "i": 37,
+      "type": "vo",
+      "seg": "vo_c05_b03",
+      "plate": "plate_c03_dock_workers.jpg",
+      "kb": "zoomin_l",
+      "reveal": "title_slam",
+      "title": "A.D. 468",
+      "sub": "THE LAST GREAT FLEET FAILED AT CAPE BON",
+      "dur": null
+    },
+    {
+      "i": 38,
+      "type": "vo",
+      "seg": "vo_c05_b04",
+      "plate": "plate_c03_harbor_storm.jpg",
+      "kb": "zoomin_r",
+      "reveal": "word_reveal",
+      "title": "THE CITY SHRANK",
+      "sub": "WITH ITS SUPPLY LINE",
+      "dur": null
+    },
+    {
+      "i": 39,
+      "type": "vo",
+      "seg": "vo_c05_b05",
+      "plate": "plate_c04_merchant_capital.jpg",
+      "kb": "zoomout",
+      "reveal": "fadeup",
+      "title": "THE EAST KEPT THE SYSTEM",
+      "sub": "CONSTANTINOPLE FED ITS CAPITAL",
+      "dur": null
+    },
+    {
+      "i": 40,
+      "type": "vo",
+      "seg": "vo_c05_b06",
+      "plate": "plate_c04_map_bread.jpg",
+      "kb": "pan_l",
+      "reveal": "lowerthird",
+      "title": "A PRIVATE MACHINE",
+      "sub": "ON A PUBLIC CONTRACT",
+      "dur": null
+    },
+    {
+      "i": 41,
+      "type": "vo",
+      "seg": "vo_c05_b07",
+      "plate": "plate_c04_hungry_city.jpg",
+      "kb": "pan_r",
+      "reveal": "title_slam",
+      "title": "THE LOAD-BEARING WALL",
+      "sub": "THE CITY SHRANK WHEN IT CRACKED",
+      "dur": null
+    },
+    {
+      "i": 42,
+      "type": "vo",
+      "seg": "vo_c05_b08",
+      "plate": "plate_c05_carthage_fall.jpg",
+      "kb": "zoomin",
+      "reveal": "word_reveal",
+      "title": "THE LESSON IS THE SAME",
+      "sub": "A CITY THAT GROWS NONE OF ITS FOOD",
+      "dur": null
+    },
+    {
+      "i": 43,
+      "type": "vo",
+      "seg": "vo_c05_b09",
+      "plate": "plate_c05_line_broken.jpg",
+      "kb": "zoomin_l",
+      "reveal": "fadeup",
+      "title": "WE CAN NAME THE SHIPS",
+      "sub": "WE CANNOT NAME THE HAND",
+      "dur": null
+    },
+    {
+      "i": 44,
+      "type": "vo",
+      "seg": "vo_c05_b10",
+      "plate": "plate_c05_east_kept_it.jpg",
+      "kb": "zoomin_r",
+      "reveal": "lowerthird",
+      "title": "THE FLEET THAT FED ROME",
+      "sub": "AND THE SEASON IT STOPPED",
+      "dur": null
+    },
+    {
+      "i": 45,
+      "type": "end",
+      "title": "ATLAS UNDER STORY",
+      "sub": "THE WORLD BENEATH THE OBVIOUS",
+      "dur": 3.0
+    }
+  ],
+  "boundaries": {
+    "1": "dipblack",
+    "9": "dipblack",
+    "10": "dipblack",
+    "18": "dipblack",
+    "19": "dipblack",
+    "25": "dipblack",
+    "26": "dipblack",
+    "33": "dipblack",
+    "34": "dipblack",
+    "44": "fadethrough",
+    "17": "dipblack"
+  },
+  "total_beats": 45
+}
