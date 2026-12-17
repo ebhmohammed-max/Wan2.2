@@ -93,3 +93,8 @@ projects/dune_archives/19_batches/**/maps_qc/*.jpg
 projects/atlas_understory/22_edit/AU-001_The_Fleet_That_Fed_Rome/deliverables/*.mp4
 projects/atlas_understory/22_edit/AU-001_The_Fleet_That_Fed_Rome/out/
 projects/atlas_understory/22_edit/AU-001_The_Fleet_That_Fed_Rome/plates/
+
+# DUN003 The Emperor's Trap — generated media lives on Drive, not in git
+projects/dune_archives/22_edit/DUN003_hook/out/
+projects/dune_archives/22_edit/DUN003_hook/deliverables/*.mp4
+projects/dune_archives/22_edit/DUN003_hook/plates/
